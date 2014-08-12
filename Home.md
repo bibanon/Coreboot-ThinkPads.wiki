@@ -1,12 +1,12 @@
-The select few ThinkPads with Libreboot(a fork of Coreboot) installed are one of the few [endorsed by the Free Software Foundation](http://www.fsf.org/news/gluglug-x60-laptop-now-certified-to-respect-your-freedom). Once Libreboot is installed and the original Intel wifi card is replaced, no proprietary software of any kind is utilized on the computer.
+Coreboot is an open source BIOS for Intel PCs. Libreboot is a FSF-certified variant that removes or reverse-engineers all proprietary binary blobs from Coreboot, which allows a user to create a fully open-source machine, all the way from the BIOS to the operating system.
 
-The BIOS is the last remaining piece of proprietary software required to be installed on an X86 computer. Coreboot replaces the BIOS with an partially open-source replacement; however, many critical features still use proprietary blobs extracted from the original BIOSes. 
-
-Libreboot goes further by reverse-engineering these proprietary blobs, and writing replacements for them, creating a fully open source BIOS.
+The few laptops that support Libreboot are the only computers [endorsed by the Free Software Foundation](http://www.fsf.org/news/gluglug-x60-laptop-now-certified-to-respect-your-freedom). Once Libreboot is installed and the original Intel wifi card is replaced, no proprietary software of any kind is utilized on the computer.
 
 The importance of using of fully open source software on all components of a computer has become dreadfully apparent, now that it is public knowledge that the NSA installs backdoors onto popular proprietary software. This is not just an issue affecting the "enemies" of the US Government; it is a critical, unpatched security breach that can be exploited by any group that discovers it.
 
-Although installing Coreboot is only a matter of a few software steps, the official Coreboot guide lacks detailed information about patching flashrom, and the official Libreboot documentation can be mindboggling to read. This guide is designed to clarify every step for the general public, so that hobbyists can install Libreboot on their own ThinkPad laptops (an even a Macbook 2,1).
+Coreboot and Libreboot can be notoriously difficult to install. It doesn't help that the official Coreboot guide lacks detailed information about how to patch flashrom to work on the X60/T60, and the official Libreboot documentation can be mindboggling to read. 
+
+This guide is designed to cut through the technical documentation, and create tutorials that teach hobbyists to install Libreboot on their own laptops.
 
 ## Purchasing Preflashed Libreboot Laptops
 
