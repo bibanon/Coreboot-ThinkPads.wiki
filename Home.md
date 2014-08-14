@@ -301,11 +301,11 @@ First, at least 15GB of free space for a second partition needs to be freed on t
 
 ---
 
+> **Note:** It's best to burn and install from a LiveCD; due to the Macbook's EFI firmware, it will be very difficult to boot from LiveUSB.
+
 1. Download a Linux LiveCD ISO, preferably Ubuntu, Debian, or Trisquel. 
 
 2. Burn the downloaded ISO image to a CD.
-
-> **Note:** It's best to burn and install from a LiveCD; due to the Macbook's EFI firmware, it will be difficult to boot from LiveUSB.
 
 3. Reboot the Macbook, and hold down the Alt/Control key while it boots.
 
