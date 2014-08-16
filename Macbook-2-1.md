@@ -2,17 +2,13 @@
 
 * **Compatible Parts Numbers:** Apple MacBook2,1 Core 2 Duo (MA699LL/A, MA701LL/A, MB061LL/A, MA700LL/A, MB063LL/A, MB062LL/A)
   * Source: [EveryMac - Macbook 2,1 Model Listing](http://www.everymac.com/ultimate-mac-lookup/?search_keywords=MacBook2,1)
-* Macbook 1,1 with Core Duo processors might also work, [but they require hardware flashing, and cost about the same anyway.]()
+* Macbook 1,1 with Core Duo processors might also work, [but they require hardware flashing, and cost about the same anyway.](http://www.coreboot.org/Board:apple/macbook21)
 
-One particularly interesting Libreboot system is an **Apple MacBook 2,1**. The device has been completely abandoned by Apple, stuck at 10.7 Lion; thus, even though Apple devices carry a high premium, you can find one for about $150-250 on eBay.
-
-It has a very nice 13.3 inch 1280x800 TN screen (which even rivals Flexview IPS ThinkPad displays), and even a Core 2 Duo processor.
+The **Apple MacBook 2,1** has a very nice 13.3 inch 1280x800 TN screen (which even rivals Flexview IPS ThinkPad displays), and even a Core 2 Duo processor. It has been completely abandoned by Apple, stuck at Mac OS X Lion 10.7.
 
 The MacBook comes with an Atheros WiFi card (supported by open-source drivers) by default, so there's no need to replace it like on the ThinkPads.
 
----
-
-Libreboot is designed to run GNU/Linux. We recommend installing it on a Macbook before proceeding (follow the steps below). But it is possible to dual-boot Linux and Mac OS X, using SeaBIOS.
+Libreboot is designed to run GNU/Linux. We recommend installing it on a Macbook before proceeding (follow the steps below). But it is possible to dual-boot Linux and Mac OS X, using SeaBIOS like a Chromebook Hackintosh (still needs research).
 
 ### Issues
 
