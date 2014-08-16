@@ -26,17 +26,19 @@ Libreboot is designed to run GNU/Linux. We recommend installing it on a Macbook 
 
 First, at least 15GB of free space for a second partition needs to be freed on the hard drive. Amazingly, the hard drive can be resized while Mac OS X is running.
 
-1. Open the app **Applications/Utilities/Disk Utility**.
+1. Boot into Mac OS X.
 
-2. On the left panel, click the hard drive where Mac OS X is installed to (not the partition under it named "Macintosh HD")
+2. Open the app **Applications/Utilities/Disk Utility**.
 
-3. On the right panel, click the **Partition** tab.
+3. On the left panel, click the hard drive where Mac OS X is installed to (not the partition under it named "Macintosh HD")
 
-4. Pull the corner of the **Macintosh HD** partition, under the **Partition Layout** section, until at least 15GBs or more of free space is available.
+4. On the right panel, click the **Partition** tab.
 
-5. Click the **Apply** button to confirm the new partition scheme.
+5. Pull the corner of the **Macintosh HD** partition, under the **Partition Layout** section, until at least 15GBs or more of free space is available.
 
-6. Don't create any new partitions; the Linux installation will create them later.
+6. Click the **Apply** button to confirm the new partition scheme.
+
+7. Don't create any new partitions; the Linux installation will create them later.
 
 ### Installing Linux
 
