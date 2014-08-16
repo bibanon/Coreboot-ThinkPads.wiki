@@ -28,5 +28,6 @@ All Intel Chromebooks come with Coreboot preinstalled. SeaBIOS can optionally be
 ### ThinkPads
 
 * [[ThinkPad T430/X230|ThinkPad X230]]
+* [[ThinkPad X201]]
 * [[ThinkPad X200]]
 * [[ThinkPad T60p (Nvidia)|ThinkPad T60p]]
