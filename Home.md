@@ -183,9 +183,9 @@ Now that Libreboot has been installed and is up and running, it must be flashed 
 1. Open a Terminal and navigate to the `libreboot_bin` directory.
 2. Run the following command to flash Libreboot a second time.
 
-> **Note:** Replace `bin/YOURBOARD/YOURROM` in the command below with the path to the ROM you selected.
+> **Note:** Replace `/path/to/libreboot.rom` in the command below with the path to the ROM you selected.
 
-    sudo ./lenovobios_secondflash bin/YOURBOARD/YOURROM
+    sudo ./lenovobios_secondflash /path/to/libreboot.rom
 
 3. The following line will be displayed if `bucts` was set back to `0` again. If it was not set to 0, run the script again.
 

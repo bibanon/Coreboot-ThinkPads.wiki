@@ -101,20 +101,25 @@ Initially, the touchpad might not be as fluid on Linux as it is on Mac OS X. Use
 
 * Source: [AskUbuntu: user35553 - Sluggish/unresponsive trackpad on 2007 Macbook Pro](http://askubuntu.com/questions/80488/sluggish-unresponsive-trackpad-on-pre-unibody-macbook-pro)
 
-### Libreboot Tools Setup
+### Download Libreboot
 
-1. Download the [latest binary release of Libreboot](http://libreboot.org/docs/release.html), and unzip it using this command:
+1. [Download the Libreboot Binaries](http://libreboot.org/#releases).
+2. Open a Terminal and navigate to the Downloads folder (or wherever else)
+3. Extract the Libreboot folder:
 
-    tar -xvzf libreboot_bin.tar.gz
+    tar -xvf libreboot_bin.tar.gz
 
-2. Enter the `libreboot_bin` folder.
+4. Navigate to the `libreboot_bin` folder:
 
     cd libreboot_bin
 
-3. Use the following commands to install dependencies for DEB-based distros (Trisquel, Ubuntu, Debian, etc):
+### Install Dependencies (DEB-based Distros)
+
+The Libreboot flash scripts require a few dependencies to function.
+
+Use the following commands for DEB-based distros (Trisquel, Ubuntu, Debian, etc):
 
     $ sudo ./builddeb-flashrom
-    $ sudo ./builddeb-bucts
 
 Other Linux distros will need to find the corresponding dependencies on their own.
 
