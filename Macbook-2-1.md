@@ -58,7 +58,7 @@ First, at least 15GB of free space for a second partition needs to be freed on t
 
   * If you do not want Mac OS X, select **Erase Disk** and you're good to go.
   * If you want to dual boot Mac OS X and Linux, select **Custom Partitioning**, create a 1 MB EFI bootloader partition and use the rest of the space for the ext4 root `/` partition.
-    * A swap partition is not necessary; and if there's only 1GB of RAM, or if you like to hibernate your computer, just [create some swapfiles later.](https://www.digitalocean.com/community/tutorials/how-to-add-swap-on-ubuntu-14-04)
+    * A swap partition is not necessary. If you only have 1GB of RAM, or if you like to hibernate your computer, just [create some swapfiles later.](https://www.digitalocean.com/community/tutorials/how-to-add-swap-on-ubuntu-14-04)
 
 5. After installation, eject the CD, and turn off the Macbook.
 
