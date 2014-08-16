@@ -1,21 +1,42 @@
-Coreboot is an open source BIOS for Intel PCs. Libreboot is a FSF-certified variant that removes or reverse-engineers all proprietary binary blobs from Coreboot, which allows a user to create a fully open-source machine, all the way from the BIOS to the operating system.
+Coreboot is an open source BIOS for Intel PCs. Libreboot is a FSF-certified variant that reverse-engineers or removes all proprietary binary blobs from Coreboot; resulting in a fully open-source machine, from the BIOS down to the operating system.
 
 The few laptops that support Libreboot are the only computers [endorsed by the Free Software Foundation](http://www.fsf.org/news/gluglug-x60-laptop-now-certified-to-respect-your-freedom). Once Libreboot is installed and the original Intel wifi card is replaced, no proprietary software of any kind is utilized on the computer.
 
-The importance of using of fully open source software on all components of a computer has become dreadfully apparent, now that it is public knowledge that the NSA installs backdoors onto popular proprietary software. This is not just an issue affecting the "enemies" of the US Government; it is a critical, unpatched security breach that can be exploited by any group that discovers it.
+---
 
 Coreboot and Libreboot can be notoriously difficult to install. It doesn't help that the official Coreboot guide lacks detailed information about how to patch flashrom to work on the X60/T60, and the official Libreboot documentation can be mindboggling to read. 
 
 This guide is designed to cut through the technical documentation, and create tutorials that teach hobbyists to install Libreboot on their own laptops.
 
+Check the Sidebar for per-device guides.
+
+## Disclaimer
+
+* This guide has tutorials on how to install Coreboot, with proprietary blobs intact (sometimes it's just a necessary evil).
+* This guide may mention, and may even show users how to install nonfree software (such as Windows, Mac OS X, Ubuntu, or Debian, *oh noes*).
+* It will recommend that users back up their proprietary Lenovo BIOS.
+* This guide prefers ready-made binaries from the Libreboot website, rather than fresh source code builds, for safety reasons.
+
+If you take moral issue with this practice, just stick to [the official Libreboot Documentation](http://libreboot.org/docs/). 
+
+Please respect the fact that we take a pragmatic, rather than partisan viewpoint on Free Software. We sure do prefer FLOSS software, but we will use nonfree software when there is no other choice.
+
+If users choose to run proprietary blobs on their system to utilize certain features, let them be free to do what works for them.
+
 ## Purchasing Preflashed Libreboot Laptops
 
 Because of the significant danger involved in flashing Libreboot laptops, many users might prefer to purchase a preflashed one.
 
-These vendors offer
+There's only one seller selling one model at a high price at the moment.
 
-* Gluglug
-  * [ThinkPad X60](http://shop.gluglug.org.uk/product/ibm-lenovo-thinkpad-x60-coreboot/) 198 Pounds - Pretty expensive for this sort of laptop, but currently it's the only choice around.
+* Gluglug UK
+  * [ThinkPad X60](http://shop.gluglug.org.uk/product/ibm-lenovo-thinkpad-x60-coreboot/) ($350-400, 198 Pounds) - Pretty expensive for this sort of laptop, but currently it's the only choice around.
+* Proposed Libreboot Laptop Sale Business - The creators of this guide plan to refurbish and sell a few Libreboot laptops, since in America, computer parts can be obtained at a fraction of the price in the UK.
+  * ThinkPad X60
+  * ThinkPad X60 Tablet
+  * ThinkPad T60 Widescreen
+  * ThinkPad T60 (Intel) Flexview 4:3 SXGA+
+  * Macbook 2,1
 
 ## Supported Laptops
 
@@ -29,19 +50,6 @@ A larger list of supported laptops can be found at the [Libreboot website.](http
 * MacBook 2,1
 
 Make sure you identify the exact model of the laptop you have! This will be important later.
-
-## Disclaimer
-
-* This guide may mention some nonfree software (such as Ubuntu or Debian, *oh noes*).
-* It will recommend that users back up their proprietary Lenovo BIOS.
-* This guide prefers ready-made binaries from the Libreboot website, rather than fresh source code builds, for safety reasons.
-* It even has optional tutorials on how to get ATI GPU systems working with Coreboot. 
-
-If you take moral issue with this practice, please don't complain to us, just stick to [the official Libreboot Documentation](http://libreboot.org/docs/). 
-
-The authors of this guide would definitely prefer that users run free software as much as possible.
-
-But our policy is that if users choose to run proprietary blobs on their system to restore functionality to certain features, let them be free to do what works for them.
 
 ## Preperation
 
