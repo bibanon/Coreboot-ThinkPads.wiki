@@ -54,7 +54,7 @@ First, at least 15GB of free space for a second partition needs to be freed on t
 
 5. Install GNU/Linux by running the installer on the LiveCD. 
 
-6. When you reach the paritioning section:
+6. When you reach the partitioning section:
 
   * If you do not want Mac OS X, select **Erase Disk** and you're good to go.
   * If you want to dual boot Mac OS X and Linux, select **Custom Partitioning**, create a 1 MB EFI bootloader partition and use the rest of the space for the ext4 root `/` partition.
