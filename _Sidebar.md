@@ -21,14 +21,17 @@ Coreboot is an open source, user configurable BIOS. However, it does use a few p
 
 ### Chromebooks
 
-All Intel Chromebooks come with Coreboot preinstalled. SeaBIOS can optionally be installed to add Windows support. A full list of supported motherboards [can be found here.](http://www.coreboot.org/Supported_Motherboards#Laptops)
+Most Intel Chromebooks come with Coreboot preinstalled. SeaBIOS can optionally be installed to add Windows support. A full list of supported motherboards [can be found here.](https://johnlewis.ie/custom-chromebook-firmware/rom-download/)
 
-* [[Acer C7 Chromebook]]
+* Acer C7 Chromebook
+* [Samsung Series 5 550](https://johnlewis.ie/compiling-your-own-coreboot-firmware-for-the-samsung-series-5-550-chromebook/)
 * [Acer C720 Chromebook](http://www.phoronix.com/scan.php?page=article&item=acer_c720_linux&num=1)
 * [ThinkPad X131e Chromebook](http://allhailtothepenguin.blogspot.com/2014/02/installing-bodhi-on-lenovo-thinkpad.html)
 * [[Chromebook Pixel]]
 
 ### ThinkPads
+
+These ThinkPads require a hardware BIOS flasher to install Coreboot. And due to Intel Management Firmware, proprietary blobs are required for newer Intel motherboards to even power up; thus, they will never be supported by Libreboot.
 
 * [[ThinkPad T430/X230|ThinkPad X230]]
 * [[ThinkPad X201]]
