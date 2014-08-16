@@ -1,21 +1,32 @@
-## Libreboot on Apple Macbook 2,1
-
 ![](http://dev.libreboot.org/macbook21.jpg)
 
-* **Compatible Parts Numbers:** Apple MacBook2,1 (MA699LL/A, MA701LL/A, MB061LL/A, MA700LL/A, MB063LL/A, MB062LL/A)
-  * Source: Libreboot Website
+* **Compatible Parts Numbers:** Apple MacBook2,1 Core 2 Duo (MA699LL/A, MA701LL/A, MB061LL/A, MA700LL/A, MB063LL/A, MB062LL/A)
+  * Source: [EveryMac - Macbook 2,1 Model Listing](http://www.everymac.com/ultimate-mac-lookup/?search_keywords=MacBook2,1)
+* Macbook 1,1 with Core Duo processors might also work, [but they require hardware flashing, and cost about the same anyway.]()
 
-One particularly interesting Libreboot system is an **Apple MacBook 2,1**. It goes for around $100-200 complete on eBay, since it has been completely abandoned by Apple.
+One particularly interesting Libreboot system is an **Apple MacBook 2,1**. The device has been completely abandoned by Apple, stuck at 10.7 Lion; thus, even though Apple devices carry a high premium, you can find one for about $150-250 on eBay.
 
-It has a very nice 13.3 inch IPS 1280x800 screen, and even a Core 2 Duo processor.
+It has a very nice 13.3 inch 1280x800 TN screen (which even rivals Flexview IPS ThinkPad displays), and even a Core 2 Duo processor.
 
-Documentation is sparse, but it's far easier than on Linux.
+The MacBook comes with an Atheros WiFi card (supported by open-source drivers) by default, so there's no need to replace it like on the ThinkPads.
 
-### Installing Linux
+---
 
-Since Libreboot is designed to use GNU/Linux, we recommend installing it on a Macbook before proceeding.
+Libreboot is designed to run GNU/Linux. We recommend installing it on a Macbook before proceeding (follow the steps below). But it is possible to dual-boot Linux and Mac OS X, using SeaBIOS.
 
-> **Note:** Later on, Libreboot can be modified to use a SeaBIOS payload if Mac OS X will be retained. See later sections on this topic.
+### Issues
+
+* **Macbooks cost much more** ($150-250) than ThinkPad T60 systems ($80-180). No one really knows why even outdated Apple laptops fetch a high premium.
+  * Used Macbooks are generally only found in North America; a place where elementary schools issued entire fleets of pricey MacBooks. Expect to pay extra to import from NA if you're in Europe.
+* **Uses an Apple keyboard**, so there's no insert, del, home, end, pgup, pgdown keys.
+  * But if you're used to MacBooks, you'll feel right at home.
+* **Uses an Apple touchpad, with only one button.** But the touchpad has very nice multitouch capability and is far beyond any other laptop.
+  * If you prefer multitouch touchpads, this one's right for you. Especially since the ThinkPad X60 has no touchpad, and the T60 touchpad isn't the best.
+* **The webcam requires proprietary drivers.** Obviously, Trisquel doesn't support it. It's no loss, webcams are a security risk and the one on the MacBook isn't very good in the first place.
+
+### Partitioning the Hard Drive
+
+> **Note:** This section is for those who want to dual-boot Linux and Mac OS X. Skip this step if Mac OS X will be deleted.
 
 First, at least 15GB of free space for a second partition needs to be freed on the hard drive. Amazingly, the hard drive can be resized while Mac OS X is running.
 
@@ -29,11 +40,11 @@ First, at least 15GB of free space for a second partition needs to be freed on t
 
 5. Click the **Apply** button to confirm the new partition scheme.
 
-6. Don't create any new partitions; the Linux installation will create one for you.
+6. Don't create any new partitions; the Linux installation will create them later.
 
----
+### Installing Linux
 
-> **Note:** It's best to burn and install from a LiveCD; due to the Macbook's EFI firmware, it will be very difficult to boot from LiveUSB.
+> **Note:** A LiveCD is strongly recommended. Due to the Macbook's EFI firmware, it will be very difficult to boot from LiveUSB. Buy a blank disc, insert it into the Macbook, and burn the image.
 
 1. Download a Linux LiveCD ISO, preferably Ubuntu, Debian, or Trisquel. 
 
@@ -41,47 +52,165 @@ First, at least 15GB of free space for a second partition needs to be freed on t
 
 3. Reboot the Macbook, and hold down the Alt/Control key while it boots.
 
-4. The bootloader will detect the GNU/Linux CD as `Windows` (because Apple doesn't think GNU/Linux exists). Press Enter to boot.
+4. The bootloader will detect the GNU/Linux CD as `Windows` (because Apple doesn't think GNU/Linux exists). Select it and press **Enter** to boot.
 
-5. Install GNU/Linux; make sure the installer uses the free space, and does not overwrite Mac OS X. After installation, eject the CD, and turn off the Macbook.
+5. Install GNU/Linux by running the installer on the LiveCD. 
 
-6. Turn on the Macbook, and hold down the Alt/Control key while it boots.
+6. When you reach the paritioning section:
 
-7. The GNU/Linux installation (on the hard disk) will once again be seen as `Windows`. Press Enter to boot. 
+  * If you do not want Mac OS X, select **Erase Disk** and you're good to go.
+  * If you want to dual boot Mac OS X and Linux, select **Custom Partitioning**, create a 1 MB EFI bootloader partition and use the rest of the space for the ext4 root `/` partition.
+    * A swap partition is not necessary; and if there's only 1GB of RAM, or if you like to hibernate your computer, just [create some swapfiles later.](https://www.digitalocean.com/community/tutorials/how-to-add-swap-on-ubuntu-14-04)
 
-Now to install libreboot, follow #flashrom_macbook21. 
+5. After installation, eject the CD, and turn off the Macbook.
 
-### Installing Flashrom
+6. Turn on the Macbook, and hold down the **Alt/Option** key while it boots.
+
+7. The GNU/Linux installation (on the hard disk) will once again be seen as `Windows`. Select it and press **Enter** to boot. 
+
+### Mouse and Keyboard Tips
+
+MacBooks have a different keyboard and touchpad layout scheme from most laptops, so here are a few tips for using them on Linux:
+
+* Since the MacBook TouchPad only has one button, tap two fingers on the touchpad to right-click, and slide two fingers up and down to scroll.
+* The F1-F7 keys will turn up the brightness/control sound/num lock by default. Hold Fn-F1 to actually press F1. The F8-F12 keys work normally.
+* [for Mac users] The Ctrl key is used for keyboard shortcuts, instead of the Command key. (Ctrl-C instead of Command-C, etc.)
+
+### Apple TouchPad Fixes
+
+Initially, the touchpad might not be as fluid on Linux as it is on Mac OS X. Use these configuration tweaks to smoothen things out.
+
+1. Open up a Terminal (Menu/Accessories/Terminal).
+
+2. Use this command to check the current settings:
+
+    synclient | grep -e 'FingerHigh\|FingerLow'
+
+  * Usually it is set to this by default:
+
+    FingerLow               = 29
+    FingerHigh              = 35
+
+3. Use this command to set the MacBook touchpad to a more sensitive setting:
+
+    synclient FingerLow=10 && synclient FingerHigh=16
+
+4. For extra fluid motion, try these settings:
+
+    synclient FingerLow=01 && synclient FingerHigh=10
+
+* Source: [AskUbuntu: user35553 - Sluggish/unresponsive trackpad on 2007 Macbook Pro](http://askubuntu.com/questions/80488/sluggish-unresponsive-trackpad-on-pre-unibody-macbook-pro)
+
+### Libreboot Tools Setup
 
 1. Download the [latest binary release of Libreboot](http://libreboot.org/docs/release.html), and unzip it using this command:
 
-    tar -xvzf ~/Downloads/libreboot-bin.tar.gz
+    tar -xvzf libreboot_bin.tar.gz
 
-2. Enter the `libreboot-bin` directory.
+2. Enter the `libreboot_bin` folder.
 
-    cd 
+    cd libreboot_bin
 
-### Flashing Libreboot
+3. Use the following commands to install dependencies for DEB-based distros (Trisquel, Ubuntu, Debian, etc):
 
-Unlike the ThinkPads, the Macbook does not need flashrom to be patched; it works out of the box. 
+    $ sudo ./builddeb-flashrom
+    $ sudo ./builddeb-bucts
 
-> **Note:** Flashrom doesn't officially support the Macbook yet, so you'll have to add the parameter `:laptop=force_I_want_a_brick`. The parameter is just a warning against those who force flashrom to run on untested chips.
+Other Linux distros will need to find the corresponding dependencies on their own.
 
-2. Ensure that flashrom has been installed, and flash Libreboot to:
+### Find the Right ROM
 
-    sudo flashrom -p internal:laptop=force_I_want_a_brick -w /path/to/libreboot.rom
+Under the `bin/` folder in `libreboot_bin/`, there are a multitude of Libreboot ROMs sorted by motherboard. Here is the folder with the MacBook ROMs:
 
-Wait for flashrom to finish, which can take a while. Watch for the output to end with this message:
+* `bin/macbook21/` - MacBook2,1
 
-    VERIFIED
+Choose the ROM with your laptop's keyboard layout (US or UK, QWERTY or DVORAK).
+
+Once you know which ROM to use, remember it's directory path for the next step (ex. `bin/macbook21/libreboot_usqwerty.rom` )
+
+Check [the ROMs section](http://www.libreboot.org/docs/#rom) from the official Libreboot Documentation for the latest list.
+
+### Back up Official Apple EFI Firmware
+
+It is a good idea to back up the original firmware before proceeding, if you ever want to restore the MacBook to it's original factory state.
+
+1. Enter the flashrom folder.
+
+    cd flashrom
+
+2. Use this command to backup the official EFI firmware:
+
+    sudo ./flashrom --verbose --programmer internal:laptop=force_I_want_a_brick --chip SST25VF016B \
+  --read rom.bin
+
+> **Note:** Flashrom doesn't officially support the Macbook yet, so the parameter `:laptop=force_I_want_a_brick` has to be added. The parameter is just a warning against those who force flashrom to run on untested chips.
+
+3. Check for the following output:
+
+    Found SST flash chip "SST25VF016B" (2048 kB, SPI) at physical address 0xffe00000.
+    ...
+    Resulting block protection : none
+    Reading flash... done.
+
+4. The backup will be stored as `rom.bin` in the flashrom folder. Back it up somewhere safe; if you lose the ROM, the Apple EFI Firmware can never be restored, since it is unique to every MacBook.
+
+5. Return to the `libreboot_bin` folder.
+
+    cd libreboot_bin
+
+### Flashing Libreboot on Apple EFI Firmware
+
+Unlike the ThinkPads, flashrom works out of the box with the Macbook without patches, and Libreboot only needs to be flashed once.
+
+1. Flash Libreboot: (Replace `/path/to/libreboot.rom` with the path to the ROM you selected)
+
+    sudo ./macbook21_firstflash /path/to/libreboot.rom
+
+3. Wait for flashrom to finish, which can take a while. Watch for the output to end with this message:
+
+    Verifying flash... VERIFIED
 
 > **Warning:** If `flashrom` outputs `FAILED`, DO NOT TURN OFF YOUR COMPUTER! Run the flashrom command again. If it still fails, contact the [Flashrom IRC](http://webchat.freenode.net/?channels=flashrom&uio=d4) immediately.
 
-3. Power off the Macbook. Do not restart. To ensure a clean shutdown, run this command:
+3. Power off the Macbook. *Do not just restart.* To ensure a clean shutdown, run this command:
 
     sudo halt
 
-Source: [Jason Self's Libreboot Macbook 2,1 - With installation tips](https://identi.ca/jxself/note/ERAr-xP9Sie41Uz3G803jA)
+4. Wait a few seconds, then boot. Libreboot will start up.
+
+> **Note:** The screen brightness will probably be extremely dim. Press F2 to turn it up.
+
+5. Use the `Search for GRUB configuration on local storage` option if the normal menu options don't work.
+
+6. The laptop should boot into GNU/Linux. Libreboot has now been successfully installed.
+
+### Adding SeaBIOS into Libreboot to boot Mac OS X
+
+> *requires further research*
+
+Chameleon is probably needed for Mac OS X to boot from SeaBIOS. [Chromebook Hackintosh systems](http://www.insanelymac.com/forum/topic/295531-acer-c720-chromebook-seabios/), which use Coreboot and SeaBIOS, might be a good place to investigate.
+
+### Libreboot Second Flash (optional)
+
+> **Note:** Afterwards, if Libreboot ever needs to be updated, you want to flash a customized Coreboot ROM, or you want to restore the Apple EFI Firmware, follow these steps. Unlike the ThinkPads, on a MacBook the second flash is optional.
+
+1. Enter the `libreboot_bin` folder.
+
+    cd libreboot_bin
+
+2. Flash the ROM. (Replace `/path/to/coreboot.rom` with the path to whatever ROM you choose to install.)
+
+    sudo ./flash  /path/to/coreboot.rom
+
+3. After the flash has completed, power off the Macbook. *Do not just restart.* To ensure a clean shutdown, run this command:
+
+    sudo halt
+
+4. Wait a few seconds, and then boot. Libreboot will start up.
+
+5. Use the `Search for GRUB configuration on local storage` option if the normal menu options don't work.
+
+6. The laptop should boot into GNU/Linux. Libreboot has now been successfully installed.
 
 ### The Updates that enabled MacBook 2,1
 
@@ -95,5 +224,8 @@ In general, since the hardware is very similar to the X60, most of the stuff sho
 
 ### Sources
 
+* [Coreboot Wiki - Macbook 2,1](http://www.coreboot.org/Board:apple/macbook21)
+* [Libreboot Docs - Install Libreboot on Apple EFI Firmware](http://libreboot.org/docs/index.html#flashrom_macbook21)
 * [Jason Self's Libreboot Macbook 2,1 - With installation tips](https://identi.ca/jxself/note/ERAr-xP9Sie41Uz3G803jA)
+* [Donderklumpen - Coreboot for Macbook 2,1](http://macbook.donderklumpen.de/coreboot/)
 * [H-Node - Apple MacBook 2,1 Coreboot Description](http://h-node.org/notebooks/view/en/1135/MacBook2-1---Mac-F4208CAA)

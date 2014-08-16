@@ -201,6 +201,12 @@ Now that Libreboot has been installed and is up and running, it must be flashed 
 
 * Source: [Libreboot Documentation - Installing Libreboot a Second Time on ThinkPad X60/T60 systems](http://www.libreboot.org/docs/#flashrom)
 
+### Remove High Pitched Whining Noise
+
+There might be a high pitched whining noise coming from the CPU at times, so if it bothers you, follow this procedure to get rid of it:
+
+* Source: [Libreboot Docs - Remove High Pitched Whining Noise](http://libreboot.org/docs/index.html#high_pitch_trisquel)
+
 ## Custom Built Coreboot ROMs
 
 Make your own coreboot roms, if you want to customize GRUB, or use SeaBIOS. Be sure to follow this procedure correctly, and test everything frequently; the laptop will be effectively bricked if the Coreboot ROM or the payload doesn't work.
