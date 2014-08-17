@@ -82,27 +82,37 @@ Initially, the touchpad might not be as fluid on Linux as it is on Mac OS X. Use
 
 2. Use this command to check the current settings:
 
-```bash
-      synclient | grep -e 'FingerHigh\|FingerLow'
-```
+        synclient | grep -e 'FingerHigh\|FingerLow'
 
   * Usually it is set to this by default:
 
-```
-      FingerLow               = 29
-      FingerHigh              = 35
-```
+        FingerLow               = 29
+        FingerHigh              = 35
 
 3. Use this command to set the MacBook touchpad to a more sensitive setting:
 
-```bash
-      synclient FingerLow=10 && synclient FingerHigh=16
-```
+        synclient FingerLow=10 && synclient FingerHigh=16
 
 4. For extra fluid motion, try these settings:
 
-```bash
-      synclient FingerLow=01 && synclient FingerHigh=10
+        synclient FingerLow=01 && synclient FingerHigh=10
+
+5. Finally, after you've decided on which setting is right for you, make it permanent in `/usr/share/X11/xorg.conf.d` (For Ubuntu/Debian/Trisquel; others may vary).
+
+        sudo mkdir /usr/share/X11/xorg.conf.d
+        sudo gedit /usr/share/X11/xorg.conf.d/50-synaptics.conf
+
+6. Next, insert the following to make the settings permanent.
+
+```
+    Section "InputClass"
+        Identifier "touchpad catchall"
+        Driver "synaptics"
+        MatchIsTouchpad "on"
+        MatchDevicePath "/dev/input/event*"
+        Option "FingerLow" "10"
+        Option "FingerHigh" "16"
+    EndSection
 ```
 
 * Source: [AskUbuntu: user35553 - Sluggish/unresponsive trackpad on 2007 Macbook Pro](http://askubuntu.com/questions/80488/sluggish-unresponsive-trackpad-on-pre-unibody-macbook-pro)
