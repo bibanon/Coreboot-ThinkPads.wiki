@@ -123,15 +123,11 @@ Initially, the touchpad might not be as fluid on Linux as it is on Mac OS X. Use
 2. Open a Terminal and navigate to the Downloads folder (or wherever else)
 3. Extract the Libreboot folder:
 
-```bash
-      tar -xvf libreboot_bin.tar.gz
-```
+        tar -xvf libreboot_bin.tar.gz
 
 4. Navigate to the `libreboot_bin` folder:
 
-```bash
-      cd libreboot_bin
-```
+        cd libreboot_bin
 
 ### Install Dependencies (DEB-based Distros)
 
@@ -139,9 +135,7 @@ The Libreboot flash scripts require a few dependencies to function.
 
 Use the following commands for DEB-based distros (Trisquel, Ubuntu, Debian, etc):
 
-```bash
-      sudo ./builddeb-flashrom
-```
+        sudo ./builddeb-flashrom
 
 Other Linux distros will need to find the corresponding dependencies on their own.
 
@@ -163,35 +157,27 @@ It is a good idea to back up the original firmware before proceeding, if you eve
 
 1. Enter the flashrom folder.
 
-```bash
-      cd flashrom
-```
+        cd flashrom
 
 2. Use this command to backup the official EFI firmware:
 
-```bash
-      sudo ./flashrom --verbose --programmer internal:laptop=force_I_want_a_brick --chip SST25VF016B \
-  --read rom.bin
-```
+        sudo ./flashrom --verbose --programmer internal:laptop=force_I_want_a_brick --chip SST25VF016B \
+        --read rom.bin
 
 > **Note:** Flashrom doesn't officially support the Macbook yet, so the parameter `:laptop=force_I_want_a_brick` has to be added. The parameter is just a warning against those who force flashrom to run on untested chips.
 
 3. Check for the following output:
 
-```
-      Found SST flash chip "SST25VF016B" (2048 kB, SPI) at physical address 0xffe00000.
-      ...
-      Resulting block protection : none
-      Reading flash... done.
-```
+        Found SST flash chip "SST25VF016B" (2048 kB, SPI) at physical address 0xffe00000.
+        ...
+        Resulting block protection : none
+        Reading flash... done.
 
 4. The backup will be stored as `rom.bin` in the flashrom folder. Back it up somewhere safe; if you lose the ROM, the Apple EFI Firmware can never be restored, since it is unique to every MacBook.
 
 5. Return to the `libreboot_bin` folder.
 
-```bash
-      cd libreboot_bin
-```
+        cd libreboot_bin
 
 ### Flashing Libreboot on Apple EFI Firmware
 
@@ -199,23 +185,18 @@ Unlike the ThinkPads, flashrom works out of the box with the Macbook without pat
 
 1. Flash Libreboot: (Replace `/path/to/libreboot.rom` with the path to the ROM you selected)
 
-```bash
-      sudo ./macbook21_firstflash /path/to/libreboot.rom
-```
 
-3. Wait for flashrom to finish, which can take a while. Watch for the output to end with this message:
+        sudo ./macbook21_firstflash /path/to/libreboot.rom
 
-```
-      Verifying flash... VERIFIED
-```
+2. Wait for flashrom to finish, which can take a while. Watch for the output to end with this message:
+
+        Verifying flash... VERIFIED
 
 > **Warning:** If `flashrom` outputs `FAILED`, DO NOT TURN OFF YOUR COMPUTER! Run the flashrom command again. If it still fails, contact the [Flashrom IRC](http://webchat.freenode.net/?channels=flashrom&uio=d4) immediately.
 
 3. Power off the Macbook. *Do not just restart.* To ensure a clean shutdown, run this command:
 
-```bash
-      sudo halt
-```
+        sudo halt
 
 4. Wait a few seconds, then boot. Libreboot will start up.
 
@@ -237,15 +218,15 @@ Chameleon is probably needed for Mac OS X to boot from SeaBIOS. [Chromebook Hack
 
 1. Enter the `libreboot_bin` folder.
 
-      cd libreboot_bin
+        cd libreboot_bin
 
 2. Flash the ROM. (Replace `/path/to/coreboot.rom` with the path to whatever ROM you choose to install.)
 
-      sudo ./flash  /path/to/coreboot.rom
+        sudo ./flash  /path/to/coreboot.rom
 
 3. After the flash has completed, power off the Macbook. *Do not just restart.* To ensure a clean shutdown, run this command:
 
-      sudo halt
+        sudo halt
 
 4. Wait a few seconds, and then boot. Libreboot will start up.
 
