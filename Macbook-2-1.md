@@ -8,7 +8,7 @@ The **Apple MacBook 2,1** has a very nice 13.3 inch 1280x800 TN screen (which ev
 
 The MacBook comes with an Atheros WiFi card (supported by open-source drivers) by default, so there's no need to replace it like on the ThinkPads.
 
-Libreboot is designed to run GNU/Linux. We recommend installing it on a Macbook before proceeding (follow the steps below). But it is possible to dual-boot Linux and Mac OS X, using SeaBIOS like a Chromebook Hackintosh (still needs research).
+Libreboot is designed to run GNU/Linux. We recommend installing Linux on a Macbook before proceeding (follow the steps below). But it is possible to dual-boot Linux and Mac OS X, using SeaBIOS like a Chromebook Hackintosh (still needs research).
 
 ### Issues
 
