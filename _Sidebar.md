@@ -7,7 +7,7 @@ They contain no proprietary blobs of any kind, and have the best support for FSF
 
 ### ThinkPads
 
-* [[ThinkPad X60, X60s, X60T|ThinkPad X60]]
+* [[ThinkPad X60, X60 Tablet|ThinkPad X60]]
 * [[ThinkPad T60 (Intel)|ThinkPad T60]]
 
 ### Macbooks
@@ -31,7 +31,7 @@ Most Intel Chromebooks come with Coreboot preinstalled. SeaBIOS can optionally b
 
 ### ThinkPads
 
-These ThinkPads require a hardware BIOS flasher to install Coreboot. And due to Intel Management Firmware, proprietary blobs are required for newer Intel motherboards to even power up; thus, they will never be supported by Libreboot.
+Due to Intel Management Firmware, proprietary blobs are required for newer Intel motherboards to even power up; thus, they will never be supported by Libreboot.
 
 * [[ThinkPad T430/X230|ThinkPad X230]]
 * [[ThinkPad X201]]
