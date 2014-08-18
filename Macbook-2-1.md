@@ -168,9 +168,8 @@ It is a good idea to back up the original firmware before proceeding, if you eve
 
 3. Check for the following output:
 
-        Found SST flash chip "SST25VF016B" (2048 kB, SPI) at physical address 0xffe00000.
-        ...
         Resulting block protection : none
+        Found SST flash chip "SST25VF016B" (2048 kB, SPI) at physical address 0xffe00000.
         Reading flash... done.
 
 4. The backup will be stored as `rom.bin` in the flashrom folder. Back it up somewhere safe; if you lose the ROM, the Apple EFI Firmware can never be restored, since it is unique to every MacBook.
