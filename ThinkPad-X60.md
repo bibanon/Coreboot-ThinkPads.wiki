@@ -152,4 +152,26 @@ Now that Libreboot has been installed and is up and running, it must be flashed 
 
 There might be a high pitched whining noise coming from the CPU at times, so if it bothers you, follow this procedure to get rid of it:
 
+### Installing PowerTop
+
+> **Note:** On Trisquel 6, you will need to use a later powertop version from git. The one in the repositories is too old. Check the next section.
+
+First, install powertop from the repositories:
+
+    sudo apt-get install powertop
+
+Now you can use this command to kill that noise:
+
+    sudo powertop --auto-tune
+
+You can also run it without parameters and then go into 'Tunables' and set everything to 'Good'
+
+### Powertop - Start automatically at boot time (Trisquel 6)
+
+Included with the [libreboot release](libreboot.org/docs/release.html) is a script called `powertop.trisquel6`. Run this and it will setup powertop to run with --auto-tune at boot time. Load the file in your text editor to see how it does that.
+
+    ./powertop.trisquel6
+
+This has been tested on Trisquel 6.
+
 * Source: [Libreboot Docs - Remove High Pitched Whining Noise](http://libreboot.org/docs/index.html#high_pitch_trisquel)
