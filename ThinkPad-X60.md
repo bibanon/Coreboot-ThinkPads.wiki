@@ -168,10 +168,44 @@ You can also run it without parameters and then go into 'Tunables' and set every
 
 ### Powertop - Start automatically at boot time (Trisquel 6)
 
+> **Note:** This script is meant for Trisquel 6, since it's version of powertop is too old. But it works on other Ubuntu/Debian systems.
+
 Included with the [libreboot release](libreboot.org/docs/release.html) is a script called `powertop.trisquel6`. Run this and it will setup powertop to run with --auto-tune at boot time. Load the file in your text editor to see how it does that.
 
     ./powertop.trisquel6
 
-This has been tested on Trisquel 6.
+* Source: [Libreboot Docs - Remove High Pitched Whining Noise on Ubuntu/Debian/Trisquel](http://libreboot.org/docs/index.html#high_pitch_trisquel)
 
-* Source: [Libreboot Docs - Remove High Pitched Whining Noise](http://libreboot.org/docs/index.html#high_pitch_trisquel)
+### Powertop for Arch Linux/Parabola
+
+1. Become root:
+
+        su -
+
+2. Install powertop:
+
+        pacman -S powertop
+
+3. Add the following to `/etc/systemd/system/powertop.service` :
+
+```
+[Unit]
+Description=Powertop tunings
+
+[Service]
+Type=oneshot
+RemainAfterExit=no
+ExecStart=/usr/bin/powertop --auto-tune
+# "powertop --auto-tune" still needs a terminal for some reason. Possibly a bug?
+Environment="TERM=xterm"
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Finally, enable `powertop` in systemd:
+
+        systemctl enable powertop
+        systemctl start powertop
+
+The next time you boot the machine, the buzz will be gone.
