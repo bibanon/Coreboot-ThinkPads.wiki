@@ -8,7 +8,7 @@ They contain no proprietary blobs of any kind, and have the best support for FSF
 ### ThinkPads
 
 * [[ThinkPad X60, X60 Tablet|ThinkPad X60]]
-* [[ThinkPad T60 (Intel)|ThinkPad T60]]
+* [[ThinkPad T60 (Intel GPU)|ThinkPad T60]]
 
 ### Macbooks
 
@@ -36,4 +36,4 @@ Due to Intel Management Firmware, proprietary blobs are required for newer Intel
 * [[ThinkPad T430/X230|ThinkPad X230]]
 * [[ThinkPad X201]]
 * [[ThinkPad X200]]
-* [[ThinkPad T60p (Nvidia)|ThinkPad T60p]]
+* [[ThinkPad T60p (Nvidia GPU)|ThinkPad T60p]]
