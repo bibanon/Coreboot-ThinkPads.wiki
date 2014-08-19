@@ -214,4 +214,4 @@ The next time you boot the machine, the buzz will be gone.
 
 Powertop will not work immediately, it has to collect measurement data before implementing it's features, which will be stored in `/var/cache/powertop/saved_parameters.powertop` Leave the laptop running on battery for a while, and Powertop will figure something out sooner or later.
 
-* Source: [Arch Linux Wiki - Powertop](https://wiki.archlinux.org/index.php/powertop)
+* Source: [Arch Linux Wiki - Powertop](https://wiki.archlinux.org/index.php/powertop#Troubleshooting)
