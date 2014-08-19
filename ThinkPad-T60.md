@@ -166,4 +166,66 @@ Now that Libreboot has been installed and is up and running, it must be flashed 
 
 There might be a high pitched whining noise coming from the CPU at times, so if it bothers you, follow this procedure to get rid of it:
 
-* Source: [Libreboot Docs - Remove High Pitched Whining Noise](http://libreboot.org/docs/index.html#high_pitch_trisquel)
+### Installing PowerTop
+
+> **Note:** On Trisquel 6, you will need to use a later powertop version from git. The one in the repositories is too old. Check the next section.
+
+First, install powertop from the repositories:
+
+    sudo apt-get install powertop
+
+Now you can use this command to kill that noise:
+
+    sudo powertop --auto-tune
+
+You can also run it without parameters and then go into 'Tunables' and set everything to 'Good'
+
+### Powertop - Start automatically at boot time (Trisquel 6)
+
+> **Note:** This script is meant for Trisquel 6, since it's version of powertop is too old. But it works on other Ubuntu/Debian systems.
+
+Included with the [libreboot release](libreboot.org/docs/release.html) is a script called `powertop.trisquel6`. Run this and it will setup powertop to run with --auto-tune at boot time. Load the file in your text editor to see how it does that.
+
+    ./powertop.trisquel6
+
+* Source: [Libreboot Docs - Remove High Pitched Whining Noise on Ubuntu/Debian/Trisquel](http://libreboot.org/docs/index.html#high_pitch_trisquel)
+
+### Powertop for Arch Linux/Parabola
+
+1. Become root:
+
+        su -
+
+2. Install powertop:
+
+        pacman -S powertop
+
+3. Add the following to `/etc/systemd/system/powertop.service` :
+
+```
+[Unit]
+Description=Powertop tunings
+
+[Service]
+Type=oneshot
+RemainAfterExit=no
+ExecStart=/usr/bin/powertop --auto-tune
+# "powertop --auto-tune" still needs a terminal for some reason. Possibly a bug?
+Environment="TERM=xterm"
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Finally, enable `powertop` in systemd:
+
+        systemctl enable powertop
+        systemctl start powertop
+
+The next time you boot the machine, the buzz will be gone.
+
+### Powertop `Cannot Load from File`
+
+Powertop will not work immediately, it has to collect measurement data before implementing it's features, which will be stored in `/var/cache/powertop/saved_parameters.powertop` Leave the laptop running on battery for a while, and Powertop will figure something out sooner or later.
+
+* Source: [Arch Linux Wiki - Powertop](https://wiki.archlinux.org/index.php/powertop#Troubleshooting)
