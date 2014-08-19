@@ -2,13 +2,11 @@
 
 * **Compatible Parts Numbers:** Apple MacBook2,1 Core 2 Duo (MA699LL/A, MA701LL/A, MB061LL/A, MA700LL/A, MB063LL/A, MB062LL/A)
   * Source: [EveryMac - Macbook 2,1 Model Listing](http://www.everymac.com/ultimate-mac-lookup/?search_keywords=MacBook2,1)
-* Macbook 1,1 with Core Duo processors might also work, [but they require hardware flashing, and cost about the same anyway.](http://www.coreboot.org/Board:apple/macbook21)
+* Macbook 1,1 with Core Duo processors might also work, [but they require hardware flashing, and cost about the same anyway.](http://libreboot.org/docs/index.html#macbook11)
 
 The **Apple MacBook 2,1** has a very nice 13.3 inch 1280x800 TN screen (which even rivals Flexview IPS ThinkPad displays), and even a Core 2 Duo processor. It has been completely abandoned by Apple, stuck at Mac OS X Lion 10.7.
 
 The MacBook comes with an Atheros WiFi card (supported by open-source drivers) by default, so there's no need to replace it like on the ThinkPads.
-
-Libreboot is designed to run GNU/Linux. We recommend installing Linux on a Macbook before proceeding (follow the steps below). But it is possible to dual-boot Linux and Mac OS X, using SeaBIOS like a Chromebook Hackintosh (still needs research).
 
 ### Issues
 
@@ -19,6 +17,13 @@ Libreboot is designed to run GNU/Linux. We recommend installing Linux on a Macbo
 * **Uses an Apple touchpad, with only one button.** But the touchpad has very nice multitouch capability and is far beyond any other laptop.
   * If you prefer multitouch touchpads, this one's right for you. Especially since the ThinkPad X60 has no touchpad, and the T60 touchpad isn't the best.
 * **The webcam requires proprietary drivers.** Obviously, Trisquel doesn't support it. It's no loss, webcams are a security risk and the one on the MacBook isn't very good in the first place.
+* (partially fixed) **The MacBook seems to get extremely hot under GNU/Linux.** - There are a few tools that somewhat reduce the issue, such as [macfanctld](https://adrian15sgd.wordpress.com/tag/macfanctld/). However, there may be deeper issues with Libreboot itself, and the CPU microcode. See [here for details.](http://libreboot.org/docs/index.html#macbook21).
+
+## Installing Linux
+
+Libreboot is designed to run GNU/Linux. We recommend installing Linux on a Macbook before proceeding (follow the steps below). 
+
+But it is possible to dual-boot Linux and Mac OS X, using SeaBIOS like a Chromebook Hackintosh (still needs research).
 
 ### Partitioning the Hard Drive
 
@@ -27,6 +32,8 @@ Libreboot is designed to run GNU/Linux. We recommend installing Linux on a Macbo
 First, at least 15GB of free space for a second partition needs to be freed on the hard drive. Amazingly, the hard drive can be resized while Mac OS X is running.
 
 1. Boot into Mac OS X.
+
+> **Note:** This goes without saying, but back up all your data before proceeding. There's always a possibility that partitioning will go wrong. Use Time Machine or something, it's quick and easy.
 
 2. Open the app **Applications/Utilities/Disk Utility**.
 
@@ -76,7 +83,9 @@ MacBooks have a different keyboard and touchpad layout scheme from most laptops,
 
 ### Apple TouchPad Fixes
 
-Initially, the touchpad might not be as fluid on Linux as it is on Mac OS X. Use these configuration tweaks to smoothen things out.
+Initially, the default Synaptic touchpad settings on Linux might not be as fluid as it is on Mac OS X. The issue is hard to explain, but you'll understand immediately after switching. 
+
+Use these configuration tweaks to smoothen things out.
 
 1. Open up a Terminal (Menu/Accessories/Terminal).
 
@@ -99,10 +108,9 @@ Initially, the touchpad might not be as fluid on Linux as it is on Mac OS X. Use
 
 5. Finally, after you've decided on which setting is right for you, make it permanent in `/usr/share/X11/xorg.conf.d` (For Ubuntu/Debian/Trisquel; others may vary).
 
-        sudo mkdir /usr/share/X11/xorg.conf.d
         sudo gedit /usr/share/X11/xorg.conf.d/50-synaptics.conf
 
-6. Next, insert the following to make the settings permanent.
+6. Next, insert the following to make the settings permanent. (Change `FingerLow` and `FingerHigh` as necessary.)
 
 ```
     Section "InputClass"
@@ -116,6 +124,16 @@ Initially, the touchpad might not be as fluid on Linux as it is on Mac OS X. Use
 ```
 
 * Source: [AskUbuntu: user35553 - Sluggish/unresponsive trackpad on 2007 Macbook Pro](http://askubuntu.com/questions/80488/sluggish-unresponsive-trackpad-on-pre-unibody-macbook-pro)
+
+### Fixing Noisy Fan Issues
+
+The MacBook seems to get extremely hot due to bad thermal sensing, causing the fan to run loudly under GNU/Linux.
+
+There are a few tools that somewhat reduce the issue, such as [macfanctld](https://adrian15sgd.wordpress.com/tag/macfanctld/). Install that from the PPA and configure the thermal settings, it seems to reduce the fan noise.
+
+However, there may be deeper issues with Libreboot itself, and the reverse-engineered CPU microcode. See [here for details.](http://libreboot.org/docs/index.html#macbook21).
+
+## Installing Libreboot
 
 ### Download Libreboot
 
@@ -188,11 +206,11 @@ Unlike the ThinkPads, flashrom works out of the box with the Macbook without pat
 
         sudo ./macbook21_firstflash /path/to/libreboot.rom
 
-2. Wait for flashrom to finish, which can take a while. Watch for the output to end with this message:
+2. Wait for flashrom to finish, which can take a while. A few `Transaction Errors` will occur as flashrom attempts to find the right erase function. Watch for the output to end with this message:
 
         Verifying flash... VERIFIED
 
-> **Warning:** If `flashrom` outputs `FAILED`, DO NOT TURN OFF YOUR COMPUTER! Run the flashrom command again. If it still fails, contact the [Flashrom IRC](http://webchat.freenode.net/?channels=flashrom&uio=d4) immediately.
+> **Warning:** If `flashrom` outputs `Verifying flash... FAILED`, DO NOT TURN OFF YOUR COMPUTER! Run the flashrom command again. If it still fails, contact the [Flashrom IRC](http://webchat.freenode.net/?channels=flashrom&uio=d4) immediately.
 
 3. Power off the Macbook. *Do not just restart.* To ensure a clean shutdown, run this command:
 
@@ -210,7 +228,13 @@ Unlike the ThinkPads, flashrom works out of the box with the Macbook without pat
 
 > *requires further research*
 
-Chameleon is probably needed for Mac OS X to boot from SeaBIOS. [Chromebook Hackintosh systems](http://www.insanelymac.com/forum/topic/295531-acer-c720-chromebook-seabios/), which use Coreboot and SeaBIOS, might be a good place to investigate.
+Libreboot can be compiled with a SeaBIOS payload, but it would be better if we could use GRUB2 itself instead.
+
+GRUB2 is probably capable of dual-booting Linux and Mac OS X, but more research is necessary. It seems to require [Chameleon,](http://solitudo.net/blah/posts/Triple_booting_Ubuntu_Mac_OS_X_and_Windows_7_installed_on_a_single_shared_disk/#index8h1) with [many guides](http://www.tonymacx86.com/mountain-lion-desktop-guides/69725-boot-mac-os-x-mountain-lion-grub-2-chimera-mbr-hdd.html) on the topic.
+
+Chameleon, a legacy non-EFI bootloader for Hackintoshes, is used on Hackintoshes for Mac OS X to boot from SeaBIOS. However, unlike Hackintoshes, no additional boot flags are needed to boot Mac OS X on a Macbook, so it might not be necessary.
+
+[Chromebook Hackintosh systems](http://www.insanelymac.com/forum/topic/295531-acer-c720-chromebook-seabios/), which use Coreboot and SeaBIOS, might be a good place to investigate.
 
 ### Libreboot Second Flash (optional)
 
@@ -234,7 +258,7 @@ Chameleon is probably needed for Mac OS X to boot from SeaBIOS. [Chromebook Hack
 
 6. The laptop should boot into GNU/Linux. Libreboot has now been successfully installed.
 
-### The Updates that enabled MacBook 2,1
+## The Updates that enabled MacBook 2,1
 
 These patches were made by Vladimir Serbinenko and Mono Moosbart.
 
