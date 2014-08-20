@@ -1,6 +1,10 @@
-Unfortunately, ThinkPad T60 laptops with an ATI GPU require proprietary VGA blobs, extracted from the Lenovo BIOS, to function.
+Some ThinkPads were equipped with an ATI GPU for higher graphics performance, especially the SXGA Flexview models and all T60p models. Unfortunately, ThinkPad T60/T60p laptops with an ATI GPU require proprietary VGA blobs (extracted from the stock Lenovo BIOS) for the display to work with Coreboot; thus they are not supported by Libreboot.
 
-If you do not want any proprietary blobs on your T60, you'll just have to replace the motherboard with an Intel board. Not to worry, though; T60 Intel GPU boards go for $10-30.
+If you do not want any proprietary blobs on your T60, you'll just have to replace the motherboard with an Intel board (guide below). Not to worry, though; T60 Intel GPU boards go for only $10-30. It's not the easiest replacement, but as long as you follow the steps, everything will be fine.
+
+## Obtain VGABIOS Blob
+
+First, extract the VGABIOS blob from the Lenovo BIOS on your own laptop. The VGABIOS is probably unique to every laptop.
 
 ### Back up Official Lenovo BIOS
 
@@ -26,8 +30,12 @@ The factory image also comes in handy just in case the Lenovo BIOS needs to be r
 
 ### Extract Proprietary VGA Blob from Lenovo BIOS
 
-### Build Coreboot with the Blob
+## Build Coreboot with the Blob
 
-### Flash Libreboot
+## Flash Coreboot
 
 Refer to `Flashing Libreboot on Lenovo ThinkPad BIOSes/Libreboot First Flash`, but use your custom ROM instead of the Libreboot ROMs.
+
+## Replace ATI Motherboard with Intel Motherboard
+
+In the end, if you still
