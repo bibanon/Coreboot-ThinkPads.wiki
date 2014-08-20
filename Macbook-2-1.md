@@ -131,6 +131,42 @@ The MacBook seems to get extremely hot due to bad thermal sensing, causing the f
 
 There are a few tools that somewhat reduce the issue, such as [macfanctld](https://adrian15sgd.wordpress.com/tag/macfanctld/). Install that from the PPA and configure the thermal settings, it seems to reduce the fan noise.
 
+Run these commands to install the `macfanctld` repository, to get the latest version.
+
+    sudo add-apt-repository ppa:mactel-support/ppa
+    sudo apt-get update
+    sudo apt-get install macfanctld
+
+Next, edit `/etc/macfanctl.conf` and make sure to replace these lines:
+
+```
+temp_avg_floor: 45
+temp_avg_ceiling: 55
+
+temp_TC0P_floor: 50
+temp_TC0P_ceiling: 58
+
+temp_TG0P_floor: 50
+temp_TG0P_ceiling: 58
+```
+
+With these:
+
+```
+temp_avg_floor: 55
+temp_avg_ceiling: 65
+
+temp_TC0P_floor: 55
+temp_TC0P_ceiling: 65
+
+temp_TG0P_floor: 55
+temp_TG0P_ceiling: 65
+```
+
+After editing, restart the `macfanctld` daemon with systemd:
+
+    sudo service macfanctld restart
+
 However, there may be deeper issues with Libreboot itself, and the reverse-engineered CPU microcode. See [here for details.](http://libreboot.org/docs/index.html#macbook21).
 
 ## Installing Libreboot
