@@ -27,17 +27,18 @@ The factory image also comes in handy just in case the Lenovo BIOS needs to be r
 
 1. From the `libreboot_bin/` folder, enter the `flashrom/` folder.
 
-    cd flashrom
+        cd flashrom
 
-2. Run *both* of these commands to backup the BIOS to `factory.bin` (don't panic, nothing is being installed):
+2. Run all three of these commands to backup the BIOS to `factory.bin` (don't panic, nothing is being installed):
 
-    sudo ./flashrom_lenovobios_sst -p internal -r factory.bin
-    sudo ./flashrom_lenovobios_macronix -p internal -r factory.bin
+        sudo ./flashrom -p internal -r factory.bin
+        sudo ./flashrom_lenovobios_sst -p internal -r factory.bin
+        sudo ./flashrom_lenovobios_macronix -p internal -r factory.bin
 
-3. If a `factory.bin` file was created in the `flashrom/` folder, the Lenovo BIOS has been backed up successfully. If not, try the commands again.
+3. If a `factory.bin` file was created in the `flashrom/` folder, the Lenovo BIOS has been backed up successfully. If not, try the commands again. (If you're still having issues, your BIOS flashchip hasn't been detected)
 4. Return to the `libreboot_bin/` folder.
 
-    cd ..
+        cd ..
 
 ### Extract Proprietary VGA Blob from Lenovo BIOS
 
