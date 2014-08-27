@@ -18,7 +18,11 @@ Follow the [Hardware Maintenence Manual](http://download.lenovo.com/ibmdl/pub/pc
 
 Lenovo also offers [an online video tutorial](http://download.lenovo.com/ibmdl/pub/pc/pccbbs/mobiles_pdf/42t7844_03.pdf) showing exactly how to disassemble and reassemble the ThinkPad T60 safely and carefully.
 
-## Obtain VGABIOS Blob
+## Method 1: Obtain VGABIOS Blob from Memory
+
+* Source: [Coreboot Wiki - Extracting VGABIOS from the System](http://www.coreboot.org/VGA_support#Extracting_from_the_system_.28if_everything_else_fails.29)
+
+## Method 2: Obtain VGABIOS Blob from BIOS Backup
 
 First, extract the VGABIOS blob from the Lenovo BIOS on your own laptop. The VGABIOS is probably unique to every laptop.
 
@@ -178,6 +182,9 @@ Now that the option roms `oprom_?.rom` have been extracted, we must search for t
 Next, we must inject this VGABIOS into Coreboot source code (with all proprietary blobs), and build a custom ROM.
 
 We must use Coreboot instead of Libreboot source code, since [ATI proprietary microcode is required for GPU acceleration.](https://libreplanet.org/wiki/Group:Hardware/Laptops_Comparison#Someone_needs_to_write_a_free_replacement_for_some_parts)
+
+> **Note:** [Coreboot should not execute the VGA BIOS](http://www.coreboot.org/pipermail/coreboot/2011-November/067405.html), the file should only be
+added. You may need to change the defaults for this.
 
 ## Flash Coreboot
 
