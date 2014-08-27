@@ -244,7 +244,7 @@ Enter the `X60_source/coreboot/` folder, and run the `make` command to build `co
 
     make
 
-A `coreboot.rom` file will be created under the `X60_source/coreboot/build/` folder. Use the command below to modify the freshly made `coreboot.rom` for the X60.
+A `coreboot.rom` file will be created under the `X60_source/coreboot/build/` folder. Use the command below to patch the freshly made `coreboot.rom`, so it doesn't overwrite the Lenovo BIOS (upon first flash).
 
     cd build; dd if=coreboot.rom of=top64k.bin bs=1 skip=$[$(stat -c %s coreboot.rom) - 0x10000] count=64k; dd if=coreboot.rom bs=1 skip=$[$(stat -c %s coreboot.rom) - 0x20000] count=64k | hexdump; dd if=top64k.bin of=coreboot.rom bs=1 seek=$[$(stat -c %s coreboot.rom) - 0x20000] count=64k conv=notrunc
 
