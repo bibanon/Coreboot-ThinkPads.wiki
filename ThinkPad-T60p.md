@@ -20,6 +20,8 @@ Lenovo also offers [an online video tutorial](http://download.lenovo.com/ibmdl/p
 
 ## Method 1: Obtain VGABIOS Blob from Memory
 
+In this method, we will grab the VGABIOS from the computer's working memory. This seems to be the safest method, since [the VGABIOS will patch itself with the necessary graphics card IDs at every boot.](http://www.coreboot.org/pipermail/coreboot/2014-May/077889.html)
+
 * Source: [Coreboot Wiki - Extracting VGABIOS from the System](http://www.coreboot.org/VGA_support#Extracting_from_the_system_.28if_everything_else_fails.29)
 
 ## Method 2: Obtain VGABIOS Blob from BIOS Backup
