@@ -102,58 +102,58 @@ SeaBIOS can be very useful for booting Windows, or Linux liveUSB sticks the same
 
 1. Download the SeaBIOS source code, preferably to a folder named `X60_source/seabios` .
 
-    git clone git://git.seabios.org/seabios.git seabios
+        git clone git://git.seabios.org/seabios.git seabios
 
 2. Configure SeaBIOS using `make menuconfig`:
 
-    make menuconfig
+        make menuconfig
 
 3. Set the following variables in `menuconfig`:
 
-    CONFIG_COREBOOT 1
-    CONFIG_DEBUG_SERIAL 1 
+        CONFIG_COREBOOT 1
+        CONFIG_DEBUG_SERIAL 1 
 
 3. Build SeaBIOS using the following command:
 
-    make
+        make
 
 4. Enter the `X60_source/` folder.
 
 5. Add this entry to the bottom of `grub.cfg` :
 
-    menuentry 'Enter SeaBios' {
-	    set root='memdisk'
-	    echo    'Loading SeaBios ...'
-	    chainloader /bios.bin.elf
-    }
+        menuentry 'Enter SeaBios' {
+                set root='memdisk'
+                echo    'Loading SeaBios ...'
+                chainloader /bios.bin.elf
+        }
 
 6. Enter the `X60_source/grub/` folder.
 
 7. Create a temporary `memdisk/` folder to hold payloads in.
 
-    mkdir memdisk
+        mkdir memdisk
 
 7. Place the compiled SeaBIOS payload into the `X60_source/grub/memdisk` folder.
 
-    cp ../seabios/out/bios.bin.elf ./memdisk/
+        cp ../seabios/out/bios.bin.elf ./memdisk/
 
 8. Optionally, a bootsplash image for SeaBIOS itself can also be added using this command:
 
-    cp bootsplash.png  ./memdisk/
+        cp bootsplash.png  ./memdisk/
 
 9. Finally, enter the `memdisk/` folder and build the GRUB2 payload, with all of it's subpayloads embedded:
 
-    cd memdisk
-    ../grub-mkstandalone \
-      --grub-mkimage=../grub-mkimage -O i386-coreboot -o ../grub2-X60_debug.elf \
-      --modules='ahci pata ehci uhci ohci usb_keyboard usbms part_msdos xfs ext2 fat at_keyboard part_gpt usbserial_usbdebug cbfs minix_be minix minix3_be minix3 minix2_be minix2 zfs ufs2 ufs1_be ufs1 udf squash4 romfs jfs reiserfs procfs odc ntfs nilfs2 newc iso9660 hfsplus cpio exfat cpio_be afs btrfs bfs hfs video_bochs password png keystatus sleep loopback gfxterm_background' \
-      --install-modules='syslinuxcfg bsd ls cat echo linux search configfile normal cbtime cbls memrw iorw minicmd lsmmap lspci halt reboot hexdump pcidump regexp setpci lsacpi chain test' \
-      --fonts= \
-      --themes= \
-      --locales= \
-      -d ../grub-core/ \
-      /boot/grub/grub.cfg=../../grub_memdisk_serial.cfg \
-      $(find -type f)
+        cd memdisk
+        ../grub-mkstandalone \
+          --grub-mkimage=../grub-mkimage -O i386-coreboot -o ../grub2-X60_debug.elf \
+          --modules='ahci pata ehci uhci ohci usb_keyboard usbms part_msdos xfs ext2 fat at_keyboard part_gpt usbserial_usbdebug cbfs minix_be minix minix3_be minix3 minix2_be minix2 zfs ufs2 ufs1_be ufs1 udf squash4 romfs jfs reiserfs procfs odc ntfs nilfs2 newc iso9660 hfsplus cpio exfat cpio_be afs btrfs bfs hfs video_bochs password png keystatus sleep loopback gfxterm_background' \
+          --install-modules='syslinuxcfg bsd ls cat echo linux search configfile normal cbtime cbls memrw iorw minicmd lsmmap lspci halt reboot hexdump pcidump regexp setpci lsacpi chain test' \
+          --fonts= \
+          --themes= \
+          --locales= \
+          -d ../grub-core/ \
+          /boot/grub/grub.cfg=../../grub_memdisk_serial.cfg \
+          $(find -type f)
 
 10. A GRUB2 payload, `grub2-X60_debug.elf` will be created under the folder `X60_source/grub/` . Now skip the *Creating a GRUB2 Payload* section and go directly to the *Building Coreboot with GRUB2 Payload* section.
 
@@ -244,7 +244,7 @@ Enter the `X60_source/coreboot/` folder, and run the `make` command to build `co
 
     make
 
-A `coreboot.rom` file will be created under the `X60_source/coreboot/build/` folder. Use the command below to patch the freshly made `coreboot.rom`, so it doesn't overwrite the Lenovo BIOS (upon first flash).
+A `coreboot.rom` file will be created under the `X60_source/coreboot/build/` folder. Use the command below to modify the freshly made `coreboot.rom` for the X60.
 
     cd build; dd if=coreboot.rom of=top64k.bin bs=1 skip=$[$(stat -c %s coreboot.rom) - 0x10000] count=64k; dd if=coreboot.rom bs=1 skip=$[$(stat -c %s coreboot.rom) - 0x20000] count=64k | hexdump; dd if=top64k.bin of=coreboot.rom bs=1 seek=$[$(stat -c %s coreboot.rom) - 0x20000] count=64k conv=notrunc
 
@@ -256,16 +256,16 @@ A `coreboot.rom` file will be created under the `X60_source/coreboot/build/` fol
 
 3. Now, the `grub.cfg` file needs to be embedded into the `cbfs` (Coreboot Filesystem). Use the following command to do so:
 
-    ./cbfstool coreboot.rom add -f grub.cfg -n grub.cfg -t raw
+        ./cbfstool coreboot.rom add -f grub.cfg -n grub.cfg -t raw
 
 4. Then confirm that they exist inside the rom:
 
-    ./cbfstool coreboot.rom print
+        ./cbfstool coreboot.rom print
 
 5. Afterwards, other extra files can be added using `cbfstool` as desired, such as extra payloads or background images:
 
-    ./cbfstool coreboot.rom add -f memtest -n memtest -t raw
-    ./cbfstool coreboot.rom add -f background.png -n background.png -t bootsplash
+        ./cbfstool coreboot.rom add -f memtest -n memtest -t raw
+        ./cbfstool coreboot.rom add -f background.png -n background.png -t bootsplash
 
 6. Copy the `coreboot.rom` file to the `X60_source/flashrom/` folder and install it using `flashrom`. (follow the Coreboot-Second-Flash guide)
 
