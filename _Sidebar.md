@@ -37,3 +37,9 @@ Due to Intel Management Firmware, proprietary blobs are required for newer Intel
 * [[ThinkPad X201]]
 * [[ThinkPad X200]]
 * [[ThinkPad T60p (Nvidia GPU)|ThinkPad T60p]]
+
+Compiling Coreboot
+------------------
+
+* [[Compiling Coreboot with SeaBIOS]]
+* [[Compiling GRUB2 for Coreboot]]
