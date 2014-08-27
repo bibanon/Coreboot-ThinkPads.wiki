@@ -42,7 +42,7 @@ The factory image also comes in handy just in case the Lenovo BIOS needs to be r
 
 ### Extract Proprietary VGA Blob from Lenovo BIOS
 
-* Source: [Coreboot Wiki - VGABIOS Blob Extraction](http://www.coreboot.org/VGA_support)
+* Source: [Coreboot Wiki - VGABIOS Blob Extraction](http://www.coreboot.org/VGA_support#How_to_retrieve_a_good_video_bios)
 
 ## Build Coreboot with the Blob
 
