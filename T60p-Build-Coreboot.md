@@ -1,3 +1,39 @@
+We have two methods; one using official Coreboot source code, and the other using Libreboot source code. Libreboot code is explicitly designed for the platform and has useful extra patches; however, all proprietary code is removed, which might be required to get the ATI GPU running.
+
+## Method 1: Using Coreboot Source Code
+
+In this method, SeaBIOS will be used. SeaBIOS will display perfectly unlike on Libreboot, since it is able to use the proprietary VGABIOS.
+
+### Preparation
+
+1. Install all the packages required to build Coreboot:
+
+        sudo apt-get install libncurses-dev iasl libc6-dev-i386 git
+
+2. Then, clone the Coreboot source code with Git:
+
+        git clone http://review.coreboot.org/p/coreboot
+        cd coreboot
+        git submodule update --init --checkout
+
+3. Download and extract the [Libreboot source code.](http://libreboot.org/docs/release.html)
+
+4. Obtain the T60 Coreboot `config` file, found under the `resources/libreboot/config/t60` folder.
+
+5. Copy that `config` file to the `coreboot` folder cloned from Git.
+
+6. Rename the `config` file to `.config` (overwrite the existing file). `.config` will become a hidden file.
+
+7. From the `coreboot` folder, use this command to visually configure the `.config` file.
+
+        make menuconfig
+
+8. Enter the Payload menu. (add instructions to enable SeaBIOS...)
+
+9. (Enable the VGABIOS)
+
+## Method 2: Patch Libreboot Source Code 
+
 Here, we inject the previously dumped VGABIOS into the Libreboot source code (with all proprietary blobs), and build a custom ROM.
 
 We will need to modify the Libreboot build scripts to enable microcode, since [ATI proprietary microcode is required for GPU acceleration.](https://libreplanet.org/wiki/Group:Hardware/Laptops_Comparison#Someone_needs_to_write_a_free_replacement_for_some_parts)
