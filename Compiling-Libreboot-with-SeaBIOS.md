@@ -1,4 +1,4 @@
-## Compile Libreboot with SeaBIOS (optional)
+> **Note:** Since Libreboot now supports multiple different laptops, check the official documentation for [exact configuration instructions.](http://libreboot.org/docs/index.html#config)
 
 Libreboot uses the GRUB2 payload in it's Coreboot image, but for the first flash, it is preferable to use SeaBIOS.
 
