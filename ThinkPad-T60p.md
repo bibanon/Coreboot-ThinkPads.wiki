@@ -3,7 +3,7 @@ Some ThinkPads were equipped with an ATI GPU for higher graphics performance, es
 You have three options:
 
 * **Install Coreboot with proprietary blobs**, using the VGABIOS blob from the Lenovo BIOS.
-* **Replace the ATI Motherboard with an Intel Motherboard.** Not to worry, though; T60 Intel GPU boards go for only $10-30. It's not the easiest replacement, but as long as you follow the steps, everything will be fine.
+* **Replace the ATI Motherboard with an Intel Motherboard.** Not to worry, though; T60 Intel GPU boards go for only $15-30. It's not easy, but as long as you follow the steps, everything will be fine.
 * **Help reverse engineer the proprietary blob and ATI microcode** - This is not as impossible as it sounds, a similar process was done for the Intel GPU of the Libreboot ThinkPads. That said, it does require some advanced skills far beyond that of a layman. 
 
 ## Patching/Installing Coreboot
