@@ -20,9 +20,11 @@ In this method, SeaBIOS will be used. SeaBIOS will display perfectly unlike on L
 
 4. Obtain the T60 Coreboot `config` file, found under the `resources/libreboot/config/t60` folder.
 
-5. Copy that `config` file to the `coreboot` folder cloned from Git.
+5. Copy that `config` file to the `coreboot` source code folder (cloned from Git).
 
 6. Rename the `config` file to `.config` (overwrite the existing file). `.config` will become a hidden file.
+
+> **Note:** Libreboot's T60 config file for Coreboot has most options preset, reducing the workload.
 
 7. From the `coreboot` folder, use this command to visually configure the `.config` file.
 
