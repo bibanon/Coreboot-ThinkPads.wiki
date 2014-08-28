@@ -31,7 +31,3 @@ We must use Coreboot instead of Libreboot source code, since [ATI proprietary mi
 
 > **Note:** [Coreboot should not execute the VGA BIOS](http://www.coreboot.org/pipermail/coreboot/2011-November/067405.html), the file should only be
 added. You may need to change the defaults for this.
-
-## Flash Coreboot
-
-Refer to `Flashing Libreboot on Lenovo ThinkPad BIOSes/Libreboot First Flash`, but use your custom ROM instead of the Libreboot ROMs.
