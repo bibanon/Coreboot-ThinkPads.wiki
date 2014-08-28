@@ -1,8 +1,4 @@
-Some ThinkPads were equipped with an ATI GPU for higher graphics performance, especially the SXGA Flexview models and all T60p models. 
-
-Unfortunately, ThinkPad T60/T60p laptops with an ATI GPU require proprietary VGA blobs (extracted from the stock Lenovo BIOS) for the display to work with Coreboot. No one has reverse-engineered the VGA blob yet, so ATI GPUs are not supported by Libreboot. 
-
-> **Note:** Truthfully, since everything else works, you can still use the computer headlessly through the serial port, using an ssh console. But obviously that sucks.
+Some ThinkPads were equipped with an ATI GPU for higher graphics performance, especially the SXGA Flexview models and all T60p models. Unfortunately, ThinkPad T60/T60p laptops with an ATI GPU require proprietary VGA blobs (extracted from the stock Lenovo BIOS) for the display to work with Coreboot.
 
 You have three options:
 
