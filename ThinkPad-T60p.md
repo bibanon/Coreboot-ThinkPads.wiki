@@ -14,7 +14,7 @@ You have three options:
 
 ## Replace ATI Motherboard with Intel Motherboard
 
-If you do not want any proprietary blobs on your T60, you'll just have to replace the motherboard with an Intel board. This is a long process that requires you to completely disassemble the T60. It will not be easy for beginners, but if you've worked with laptops before, it will be ok.
+If you do not want any proprietary blobs on your T60, the only option (at the moment) is to replace motherboard with an Intel board. This is a long process that requires complete disassembly. It's not easy for beginners, but as long as you take caution and follow the service manual, it will be ok.
 
 Follow the [Hardware Maintenence Manual](http://download.lenovo.com/ibmdl/pub/pc/pccbbs/mobiles_pdf/42t7844_03.pdf) to completely dissassemble your T60.
 
