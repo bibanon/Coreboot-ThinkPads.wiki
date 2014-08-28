@@ -8,9 +8,10 @@ You have three options:
 
 ## Patching/Installing Coreboot
 
-* [[T60p Extract VGABIOS]] - Using Linux, we can try and obtain the VGABIOS straight from memory.
-  * [[T60p Extract VGABIOS From Backup]] - Alternatively, we can extract the VGABIOS from a BIOS backup.
-* [[T60p Build Coreboot]] - Finally, we inject the VGABIOS into Libreboot source code.
+* [[T60p Extract VGABIOS]] - Using Linux, dump the VGABIOS straight from memory.
+  * [[T60p Extract VGABIOS From Backup]] - Alternatively, extract the VGABIOS from a BIOS backup.
+* [[T60p Build Coreboot]] - Inject the VGABIOS into Libreboot source code and create your custom ROM.
+* [[T60p Flash Coreboot]] - Finally, install Coreboot.
 
 ## Replace ATI Motherboard with Intel Motherboard
 
