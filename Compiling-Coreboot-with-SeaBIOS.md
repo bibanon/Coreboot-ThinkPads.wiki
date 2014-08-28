@@ -1,4 +1,4 @@
-## Compile Coreboot with SeaBIOS (optional)
+## Compile Libreboot with SeaBIOS (optional)
 
 Libreboot uses the GRUB2 payload in it's Coreboot image, but for the first flash, it is preferable to use SeaBIOS.
 
@@ -6,7 +6,7 @@ Libreboot uses the GRUB2 payload in it's Coreboot image, but for the first flash
 
         sudo apt-get install libncurses-dev iasl libc6-dev-i386 svn
 
-2. Grab a copy of the coreboot source code:
+2. Grab a copy of the [Libreboot source code.](http://libreboot.org/docs/release.html)
 
 3. In the `coreboot` folder, change the entire `Payload` section in `.config` to the text shown below. This will embed SeaBIOS into coreboot, rather than GRUB2.
 
