@@ -41,5 +41,5 @@ Due to Intel Management Firmware, proprietary blobs are required for newer Intel
 Compiling Coreboot
 ------------------
 
-* [[Compiling Coreboot with SeaBIOS]]
+* [[Compiling Libreboot with SeaBIOS]]
 * [[Compiling GRUB2 for Coreboot]]
