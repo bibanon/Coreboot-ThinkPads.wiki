@@ -10,6 +10,12 @@ You have two options:
 * **Install Coreboot with proprietary blobs**, using the VGABIOS blob from the Lenovo BIOS.
 * **Help reverse engineer the proprietary blob and ATI microcode** - This is not as impossible as it sounds, a similar process was done for the Intel GPU of the Libreboot ThinkPads. That said, it does require some advanced skills far beyond that of a layman. 
 
+## Installing Coreboot
+
+* [[T60p Extract VGABIOS]] - Using Linux, we can try and obtain the VGABIOS straight from memory.
+  * [[T60p Extract VGABIOS From Backup]] - Alternatively, we can extract the VGABIOS from a BIOS backup.
+* [[T60p Build Coreboot]] - Finally, we inject the VGABIOS into Libreboot source code.
+
 ## Replace ATI Motherboard with Intel Motherboard
 
 If you do not want any proprietary blobs on your T60, you'll just have to replace the motherboard with an Intel board. This is a long process that requires you to completely disassemble the T60. It will not be easy for beginners, but if you've worked with laptops before, it will be ok.
