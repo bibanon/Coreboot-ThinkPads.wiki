@@ -5,7 +5,7 @@ A larger list of supported laptops can be found at the [Libreboot website.](http
 * ThinkPad T60 with **Intel GPU**
   * T60 systems with **XGA (1024x768) screens** are NOT supported for some reason. But you'd definitely want to upgrade them to SXGA+, UXGA, or even QXGA Flexview displays anyway. Follow the **T60 Screen Upgrade Guide** for more details.
 
-### Not supported
+### Not supported/Untested
 
 * ThinkPad T60/T60p with **ATI discrete GPU** and any screen
   * These motherboards are NOT supported by Libreboot, since they require proprietary blobs to display graphics. If you have one, you should replace the motherboard with an Intel one (costs about $20-50).
