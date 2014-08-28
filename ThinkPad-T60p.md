@@ -10,7 +10,7 @@ You have three options:
 * **Replace the ATI Motherboard with an Intel Motherboard.** Not to worry, though; T60 Intel GPU boards go for only $10-30. It's not the easiest replacement, but as long as you follow the steps, everything will be fine.
 * **Help reverse engineer the proprietary blob and ATI microcode** - This is not as impossible as it sounds, a similar process was done for the Intel GPU of the Libreboot ThinkPads. That said, it does require some advanced skills far beyond that of a layman. 
 
-## Patching and Installing Coreboot
+## Patching/Installing Coreboot
 
 * [[T60p Extract VGABIOS]] - Using Linux, we can try and obtain the VGABIOS straight from memory.
   * [[T60p Extract VGABIOS From Backup]] - Alternatively, we can extract the VGABIOS from a BIOS backup.
