@@ -28,7 +28,7 @@ Libreboot uses the GRUB2 payload in it's Coreboot image, but for the first flash
 
 * [Trisquel Forums - X60 Flashing Guide is hard to understand](http://trisquel.info/en/forum/coreboot-flashing)
 * [Coreboot Wiki - Compiling Coreboot](http://www.coreboot.org/Build_HOWTO)
-* [Coreboot Wiki - Fchmmr's Guide to compiling Coreboot for X60 with GRUB2 Payload and no nonfree binaries](http://www.coreboot.org/User:Fchmmr)
+* [Coreboot Wiki - Fchmmr's Guide to compiling Coreboot for X60 with GRUB2 Payload and no nonfree binaries](http://www.coreboot.org/index.php?title=User:Fchmmr&oldid=13694)
 
 ## Modify Coreboot ROM
 
