@@ -54,6 +54,6 @@ Platform specific data for x86 compliant option rom:
   Entry point for INIT function: 0x27d
 ```
 
-4. From this example, the `(<vendor_id>,<device_id>)` for the T60 with ATI GPU is `(1002,7145)` . Remember these numbers for the next step.
+4. From this example, the `(<vendor_id>,<device_id>)` for the T60 with ATI GPU is `(1002,7145)` . Remember these numbers when building Coreboot.
 
 * Source: [Coreboot Wiki - Extracting VGABIOS from the System](http://www.coreboot.org/VGA_support#Extracting_from_the_system_.28if_everything_else_fails.29)
