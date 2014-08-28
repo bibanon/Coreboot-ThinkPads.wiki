@@ -59,15 +59,11 @@ Check [the ROMs section](http://www.libreboot.org/docs/#rom) from the official L
 
 > **Note:** For a detailed explanation of how this process works, see the file `Software-Flashing-Process-i945.md` .  
 
-> **Note:** The BIOS chip no longer needs to be visually identified before installation. Libreboot now offers two prepatched `flashrom` binaries, `flashrom_lenovobios_sst` and `flashrom_lenovobios_macronix`.
-
-If you are flashing Libreboot for the first time, on an unmodified ThinkPad running Lenovo's BIOS, you will need to follow this special process.
-
----
-
-* Source: [Libreboot Documentation - How to flash Libreboot on a Lenovo BIOS](http://www.libreboot.org/docs/#flashrom_lenovobios)
+If you are flashing Libreboot for the first time (on an unmodified ThinkPad running Lenovo's BIOS), follow the steps below.
 
 ## Back up Official Lenovo BIOS
+
+> **Note:** The BIOS chip no longer needs to be visually identified before installation. Libreboot now offers two prepatched `flashrom` binaries, `flashrom_lenovobios_sst` and `flashrom_lenovobios_macronix`.
 
 It is strongly recommended to back up the BIOS image from the motherboard, just in case the Lenovo BIOS needs to be restored. 
 
@@ -229,3 +225,7 @@ The next time you boot the machine, the buzz will be gone.
 Powertop will not work immediately, it has to collect measurement data before implementing it's features, which will be stored in `/var/cache/powertop/saved_parameters.powertop` Leave the laptop running on battery for a while, and Powertop will figure something out sooner or later.
 
 * Source: [Arch Linux Wiki - Powertop](https://wiki.archlinux.org/index.php/powertop#Troubleshooting)
+
+## Sources
+
+* [Libreboot Documentation - How to flash Libreboot on a Lenovo BIOS](http://www.libreboot.org/docs/#flashrom_lenovobios)
