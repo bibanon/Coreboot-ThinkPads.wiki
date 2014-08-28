@@ -25,13 +25,13 @@ We will need to modify the Libreboot scripts to use the VGABIOS, and possibly so
 
 2. Return to the `libreboot_src` folder. Find this line in the `build` file:
 
-	# move those into coreboot directory:
-	mv grub.elf ../coreboot
+        # move those into coreboot directory:
+        mv grub.elf ../coreboot
 
 3. Edit the `./build` script to move the `vgabios.bin` file over to `../coreboot` . 
 
-	# move those into coreboot directory:
-	cp -f vgabios.bin ../coreboot
+        # move those into coreboot directory:
+        cp -f vgabios.bin ../coreboot
 
 4. Now that all the mods have been made, run `./build`.
 
