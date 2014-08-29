@@ -36,7 +36,7 @@ Due to Intel Management Firmware, proprietary blobs are required for newer Intel
 * [[ThinkPad T430/X230|ThinkPad X230]]
 * [[ThinkPad X201]]
 * [[ThinkPad X200]]
-* [[ThinkPad T60p (Nvidia GPU)|ThinkPad T60p]]
+* [[ThinkPad T60p (ATI GPU)|ThinkPad T60p]]
 
 Compiling Coreboot
 ------------------
