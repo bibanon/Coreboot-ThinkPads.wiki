@@ -30,27 +30,26 @@ In this method, SeaBIOS will be used. SeaBIOS will display perfectly unlike on L
 
         make menuconfig
 
-8. Enter the **Payload** menu. (add instructions to enable SeaBIOS...)
+8. Enter the **Payload** menu. Go to the **Add a Payload** submenu and choose SeaBIOS instead of GRUB2.
 
-9. Enter the **Chipset** menu, and enable the following settings:
+        Add a payload -->
+         [ ] GRUB2
+         [*] SeaBIOS
 
-        Chipset  --->
-         [*] Setup bridges on path to VGA adapter 
-         [*] Run VGA option ROMs
-         Option ROM execution type (Native mode)  --->
-
-10. Enter the **VGABIOS** menu, and enable the following settings. Use the VGA PCI IDs given when you dumped the `vgabios.bin`:
+9. Enter the **VGABIOS** menu, and enable the following settings. Use the VGA PCI IDs given when you dumped the `vgabios.bin`:
 
         VGA BIOS  --->
          [*] Add a VGA BIOS image
          (vgabios.bin) VGA BIOS path and filename
          (1002,7145) VGA device PCI IDs
 
-11. Now exit configuration, and run `make` to build a Coreboot ROM.
+> **Note:** SeaBIOS automatically detects and autoruns VGABIOS binaries. If you are not using SeaBIOS as the payload (e.g. GRUB2), you will have to enable **Device/Run VGA Option ROMs**, so that Coreboot will run the VGABIOS itself.
+
+10. Now exit configuration, and run `make` to build a Coreboot ROM.
 
         make
 
-12. Flash that Coreboot ROM [[by following these instructions.|ThinkPad T60#libreboot first flash]]
+11. Flash that Coreboot ROM [[by following these instructions.|ThinkPad T60#libreboot first flash]]
 
 * Source: [Coreboot Wiki - VGA Support](http://www.coreboot.org/VGA_support)
 
