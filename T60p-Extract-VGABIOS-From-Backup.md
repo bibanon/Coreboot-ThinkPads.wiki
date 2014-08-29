@@ -174,12 +174,3 @@ Platform specific data for x86 compliant option rom:
 ```
 
 * Source: [Coreboot Wiki - VGABIOS Blob Extraction](http://www.coreboot.org/VGA_support#How_to_retrieve_a_good_video_bios)
-
-## Build Coreboot with the Blob
-
-Next, we must inject this VGABIOS into Coreboot source code (with all proprietary blobs), and build a custom ROM.
-
-We must use Coreboot instead of Libreboot source code, since [ATI proprietary microcode is required for GPU acceleration.](https://libreplanet.org/wiki/Group:Hardware/Laptops_Comparison#Someone_needs_to_write_a_free_replacement_for_some_parts)
-
-> **Note:** [Coreboot should not execute the VGA BIOS](http://www.coreboot.org/pipermail/coreboot/2011-November/067405.html), the file should only be
-added. You may need to change the defaults for this.
