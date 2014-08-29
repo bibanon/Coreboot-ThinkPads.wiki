@@ -36,14 +36,14 @@ In this method, SeaBIOS will be used. SeaBIOS will display perfectly unlike on L
          [ ] GRUB2
          [*] SeaBIOS
 
+> **Note:** [SeaBIOS automatically detects and runs VGABIOS binaries on it's own.](http://www.coreboot.org/pipermail/coreboot/2011-November/067405.html) If you are not using SeaBIOS as the payload (e.g. GRUB2), enable **Device/Run VGA Option ROMs**, so that Coreboot will run the VGABIOS itself.
+
 9. Enter the **VGABIOS** menu, and enable the following settings. Use the VGA PCI IDs given when you dumped the `vgabios.bin`:
 
         VGA BIOS  --->
          [*] Add a VGA BIOS image
          (vgabios.bin) VGA BIOS path and filename
          (1002,7145) VGA device PCI IDs
-
-> **Note:** [SeaBIOS automatically detects and autoruns VGABIOS binaries.](http://www.coreboot.org/pipermail/coreboot/2011-November/067405.html) If you are not using SeaBIOS as the payload (e.g. GRUB2), enable **Device/Run VGA Option ROMs**, so that Coreboot will run the VGABIOS itself.
 
 10. Now exit configuration, and run `make crossgcc` to build the Coreboot toolchain. (The Coreboot toolchain is used since many distro toolchains have been modified and are incompatible with Coreboot)
 
