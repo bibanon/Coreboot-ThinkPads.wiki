@@ -8,7 +8,7 @@ In this method, SeaBIOS will be used. SeaBIOS will display perfectly unlike on L
 
 1. Install all the packages required to build Coreboot:
 
-        sudo apt-get install libncurses-dev iasl libc6-dev-i386 git
+        sudo apt-get install libncurses-dev iasl libc6-dev bison flex git
 
 2. Then, clone the Coreboot source code with Git:
 
@@ -45,7 +45,11 @@ In this method, SeaBIOS will be used. SeaBIOS will display perfectly unlike on L
 
 > **Note:** SeaBIOS automatically detects and autoruns VGABIOS binaries. If you are not using SeaBIOS as the payload (e.g. GRUB2), you will have to enable **Device/Run VGA Option ROMs**, so that Coreboot will run the VGABIOS itself.
 
-10. Now exit configuration, and run `make` to build a Coreboot ROM.
+10. Now exit configuration, and run `make crossgcc` to build the Coreboot toolchain. (The Coreboot toolchain is used since many distro toolchains have been modified and are incompatible with Coreboot)
+
+        make crossgcc
+
+11. Run `make` to build coreboot.
 
         make
 
