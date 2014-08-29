@@ -1,4 +1,4 @@
-This method extracts the VGABIOS blob from the Lenovo BIOS on your own laptop. The VGABIOS is probably unique to every laptop.
+This method extracts the VGABIOS blob from a backup of the Lenovo BIOS
 
 This is the most reliable method, since:
 
@@ -140,14 +140,38 @@ Now that the option roms `oprom_?.rom` have been extracted, we must search for t
 
         sudo apt-get install fcode-utils
 
-2. Use the `romheaders` tool to check the properties of each option rom. Repeat this step for all `oprom_?.rom` files.
+2. Use the `romheaders` tool to check the properties of `oprom_0.rom` .
 
         romheaders oprom_0.rom
-        romheaders oprom_1.rom
-        romheaders oprom_2.rom
-           # and so on...
 
-3. Check the output of the `romheaders` tool to see which one is the VGABIOS. 
+3. The `romheaders` tool should output something similar to the below.
+
+```
+Image 1:
+PCI Expansion ROM Header:
+  Signature: 0x55aa (Ok)
+  CPU unique data: 0x7f 0xe9 0x77 0x02 0x00 0x00 0x00 0x00
+                   0x00 0x00 0x00 0x00 0x00 0x00 0x00 0x00
+  Pointer to PCI Data Structure: 0x0238
+
+PCI Data Structure:
+  Signature: 0x50434952 'PCIR' (Ok)
+  Vendor ID: 0x1002
+  Device ID: 0x7145
+  Vital Product Data:  0x0000
+  PCI Data Structure Length: 0x0018 (24 bytes)
+  PCI Data Structure Revision: 0x00
+  Class Code: 0x030000 (VGA Display controller)
+  Image Length: 0x007f blocks (65024 bytes)
+  Revision Level of Code/Data: 0x090c
+  Code Type: 0x00 (Intel x86)
+  Last-Image Flag: 0x80 (last image in rom)
+  Reserved: 0x0000
+
+Platform specific data for x86 compliant option rom:
+  Initialization Size: 0x7f (65024 bytes)
+  Entry point for INIT function: 0x27d
+```
 
 * Source: [Coreboot Wiki - VGABIOS Blob Extraction](http://www.coreboot.org/VGA_support#How_to_retrieve_a_good_video_bios)
 
