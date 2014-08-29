@@ -22,7 +22,7 @@ In this method, SeaBIOS will be used. SeaBIOS will display perfectly unlike on L
 
 5. Copy that `config` file to the `coreboot` source code folder (cloned from Git).
 
-6. Rename the `config` file to `.config` (overwrite the existing file). `.config` will become a hidden file.
+6. Rename the `config` file to `.config` . `.config` will become a hidden file.
 
 > **Note:** Libreboot's T60 config file for Coreboot has most options preset, reducing our workload.
 
