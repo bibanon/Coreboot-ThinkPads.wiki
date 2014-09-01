@@ -1,3 +1,5 @@
+The ThinkPad X60 is the first Libreboot laptop, and the only laptop series where every model is guaranteed to work with Libreboot.
+
 ## Preperation
 
 * For best results, install a **Debian-based Linux distro.** The Libreboot team recommends **Trisquel 6** (32-bit), but plain-old Ubuntu or Debian would work.
