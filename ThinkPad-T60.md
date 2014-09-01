@@ -1,3 +1,7 @@
+The ThinkPad T60 is one of the classic ThinkPads, built in the IBM tradition, and the last system to have a Flexview IPS 4:3 high resolution screen. It is the best Libreboot laptop of them all.
+
+However, due to major limitations of Libreboot, the T60 requires extensive hardware modification, and rare screens to be installed.
+
 ## Supported Laptops
 
 A larger list of supported laptops can be found at the [Libreboot website.](http://libreboot.org/docs/index.html#supported_t60_list)
