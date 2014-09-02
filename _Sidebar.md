@@ -31,7 +31,7 @@ Most Intel Chromebooks come with Coreboot preinstalled. SeaBIOS can optionally b
 
 ### ThinkPads
 
-Due to Intel Management Firmware, proprietary blobs are required for newer Intel motherboards to even power up; thus, they will never be supported by Libreboot.
+These require hardware flashing. Due to Intel Management Firmware, proprietary blobs are required for newer Intel motherboards to even power up.
 
 * [[ThinkPad T430/X230|ThinkPad X230]]
 * [[ThinkPad X201]]
