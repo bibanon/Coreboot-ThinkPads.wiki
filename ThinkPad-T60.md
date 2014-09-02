@@ -7,7 +7,7 @@ However, due to major limitations of Libreboot, the T60 requires extensive hardw
 A larger list of supported laptops can be found at the [Libreboot website.](http://libreboot.org/docs/index.html#supported_t60_list)
 
 * ThinkPad T60 with **Intel GPU**
-  * T60 systems with **XGA (1024x768) screens** are NOT supported for some reason (the Libreboot team is working on it) But it's worth updating them to SXGA+, UXGA, or even QXGA Flexview displays anyway. Follow the **T60 Screen Upgrade Guide** for more details.
+  * T60 systems with **XGA (1024x768) screens** are NOT supported for some reason (the Libreboot team is [working on it](http://libreboot.org/docs/future/index.html#lcd_i945_incompatibility)) But it's worth updating them to SXGA+, UXGA, or even QXGA Flexview displays anyway. Follow the **T60 Screen Upgrade Guide** for more details.
 
 Make sure you identify the exact model of the laptop you have!
 
