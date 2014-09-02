@@ -1,4 +1,4 @@
-The ThinkPad T60 is one of the classic ThinkPads, built in the IBM tradition, and the last system to have a Flexview IPS 4:3 high resolution screen. It is the best Libreboot laptop of them all.
+The ThinkPad T60 is one of the classic ThinkPads, built in the IBM tradition, and the last system to have a Flexview IPS 4:3 high resolution screen. Most T60 motherboards can be upgraded to Core 2 Duo 64-bit CPUs (found used for $3-15), increasing their longevity. It is probably the best Libreboot laptop of them all.
 
 However, due to major limitations of Libreboot, the T60 requires extensive hardware modification, and rare screens to be installed.
 
@@ -232,6 +232,30 @@ The next time you boot the machine, the buzz will be gone.
 Powertop will not work immediately, it has to collect measurement data before implementing it's features, which will be stored in `/var/cache/powertop/saved_parameters.powertop` Leave the laptop running on battery for a while, and Powertop will figure something out sooner or later.
 
 * Source: [Arch Linux Wiki - Powertop](https://wiki.archlinux.org/index.php/powertop#Troubleshooting)
+
+### Installing a Core 2 Duo CPU
+
+Most ThinkPad T60 CPUs come with Core Duo 32-bit chips, but most motherboards (rev3) can have it replaced with Core 2 Duo 64-bit chips. A 64-bit system is critical, since 32-bit support is slowly being phased out as the years go by.
+
+[How to buy used CPUs on eBay](http://www.ebay.com/gds/How-to-Buy-a-Used-CPU-Processor-/10000000177329904/g.html)
+
+CPUs 
+
+As long as the CPU has been kept cool throughout it's lifetime, it should be ok 
+
+---
+
+* T5500/5600 with 2MB L2 cache
+  * T5500 costs only $3 on average, with performance only marginally lower than the T5600.
+  * T5600 costs $6 on average, and is the best low cost option. However, the T7200 adds 2MB of L2 cache, which seriously helps with performance. It's not worth penny pinching on.
+* T7200/7400/7600 with 4MB L2 cache.
+  * T7200 costs $14 on average and is most cost effective.
+  * The [performance difference between the T7200 and T7600 is marginal](http://cpuboss.com/cpus/Intel-Core2-Duo-T7600-vs-Intel-Core2-Duo-T7200), yet the T7600 is rarer and costs $45 on average. Save that money for an SSD.
+
+---
+
+* [Lenovo Forums - T60 Processor Upgrade](http://forums.lenovo.com/t5/T61-and-prior-T-series-ThinkPad/T60-Processor-Upgrade/td-p/552303)
+* [ThinkPad Forums - T60 Upgrade to C2D](http://forum.thinkpads.com/viewtopic.php?t=61953)
 
 ## Sources
 
