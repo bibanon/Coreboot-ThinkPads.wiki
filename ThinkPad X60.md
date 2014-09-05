@@ -17,7 +17,7 @@ The ThinkPad X60 is the first Libreboot laptop, and the only laptop series where
 
         cd libreboot_bin
 
-## Install and Make Dependencies (DEB-based Distros)
+## Install and Make Dependencies
 
 The `flashrom` and `bucts` programs require a few dependencies.
 
