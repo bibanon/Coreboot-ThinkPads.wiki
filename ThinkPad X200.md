@@ -1,1 +1,0 @@
-There are rumors that the Roka RK9 (which has the exact same chipset as the X200) can have Intel ME disabled. The Libreboot team is [currently investigating the possibility.](http://libreboot.org/docs/release.html#noncritical_tasks)
