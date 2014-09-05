@@ -17,16 +17,20 @@ The ThinkPad X60 is the first Libreboot laptop, and the only laptop series where
 
         cd libreboot_bin
 
-## Install Dependencies (DEB-based Distros)
+## Install and Make Dependencies (DEB-based Distros)
 
 The `flashrom` and `bucts` programs require a few dependencies.
 
-Use the following commands for DEB-based distros (Trisquel, Ubuntu, Debian, etc):
+* For DEB-based distros (Trisquel, Ubuntu, Debian, etc):
+  * `sudo ./dep-trisquel`
+* For Arch-based distros (Parabola, Arch Linux, etc):
+  * `sudo ./dep-parabola`
+* Other Linux distros will need to find the corresponding dependencies on their own.
 
-        sudo ./builddeb-flashrom
-        sudo ./builddeb-bucts
+Next, we actually have to build `flashrom` and `bucts` from source code. The Libreboot developers have made a nice build script that does this automatically:
 
-Other Linux distros will need to find the corresponding dependencies on their own.
+    sudo ./builddeps-flashrom
+    sudo ./builddeps-bucts
 
 ## Find the Right ROM
 
@@ -36,8 +40,6 @@ Choose the ROM with your laptop's keyboard layout (US or UK, QWERTY or DVORAK). 
 
 * `bin/x60/` - ThinkPad X60/X60s
 * `bin/x60t/` - ThinkPad X60 Tablet
-* `bin/t60/` - ThinkPad T60 Series with Intel GPU (14" 4:3, 15" 4:3)
-* `bin/macbook21/` - MacBook2,1
 
 Once you know which ROM to use, remember it's directory path for the next step (ex. `bin/x60/libreboot_serial_usqwerty.rom` )
 
