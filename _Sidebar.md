@@ -9,11 +9,15 @@ They contain no proprietary blobs of any kind, and have the best support for FSF
 
 * [[ThinkPad X60, X60 Tablet|ThinkPad X60]]
 * [[ThinkPad T60 (Intel GPU)|ThinkPad T60]]
-* [[Hardware Flashing]]
 
 ### Macbooks
 
 * [[Macbook 2,1|Macbook 2 1]]
+
+### Other Tutorials
+
+* [[Hardware Flashing]]
+* [Installing Trisquel with Full Disk Encryption](http://dev.libreboot.org/docs/howtos/encrypted_trisquel.html)
 
 Coreboot Laptops
 ----------------
