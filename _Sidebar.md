@@ -9,6 +9,7 @@ They contain no proprietary blobs of any kind, and have the best support for FSF
 
 * [[ThinkPad X60, X60 Tablet|ThinkPad X60]]
 * [[ThinkPad T60 (Intel GPU)|ThinkPad T60]]
+* [[Hardware Flashing]]
 
 ### Macbooks
 
@@ -38,7 +39,7 @@ These require hardware flashing. Due to Intel Management Firmware, proprietary b
 * [[ThinkPad X200]]
 * [[ThinkPad T60p (ATI GPU)|ThinkPad T60p]]
 
-Compiling Coreboot
+Build Notes
 ------------------
 
 * [[Compiling Libreboot with SeaBIOS]]
