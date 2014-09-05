@@ -19,7 +19,7 @@ The ThinkPad X60 is the first Libreboot laptop, and the only laptop series where
 
 ## Install and Make Dependencies
 
-The `flashrom` and `bucts` programs require a few dependencies.
+The `flashrom` and `bucts` programs require a few dependencies. Install them automatically with the Libreboot `builddeb` scripts.
 
 * For DEB-based distros (Trisquel, Ubuntu, Debian, etc):
   * `sudo ./dep-trisquel`
