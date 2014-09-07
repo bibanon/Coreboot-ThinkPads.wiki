@@ -1,0 +1,95 @@
+http://www.coreboot.org/Board:lenovo/x200
+
+The ThinkPad X200 and X201 are particularly desirable candidates for Coreboot/Libreboot, since they have a 16:10 aspect ratio with an option to install a beautiful 1280x800 IPS screen, just like that of the Flexview T60 systems.
+
+There are rumors that the Roka RK9 (which has the exact same chipset as the X200) can have Intel ME disabled. The Libreboot team is [currently investigating the possibility.](http://libreboot.org/docs/release.html#noncritical_tasks) If it works out, the R400, which uses the same chipset, could also be compatible.
+
+## AFFS (IPS) Screen Mod for X200/X201 (non-tablet)
+
+The ThinkPad X200/X201 laptops are capable of using a very high quality AFFS/IPS BOE-Hydis screen (with CCFL backlight), which has a resolution of 16:10 1280x800. This screen is much brighter, has better viewing angles, and better color reproduction than the typical TN panel.
+
+Many users prefer the normal X200/X201 to the tablet version, since it is lighter, cheaper to get, and uses full voltage CPU, unlike the low-voltage CPUs on the tablets.
+
+### Purchase an AFFS Screen
+
+Try to find a screen *without a glass touchscreen*; the seller will say that in their listing. Otherwise, you'll just have [to carefully slice off the glass with a craft knife](http://forum.thinkpads.com/viewtopic.php?p=566450#p566450) (Be careful, it uses very strong 3M VHB tape).
+
+There are two types of screens: Matte and Glossy. The matte screens have an anti-glare layer, just like the current one on your laptop. The glossy screens don't have that layer and reflect light a little more, just like your smartphone or consumer laptop.
+
+Finally, if the panel was heavily used in the past, the CCFL bulb has probably dimmed considerably. Buy a brand new panel if you want a fresh bulb.
+
+Search for these part numbers on eBay:
+
+* `HV121WX4-120` - BOE-Hydis: Matte, AFFS, CCFL, 1280x800
+* `HV121WX4-110` - BOE-Hydis: Glossy, AFFS, CCFL, 1280x800
+* `HV121WX4-100` - BOE-Hydis: Glossy, AFFS, CCFL, 1280x800
+* `LTN121AP02-001` - Samsung: Matte, PVA, CCFL, 1280x800
+  * PVA Screens have [far higher contrast than AFFS and same great colors](http://forum.thinkpads.com/viewtopic.php?p=596430), but the viewing angles are a little worse (still way better than the default TN panel). Also, this screen is cheaper and more common. It just depends on what you prefer.
+
+### Check Model Type
+
+Unfortunately, any X200/X201 that comes with an LED screen must replace their cable and inverter with a CCFL-compatible version to work with AFFS screens (since the X200 Tablet LED screens are not compatible). 
+
+In general, most X200 systems have CCFL (though there are exceptions), and all X201 systems have LED.
+
+To see which version you have, check the bottom of the ThinkPad. 
+
+* If your ThinkPad has a warning label that states `and a lamp that contains mercury`, you have a CCFL version. Just plug the new screen in and go.
+* If your ThinkPad does not have such a warning label, you have an LED version. Make sure to buy a CCFL cable and inverter to replace your current LED cable and inverter.
+
+### Replacing the Cable and Inverter (LED versions only)
+
+> **Note:** If your X200/X201 came with a CCFL screen, skip this step.
+
+Find these part numbers on eBay, and purchase them:
+
+* `44C9909` - CCFL LVDS cable with bluetooth and camera connections
+* `42W8009` or `42W8010` - Inverter
+
+(see HMM for instructions on replacing inverter and cable...)
+
+### Replacing the screen
+
+(check HMM)
+
+### Gallery
+
+* [yak's X200 AFFS -120 Mod](https://plus.google.com/photos/117436154327433424940/albums/5473327422531672289?banner=pwa)
+
+### Sources
+
+* [ThinkPad Forums - Matte AFFS Panel on X200](http://forum.thinkpads.com/viewtopic.php?f=2&t=84941)
+* [ThinkPad Forums - Parts for X200 AFFS Mod](http://forum.thinkpads.com/viewtopic.php?p=660662#p660662)
+
+## X200s AFFS Mod
+
+The X200s/X201s models with 1440x900 WXGA+ screens are [too thin to use the thicker AFFS screen.](http://forum.thinkpads.com/viewtopic.php?p=618928#p618928) You will have to replace the entire lid with one from a regular X200/X201 to use this screen.
+
+## X200/X201 Tablet AFFS/IPS Screens
+
+All X200/X201 Tablet laptops come with an AFFS/IPS screen by default. However, the X200/X201 Tablet is capable of using LED backlit AFFS screens, which are superior since the CCFL bulbs will go dim with time.
+
+### AFFS LED Screen Upgrade
+
+First, buy one of the LED screens below from eBay (make sure the digitizer/touch panel is attached):
+
+* [TabletPCReview - The Definitive X200 Tablet LCD Panel Resource](http://forum.tabletpcreview.com/lenovo-ibm/31644-definitive-x200-tablet-lcd-panel-resource.html)
+
+Then, replace the CCFL cable and inverter with the LED versions:
+
+* need parts number
+
+## X200/X200s/X200T Motherboard Upgrade to X201/X201s/X201T
+
+The ThinkPad X201 motherboard is a drop in replacement for the X200 motherboard; even if you did the AFFS mod. The X201 board offers these improvements:
+
+* **Core i3/i5/i7** - 1st generation - Far more powerful, and more power efficient than Core 2 Duo.
+* **DDR3 RAM** - DDR3 RAM is faster, cheaper, and more common than DDR2 RAM.
+
+---
+
+You will need to replace the X200 palmrest with an X201 palmrest; which includes a touchpad.
+
+[Lenovo Hardware Maintenance Manual - X200/X200s and X201/X201s](http://download.lenovo.com/ibmdl/pub/pc/pccbbs/mobiles_pdf/x200_x200s_x200si_x201_x201i_x201s_hmm_en_43y6632_10.pdf)
+
+* Source: [ThinkPad Forums - Another successful X200->X201 Transformation](http://forum.thinkpads.com/viewtopic.php?f=43&t=104597)
