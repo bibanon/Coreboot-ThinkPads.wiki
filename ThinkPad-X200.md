@@ -87,7 +87,7 @@ Then, replace the CCFL cable and inverter with the LED versions:
 The ThinkPad X201 motherboard is a drop in replacement for the X200 motherboard; even if you did the AFFS mod. The X201 board offers these improvements:
 
 * **Core i3/i5/i7** - 1st generation - Far more powerful, and more power efficient than Core 2 Duo.
-* **DDR3 RAM** - DDR3 RAM is faster, cheaper, and more common than DDR2 RAM.
+* **Touchpad Support** - The X201 palmrest contains a multitouch touchpad.
 
 ---
 
