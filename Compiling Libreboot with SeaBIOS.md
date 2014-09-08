@@ -1,4 +1,4 @@
-> **Note:** This method is outdated, since Libreboot has integrated a modified SeaBIOS (so VGABIOS is no longer required) into it's latest builds.
+> **Note:** This method is outdated, since Libreboot has integrated a modified SeaBIOS into it's latest builds, so a VGABIOS is no longer required.
 
 Libreboot uses the GRUB2 payload in it's Coreboot image. However, SeaBIOS may be necessary to boot non-Linux operating systems.
 
