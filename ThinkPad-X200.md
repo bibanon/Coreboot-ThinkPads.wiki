@@ -29,6 +29,9 @@ Unfortunately, a hardware flasher is required to install Coreboot on the X200 se
   * ThinkPad X200s
   * ThinkPad X200 Tablet - Currently the digitizer doesn't work... should probably check the X60 Tablet for compatible code?
 * ThinkPad R400 (untested)
+* ThinkPad X201
+  * ThinkPad X201s
+  * ThinkPad X201 Tablet
 
 ## AFFS (IPS) Screen Mod for X200/X201 (non-tablet)
 
