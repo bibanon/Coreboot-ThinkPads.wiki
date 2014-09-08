@@ -32,11 +32,9 @@ Unfortunately, a hardware flasher is required to install Coreboot on the X200 se
   * ThinkPad X201s
   * ThinkPad X201 Tablet
 
----
+### Possible Supported Variants
 
-Possible support:
-
-* ThinkPad R400 (untested)
+* [ThinkPad R400](http://www.coreboot.org/pipermail/coreboot/2013-November/076695.html)
 * ThinkPad T400
   * ThinkPad T400s
 * ThinkPad T410
