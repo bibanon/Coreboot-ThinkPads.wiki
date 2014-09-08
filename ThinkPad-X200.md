@@ -1,4 +1,4 @@
-The **ThinkPad X200** Series is a particularly desirable candidate for Coreboot/Libreboot, since they have a 16:10 aspect ratio with an option to install a beautiful 1280x800 IPS screen, with the same quality as that of the Flexview T60 systems.
+The **ThinkPad X200/X201** Series is a particularly desirable candidate for Coreboot/Libreboot, since they have a 16:10 aspect ratio with an option to install a beautiful 1280x800 IPS screen, with the same quality as that of the Flexview T60 systems.
 
 ## Possible Libreboot Support
 
