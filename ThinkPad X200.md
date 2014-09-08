@@ -2,7 +2,7 @@ The **ThinkPad X200** Series is a particularly desirable candidate for Coreboot/
 
 ## Possible Libreboot Support
 
-There are rumors that the Roka RK9 (which has the exact same chipset as the X200) can have Intel ME disabled. The Libreboot team is [currently investigating the possibility.](http://libreboot.org/docs/release.html#noncritical_tasks) 
+There are rumors that the Roka RK9 (which has the exact same chipset as the X200) can have Intel ME disabled. The Libreboot team is [currently investigating the tantalizing possibility](http://libreboot.org/docs/release.html#noncritical_tasks) of adding a powerful laptop to the Libreboot family.
 
 If it works out, the ThinkPad R400, which uses the same chipset, could also be compatible.
 
