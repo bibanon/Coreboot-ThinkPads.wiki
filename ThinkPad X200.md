@@ -1,8 +1,36 @@
 http://www.coreboot.org/Board:lenovo/x200
 
-The ThinkPad X200 and X201 are particularly desirable candidates for Coreboot/Libreboot, since they have a 16:10 aspect ratio with an option to install a beautiful 1280x800 IPS screen, with the same quality as that of the Flexview T60 systems.
+The ThinkPad X200 Series is a particularly desirable candidate for Coreboot/Libreboot, since they have a 16:10 aspect ratio with an option to install a beautiful 1280x800 IPS screen, with the same quality as that of the Flexview T60 systems.
 
-There are rumors that the Roka RK9 (which has the exact same chipset as the X200) can have Intel ME disabled. The Libreboot team is [currently investigating the possibility.](http://libreboot.org/docs/release.html#noncritical_tasks) If it works out, the R400, which uses the same chipset, could also be compatible.
+## Possible Libreboot Support
+
+There are rumors that the Roka RK9 (which has the exact same chipset as the X200) can have Intel ME disabled. The Libreboot team is [currently investigating the possibility.](http://libreboot.org/docs/release.html#noncritical_tasks) 
+
+If it works out, the ThinkPad R400, which uses the same chipset, could also be compatible.
+
+## Installing Coreboot
+
+For now, the ThinkPad X200 works with Coreboot, and requires these proprietary blobs:
+
+* **CPU Microcode** - Intel's proprietary microcode patches for issues with CPUs. Sometimes necessary to prevent CPUs from malfunctioning.
+* **VGA Option ROM** (optional) - Only needed for SeaBIOS, after boot most payloads will work without VGABIOS.
+* **Intel ME** (Management Engine) - Enterprise laptop management chip. Leave as is.
+* **Intel EC** (Embedded Controller) - Leave as is.
+
+Unfortunately, a hardware flasher is required to install Coreboot on the X200 series.
+
+
+
+* [Coreboot Wiki - ThinkPad X200](http://www.coreboot.org/Board:lenovo/x200)
+* [Phoronix - The Lenovo X200 Now Works With Coreboot](http://www.phoronix.com/scan.php?page=news_item&px=MTc2MjE)
+* [Anzwix - New Coreboot Mainboard - Lenovo X200](http://anzwix.com/a/Coreboot/Lenovox200NewMainboard)
+
+### Supported Variants
+
+* ThinkPad X200
+  * ThinkPad X200s
+  * ThinkPad X200 Tablet - Currently the digitizer doesn't work... should probably check the X60 Tablet for compatible code?
+* ThinkPad R400 (untested)
 
 ## AFFS (IPS) Screen Mod for X200/X201 (non-tablet)
 
