@@ -82,7 +82,7 @@ Then, replace the CCFL cable and inverter with the LED versions:
 
 * need parts number
 
-## X200/X200s/X200T Motherboard Upgrade to X201/X201s/X201T
+## X200 Series Motherboard Upgrade to X201 Series
 
 The ThinkPad X201 motherboard is a drop in replacement for the X200 motherboard; even if you did the AFFS mod. The X201 board offers these improvements:
 
