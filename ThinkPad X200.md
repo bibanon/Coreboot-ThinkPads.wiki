@@ -6,7 +6,7 @@ There are rumors that the Roka RK9 (which has the exact same chipset as the X200
 
 If it works out, the ThinkPad R400, which uses the same chipset, could also be compatible.
 
-## Installing Coreboot
+## Installing Coreboot on X200
 
 For now, the ThinkPad X200 works with Coreboot, and requires these proprietary blobs:
 
@@ -26,15 +26,27 @@ Unfortunately, a hardware flasher is required to install Coreboot on the X200 se
 * [ThinkPad X200](http://www.coreboot.org/Board:lenovo/x200)
   * ThinkPad X200s
   * ThinkPad X200 Tablet - Currently the digitizer doesn't work... should probably check the X60 Tablet for compatible code?
-* [ThinkPad X201](http://www.coreboot.org/Board:lenovo/x201)
-  * ThinkPad X201s
-  * ThinkPad X201 Tablet
 
 ### Possible Supported Variants
 
 * [ThinkPad R400](http://www.coreboot.org/pipermail/coreboot/2013-November/076695.html) - Uses DDR2 RAM, which is problematic. Maybe devs have fixed it.
 * ThinkPad T400
   * ThinkPad T400s
+
+## Installing Coreboot on X201
+
+* Source: [Coreboot Wki - ThinkPad X201](http://www.coreboot.org/Board:lenovo/x201)
+
+### Supported Variants
+
+* [ThinkPad X201](http://www.coreboot.org/Board:lenovo/x201)
+  * ThinkPad X201s
+  * ThinkPad X201 Tablet
+
+---
+
+Possible support:
+
 * ThinkPad T410
   * ThinkPad T410s
 
