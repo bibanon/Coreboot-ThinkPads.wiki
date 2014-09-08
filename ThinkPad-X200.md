@@ -17,18 +17,16 @@ For now, the ThinkPad X200 works with Coreboot, and requires these proprietary b
 
 Unfortunately, a hardware flasher is required to install Coreboot on the X200 series.
 
-
-
 * [Coreboot Wiki - ThinkPad X200](http://www.coreboot.org/Board:lenovo/x200)
 * [Phoronix - The Lenovo X200 Now Works With Coreboot](http://www.phoronix.com/scan.php?page=news_item&px=MTc2MjE)
 * [Anzwix - New Coreboot Mainboard - Lenovo X200](http://anzwix.com/a/Coreboot/Lenovox200NewMainboard)
 
 ### Supported Variants
 
-* ThinkPad X200
+* [ThinkPad X200](http://www.coreboot.org/Board:lenovo/x200)
   * ThinkPad X200s
   * ThinkPad X200 Tablet - Currently the digitizer doesn't work... should probably check the X60 Tablet for compatible code?
-* ThinkPad X201
+* [ThinkPad X201](http://www.coreboot.org/Board:lenovo/x201)
   * ThinkPad X201s
   * ThinkPad X201 Tablet
 
