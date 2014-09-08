@@ -39,7 +39,7 @@ Most Intel Chromebooks come with Coreboot preinstalled. SeaBIOS can optionally b
 These require hardware flashing. Due to Intel Management Firmware, proprietary blobs are required for newer Intel motherboards to even power up.
 
 * [[ThinkPad T430/X230|ThinkPad X230]]
-* [[ThinkPad X201]]
+* [[ThinkPad X201|ThinkPad X200]]
 * [[ThinkPad X200]]
 * [[ThinkPad T60p (ATI GPU)|ThinkPad T60p]]
 
