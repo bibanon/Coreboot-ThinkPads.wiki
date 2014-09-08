@@ -48,7 +48,7 @@ Unfortunately, a hardware flasher is required to install Coreboot on the X200 se
 Possible support:
 
 * ThinkPad T410
-  * ThinkPad T410s
+  * [ThinkPad T410s](http://patchwork.coreboot.org/patch/2798/)
 
 ## AFFS (IPS) Screen Mod for X200/X201 (non-tablet)
 
