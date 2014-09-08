@@ -63,6 +63,7 @@ Find these part numbers on eBay, and purchase them:
 
 * [ThinkPad Forums - Matte AFFS Panel on X200](http://forum.thinkpads.com/viewtopic.php?f=2&t=84941)
 * [ThinkPad Forums - Parts for X200 AFFS Mod](http://forum.thinkpads.com/viewtopic.php?p=660662#p660662)
+* [ThinkWiki.de - X200 Displayumbau](http://thinkwiki.de/X200_Displayumbau)
 
 ## X200s AFFS Mod
 
