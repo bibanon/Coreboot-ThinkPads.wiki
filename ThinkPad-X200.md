@@ -6,6 +6,8 @@ There are rumors that the Roka RK9 (which has the exact same chipset as the X200
 
 ## AFFS (IPS) Screen Mod for X200/X201 (non-tablet)
 
+> **Notice:** We have clarified the replacement process to the best of our ability. However, you, the modifier, bear full responsibility for following the process correctly. 
+
 The ThinkPad X200/X201 laptops are capable of using a very high quality AFFS/IPS BOE-Hydis screen (with CCFL backlight), which has a resolution of 16:10 1280x800. This screen is much brighter, has better viewing angles, and better color reproduction than the typical TN panel.
 
 Many users prefer the normal X200/X201 to the tablet version, since it is lighter, cheaper to get, and uses full voltage CPU, unlike the low-voltage CPUs on the tablets.
