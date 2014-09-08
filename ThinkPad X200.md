@@ -34,7 +34,7 @@ Unfortunately, a hardware flasher is required to install Coreboot on the X200 se
 
 ### Possible Supported Variants
 
-* [ThinkPad R400](http://www.coreboot.org/pipermail/coreboot/2013-November/076695.html)
+* [ThinkPad R400](http://www.coreboot.org/pipermail/coreboot/2013-November/076695.html) - Uses DDR2 RAM, which is problematic. Maybe devs have fixed it.
 * ThinkPad T400
   * ThinkPad T400s
 * ThinkPad T410
