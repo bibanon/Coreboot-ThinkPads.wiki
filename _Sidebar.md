@@ -16,7 +16,8 @@ They contain no proprietary blobs of any kind, and have the best support for FSF
 
 ### Other Tutorials
 
-* [[Hardware Flashing]]
+* [[X60 T60 Hardware Flashing]]
+* [[X200 X201 Hardware Flashing]]
 * [Installing Trisquel with Full Disk Encryption](http://dev.libreboot.org/docs/howtos/encrypted_trisquel.html)
 
 Coreboot Laptops
