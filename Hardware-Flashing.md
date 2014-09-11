@@ -121,3 +121,11 @@ Once that command outputs the following, the flash has completed successfully. I
     Reading old flash chip contents... done.
     Erasing and writing flash chip... Erase/write done.
     Verifying flash... VERIFIED.
+
+## Raspberry Pi
+
+The $25 Raspberry Pi, a multipurpose Linux computer, would be the perfect BIOS flashing tool, thanks to it's GPIO pins and SPI support.
+
+However, nobody has really made any good guides on how and where to plug in the wires.
+
+[But from the Flashrom Wiki, once it's all set up, flashrom works out of the box.](http://www.flashrom.org/RaspberryPi)
