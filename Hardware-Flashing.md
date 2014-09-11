@@ -19,7 +19,7 @@ I used a bus pirate clone from here, which uses [the Seeed Studio pinout.](dange
 7. *not used*
 8. 3.3V (red) - Depends on chip
 
-Make sure the pinouts are correct; otherwise, Bus Pirate will fail to detect a chip, or it will . Finally, make sure that the Pomona clip makes contact with the metal wires ofthe chip. It can be a challenge, but keep trying.
+Make sure the pinouts are correct; otherwise, Bus Pirate will fail to detect a chip, or it will "detect" an `0x0` chip. Finally, make sure that the Pomona clip makes contact with the metal wires of the chip. It can be a challenge, but keep trying.
 
 ### How to supply power to the flashchip
 
