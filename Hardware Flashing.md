@@ -1,3 +1,5 @@
+If the motherboard is bricked or has a Supervisor password on it, you must use a hardware flasher to install Coreboot/Libreboot on it. 
+
 ## Bus Pirate Configuration
 
 I used a bus pirate clone from here, which uses [the Seeed Studio pinout.](dangerousprototypes.com/docs/Common_Bus_Pirate_cable_pinouts) Your cable colors may differ.
