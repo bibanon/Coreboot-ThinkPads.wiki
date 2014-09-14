@@ -53,7 +53,7 @@ In this method, SeaBIOS will be used. SeaBIOS will display perfectly unlike on L
 
         make
 
-12. Finally, we need to patch the compiled `coreboot.rom` so that it does not overwrite the Lenovo BIOS (protected by `bucts 1`). This provides a safety net in case Coreboot does not run the first time.
+12. Finally, we need to patch the compiled `coreboot.rom` so that it does not overwrite the Lenovo BIOS (protected by `bucts 1`). This step is very important! It provides a safety net in case Coreboot does not run the first time.
 
         cd build; dd if=coreboot.rom of=top64k.bin bs=1 skip=$[$(stat -c %s coreboot.rom) - 0x10000] count=64k; dd if=coreboot.rom bs=1 skip=$[$(stat -c %s coreboot.rom) - 0x20000] count=64k | hexdump; dd if=top64k.bin of=coreboot.rom bs=1 seek=$[$(stat -c %s coreboot.rom) - 0x20000] count=64k conv=notrunc
 
