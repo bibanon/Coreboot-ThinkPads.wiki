@@ -34,7 +34,6 @@ Most Intel Chromebooks come with Coreboot preinstalled. SeaBIOS can optionally b
 * [Samsung Series 5 550](https://johnlewis.ie/compiling-your-own-coreboot-firmware-for-the-samsung-series-5-550-chromebook/)
 * [Acer C720 Chromebook](http://www.phoronix.com/scan.php?page=article&item=acer_c720_linux&num=1)
 * [ThinkPad X131e Chromebook](http://allhailtothepenguin.blogspot.com/2014/02/installing-bodhi-on-lenovo-thinkpad.html)
-  * [Installing Bodhi Linux](http://allhailtothepenguin.blogspot.com/2014/02/installing-bodhi-on-lenovo-thinkpad.html)
   * [Install Typical BIOS](http://support.lenovo.com/us/en/products/laptops-and-netbooks/thinkpad-x-series-laptops/thinkpad-x131e/downloads/DS029771)
 * [[Chromebook Pixel]]
 
