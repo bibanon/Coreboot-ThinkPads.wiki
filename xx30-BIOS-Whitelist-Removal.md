@@ -10,15 +10,12 @@ The T430 BIOS chip is under the motherboard, requiring you to completely disasse
 ![](http://farm8.staticflickr.com/7450/9365368255_86206dc0b1.jpg)
 
 * Source: [ucupsz's Guide to T430 Flashing](https://drive.google.com/file/d/0B7WYx7u6HJh_a25SdENtenZKdWc/edit?usp=sharing)
+  * [BIOS-Mods.com - Comprehensive whitelist removal guide by BDMaster](https://www.bios-mods.com/forum/Thread-REQUEST-Whitelist-wifi-removal-for-T430-got-hardware-flash-programmer?pid=68678#pid68678)
 * Source: [BIOS-Mods.com: ucupsz - How to flash T430](https://www.bios-mods.com/forum/Thread-REQUEST-Whitelist-wifi-removal-for-T430-got-hardware-flash-programmer?pid=68766#pid68766)
 
 ### Whitelist Removal
 
 [Sovem's Whitelist Removed Official BIOS](https://www.bios-mods.com/forum/Thread-REQUEST-Whitelist-wifi-removal-for-T430-got-hardware-flash-programmer?pid=58711#pid58711)
-
-### How to modify the Lenovo BIOS
-
-[BIOS-Mods.com - Comprehensive guide by BDMaster](https://www.bios-mods.com/forum/Thread-REQUEST-Whitelist-wifi-removal-for-T430-got-hardware-flash-programmer?pid=68678#pid68678)
 
 ## ThinkPad X230/X230 Tablet
 
