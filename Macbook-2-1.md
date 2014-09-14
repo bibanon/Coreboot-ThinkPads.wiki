@@ -1,5 +1,7 @@
 ![](http://dev.libreboot.org/macbook21.jpg)
 
+(substitute old photo with own picture)
+
 * **Compatible Parts Numbers:** Apple MacBook2,1 Core 2 Duo (MA699LL/A, MA701LL/A, MB061LL/A, MA700LL/A, MB063LL/A, MB062LL/A)
   * Source: [EveryMac - Macbook 2,1 Model Listing](http://www.everymac.com/ultimate-mac-lookup/?search_keywords=MacBook2,1)
 * Macbook 1,1 with Core Duo processors might also work, [but they require hardware flashing, and cost about the same anyway.](http://libreboot.org/docs/index.html#macbook11)
