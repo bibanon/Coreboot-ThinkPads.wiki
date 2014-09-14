@@ -30,6 +30,7 @@ Coreboot is an open source, user configurable BIOS. However, it does use a few p
 Most Intel Chromebooks come with Coreboot preinstalled. SeaBIOS can optionally be installed to add Windows support. A full list of supported motherboards [can be found here.](https://johnlewis.ie/custom-chromebook-firmware/rom-download/)
 
 * Acer C7 Chromebook
+* [[Toshiba Chromebook 2]] - The only 13-inch model around with an FHD 1920x1080 IPS screen.
 * [Samsung Series 5 550](https://johnlewis.ie/compiling-your-own-coreboot-firmware-for-the-samsung-series-5-550-chromebook/)
 * [Acer C720 Chromebook](http://www.phoronix.com/scan.php?page=article&item=acer_c720_linux&num=1)
 * [ThinkPad X131e Chromebook](http://allhailtothepenguin.blogspot.com/2014/02/installing-bodhi-on-lenovo-thinkpad.html)
