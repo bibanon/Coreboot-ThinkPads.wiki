@@ -123,6 +123,27 @@ This BIOS image is **unique to every motherboard**. It will be impossible to res
 
 * Source: [Flashrom Mailing List - ThinkPad X60: Is it safe to reboot with errors in flashrom?](http://thread.gmane.org/gmane.linux.bios.flashrom/575.)
 
+### Enable Trackpoint
+
+On a few rare X60 variants, the Trackpoint mouse might not work out of the box. Not to worry though, just use `nvramtool` with the Libreboot package to enable it.
+
+1. Boot and log into Linux. (you may need to use text mode, find keyboard shortcuts)
+2. Open a Terminal (somehow... without the mouse. Hopefully you have Yakuake installed!)
+3. Navigate to the `libreboot_bin/nvramtool` folder.
+4. Build `nvramtool` with `make` .
+
+        make
+
+5. Use `nvramtool` to enable the TrackPoint mouse.
+
+        sudo ./nvramtool -w trackpoint=Enable
+
+6. Reboot the laptop (using `sudo reboot`), and the TrackPoint will be enabled. If it still doesn't work, try this command instead:
+
+        sudo ./nvramtool -y ../../src/mainboard/lenovo/x60/cmos.layout -w trackpoint=Enable 
+
+* Source: [Libreboot Documentation - Enable X60 Trackpoint](http://www.libreboot.org/docs/index.html#x60_trackpoint)
+
 ## Libreboot Second Flash
 
 Now that Libreboot has been installed and is up and running, it must be flashed a second time to fully remove the Lenovo BIOS.
