@@ -1,3 +1,5 @@
+![](http://i.imgur.com/UbRnhIA.jpg)
+
 The ThinkPad X60 is the first Libreboot laptop, and the only laptop series where every model is guaranteed to work with Libreboot (no ATI GPUs, all LCDs work out of the box, etc.).
 
 ## Preperation
