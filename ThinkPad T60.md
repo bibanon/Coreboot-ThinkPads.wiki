@@ -2,7 +2,8 @@ The ThinkPad T60 is one of the classic ThinkPads, built in the IBM tradition, an
 
 However, due to major limitations of Libreboot, the T60 requires extensive hardware modification, and rare screens to be installed.
 
-* You must have a screen with SXGA+ resolution or higher (rare). These ThinkPads are rare, and hard to identify, since eBay sellers often mislabel their products.
+* **You must have a screen with SXGA+ resolution or higher** (rare). These ThinkPads are rare, and hard to identify, since eBay sellers often mislabel their products.
+  * 14-inch models usually do not come with SXGA+. There is an SXGA+ screen that is compatible, but it is not IPS and costs $50.
 * **You must replace the ATI GPU motherboard with an Intel motherboard.** (difficult) The ATI GPU requires proprietary blobs to display an image; thus, Libreboot requires you to replace the entire motherboard with an Intel one.
 
 ## Supported Laptops
