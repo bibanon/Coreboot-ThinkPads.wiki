@@ -1,3 +1,5 @@
+[<img src="http://i.imgur.com/P6UxxVE.jpg" height="500" width="550" style="float:left">](http://i.imgur.com/P6UxxVE.jpg)
+
 Coreboot is an open source BIOS for Intel PCs. Libreboot is a FSF-certified variant that reverse-engineers or removes all proprietary binary blobs from Coreboot; resulting in a fully open-source machine, from the BIOS down to the operating system.
 
 The few laptops that support Libreboot are the only computers [endorsed by the Free Software Foundation](http://www.fsf.org/news/gluglug-x60-laptop-now-certified-to-respect-your-freedom). Once Libreboot is installed and the original Intel wifi card is replaced, no proprietary software of any kind is utilized on the computer.
