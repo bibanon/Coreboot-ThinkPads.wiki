@@ -1,4 +1,4 @@
-[<img src="http://i.imgur.com/P6UxxVE.jpg" height="500" width="550" style="float:left">](http://i.imgur.com/P6UxxVE.jpg)
+[<img src="http://i.imgur.com/P6UxxVE.jpg" height="500" width="580" style="float:left">](http://i.imgur.com/P6UxxVE.jpg)
 
 Coreboot is an open source BIOS for Intel PCs. Libreboot is a FSF-certified variant that reverse-engineers or removes all proprietary binary blobs from Coreboot; resulting in a fully open-source machine, from the BIOS down to the operating system.
 
