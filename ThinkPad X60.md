@@ -261,6 +261,12 @@ Powertop will not work immediately, it has to collect measurement data before im
 
 * Source: [Arch Linux Wiki - Powertop](https://wiki.archlinux.org/index.php/powertop#Troubleshooting)
 
+## Battery Recall
+
+Many ThinkPad X60 batteries [were recalled by Lenovo in 2007](http://support.lenovo.com/us/en/documents/ht004883), and will replace old ones with fresh new one for free, to this day.
+
+The Lenovo BIOS is required to check if your battery is on the list, so you might want to do this before flashing coreboot. Make sure you've updated to the latest version of the Lenovo BIOS.
+
 ## Sources
 
 * [Libreboot Documentation - How to flash Libreboot on a Lenovo BIOS](http://www.libreboot.org/docs/#flashrom_lenovobios)
