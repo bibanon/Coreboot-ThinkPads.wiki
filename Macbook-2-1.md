@@ -1,6 +1,4 @@
-![](http://dev.libreboot.org/macbook21.jpg)
-
-(substitute old photo with own picture)
+[<img src="http://i.imgur.com/ZAQfmjr.jpg" height="500" width="600">](http://i.imgur.com/ZAQfmjr.jpg)
 
 * **Compatible Parts Numbers:** Apple MacBook2,1 Core 2 Duo (MA699LL/A, MA701LL/A, MB061LL/A, MA700LL/A, MB063LL/A, MB062LL/A)
   * Source: [EveryMac - Macbook 2,1 Model Listing](http://www.everymac.com/ultimate-mac-lookup/?search_keywords=MacBook2,1)
