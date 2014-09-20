@@ -1,4 +1,4 @@
-[<img src="http://i.imgur.com/3kXaYQ3.jpg" height="550" width="550">](http://i.imgur.com/3kXaYQ3.jpg)
+[<img src="http://i.imgur.com/3kXaYQ3.jpg" height="600" width="600">](http://i.imgur.com/3kXaYQ3.jpg)
 
 The ThinkPad T60 is the definitive classic ThinkPad, built in the IBM tradition, and the last system to have a Flexview IPS 4:3 high resolution screen. Most T60 motherboards can be upgraded to Core 2 Duo 64-bit CPUs (found used for $3-15), increasing their longevity. It is probably the best Libreboot laptop of them all.
 
