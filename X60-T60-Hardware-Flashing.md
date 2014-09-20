@@ -1,3 +1,5 @@
+[<img src="http://i.imgur.com/lhMUMu4.jpg" alt="Probably should use a new picture of the Bus Pirate." height="600" width="500">](http://i.imgur.com/lhMUMu4.jpg)
+
 If the motherboard is bricked or has a Supervisor password on it, you must use a hardware flasher to install Coreboot/Libreboot on it. 
 
 ## Bus Pirate Configuration
