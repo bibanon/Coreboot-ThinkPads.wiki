@@ -2,9 +2,24 @@
 
 If the motherboard is bricked or has a Supervisor password on it, you must use a hardware flasher to install Coreboot/Libreboot on it. 
 
-## Bus Pirate Configuration
+## Bus Pirate
 
-I used a bus pirate clone from here, which uses [the Seeed Studio pinout.](dangerousprototypes.com/docs/Common_Bus_Pirate_cable_pinouts) Your cable colors may differ.
+The Bus Pirate is the all purpose EEPROM flashing utility.
+
+### What to Buy
+
+* $30 - Bus Pirate
+  * [Adafruit](http://www.adafruit.com/products/237?gclid=CjwKEAjwkf-gBRCd-b2m2aOo0EQSJABMeQDk_LzT1KVBtZ60CEXgAAvbXKGxTzWBKaw25DMIW9ELxxoC9gPw_wcB)
+  * [Sparkfun](https://www.sparkfun.com/products/9544?)
+  * [Sandbox Electronics -Bus Pirate Clone with free probes](http://www.ebay.com/itm/111055445347)
+* $20 - Pomona SOIC-8 Clip
+  * Usually comes with a convenient F-F interface cable.
+* $4 + $3 shipping (Optional) - [Seeed Studio Bus Pirate F-F Interface Cable](http://www.seeedstudio.com/depot/Bus-Pirate-Cable-p-932.html) - Just for convenience's sake; or if you didn't get an F-F interface cable bundled.
+  * $7 -
+
+### Bus Pirate Configuration
+
+Below is a diagram, with colors based on [the Seeed Studio pinout.](dangerousprototypes.com/docs/Common_Bus_Pirate_cable_pinouts) Your cable colors may differ (such as the Sparkfun layout).
 
     8765
     ----
