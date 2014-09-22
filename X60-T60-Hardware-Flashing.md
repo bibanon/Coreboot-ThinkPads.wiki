@@ -139,6 +139,7 @@ The $25 Raspberry Pi, a multipurpose Linux computer, would be the perfect BIOS f
 ### Sources
 
 * **Pomona SOIC Clip flashing**
+  * [rPI with Flashrom and SOIC Clip Powerpoint](http://satxhackers.org/wp/hack-content/uploads/2013/04/rPI_flashrom.pdf)
   * [Tnhh - Unbricking Chromebook with Beaglebone](http://www.tnhh.net/2014/08/25/unbricking-chromebook-with-beaglebone.html) 
 * **Use a DIY DIP System to flash an desoldered BIOS chip**
   * [Viktak - How to recover laptop after failed BIOS flash](http://diy.viktak.com/2014/07/how-to-recover-laptop-after-failed-bios.html)
