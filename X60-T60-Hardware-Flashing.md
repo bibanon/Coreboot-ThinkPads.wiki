@@ -128,9 +128,56 @@ Once that command outputs the following, the flash has completed successfully. I
 
 ## Raspberry Pi
 
-![](http://i.imgur.com/omO7R.jpg)
+![](http://i.stack.imgur.com/omO7R.jpg)
 
-The $25 Raspberry Pi, a multipurpose Linux computer, would be the perfect BIOS flashing tool, thanks to it's GPIO pins and SPI support.
+The Raspberry Pi (a multipurpose $25 Linux computer) can be used as a BIOS flashing tool, thanks to it's GPIO pins and SPI support.
+
+### What you need
+
+* $25 - Raspberry Pi Model B (Rev.2 or higher)
+* $10-20 - SOIC-8 Pomona Clip 
+  * Usually comes bundled with nice, color-colored *female to female* wires
+
+### Raspberry Pi Pinouts
+
+GPIO Pinouts:
+
+![](http://i.imgur.com/GjuQaJN.png)
+![](http://i.imgur.com/WkNvOUy.png)
+
+> *Diagram made by ["Pacman" from Win-Raid Forums*](http://www.win-raid.com/t58f16-Guide-Recover-from-failed-BIOS-flash-using-Raspberry-PI.html)
+
+SOIC Pinouts:
+
+![](http://i.imgur.com/2Z9tveR.png)
+
+### Plugging in the SOIC Clip
+
+> **Note:** This method is under construction, and has not been tested with the X60; the images below are of an Acer C720 Chromebook.
+
+We have to connect the Raspberry Pi to the SOIC Clip as shown in the below diagram (using the f-f wires usually included with the Pomona clip).
+
+![SOIC Pinouts for C720 Chromebook](http://i.imgur.com/2Z9tveR.png)
+
+(C720 Only?) The diagram depicts a "bridged" connection. You will need to fashion one with some copper wire:
+
+![Bridged wires](http://i.imgur.com/iDJQu0x.jpg)
+
+Plug in the wires to the clip as shown below:
+
+![Pomona Clip connections](http://i.imgur.com/zQjqQCk)
+
+Plug in the other end of the wires to the Raspberry Pi as shown below:
+
+![Raspberry Pi connections](http://i.imgur.com/c7CcppU.jpg)
+
+(C720 only?) Plug in the "bridged" wires as shown below:
+
+![Bridged wires connected](http://i.imgur.com/MCvpyDi.jpg)
+
+Finally, put the Pomona SOIC clip on the chip:
+
+![Pomona Clip Connected](http://i.imgur.com/BBZlEgh.jpg)
 
 ### Flashrom
 
@@ -139,6 +186,8 @@ The $25 Raspberry Pi, a multipurpose Linux computer, would be the perfect BIOS f
 ### Sources
 
 * **Pomona SOIC Clip flashing**
+  * [Arch Linux Wiki - Installing Arch Linux on Chromebook](https://wiki.archlinux.org/index.php/Chromebook)
+  * [Google Drive - Raspberry Pi SOIC Clip connection](https://drive.google.com/folderview?id=0B9f62MH0umbmRTA2Xzd5WHhjWEU&usp=sharing)
   * [rPI with Flashrom and SOIC Clip Powerpoint](http://satxhackers.org/wp/hack-content/uploads/2013/04/rPI_flashrom.pdf)
   * [Tnhh - Unbricking Chromebook with Beaglebone](http://www.tnhh.net/2014/08/25/unbricking-chromebook-with-beaglebone.html) 
 * **Use a DIY DIP System to flash an desoldered BIOS chip**
