@@ -132,7 +132,7 @@ Once that command outputs the following, the flash has completed successfully. I
 
 The $25 Raspberry Pi, a multipurpose Linux computer, would be the perfect BIOS flashing tool, thanks to it's GPIO pins and SPI support.
 
-(However, it's not a plug and play affair; you have to build some sort of DIP system with a breadboard...)
+(However, it's not a plug and play affair; you have to build some sort of DIP system with a breadboard... Is there a way you could just use an Pomona SOIC clip instead?)
 
 ### Flashrom
 
