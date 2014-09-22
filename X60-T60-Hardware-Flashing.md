@@ -130,6 +130,11 @@ Once that command outputs the following, the flash has completed successfully. I
 
 The $25 Raspberry Pi, a multipurpose Linux computer, would be the perfect BIOS flashing tool, thanks to it's GPIO pins and SPI support.
 
-However, nobody has really made any good guides on how and where to plug in the wires.
+### Flashrom
 
-[But from the Flashrom Wiki, once it's all set up, flashrom works out of the box.](http://www.flashrom.org/RaspberryPi)
+[Once it's all set up, flashrom works out of the box.](http://www.flashrom.org/RaspberryPi)
+
+### Sources
+
+* [Viktak - How to recover laptop after failed BIOS flash](http://diy.viktak.com/2014/07/how-to-recover-laptop-after-failed-bios.html)
+* [Win-Raid - Recover from Failed BIOS Flashing using Raspberry Pi](http://www.win-raid.com/t58f16-Guide-Recover-from-failed-BIOS-flash-using-Raspberry-PI.html)
