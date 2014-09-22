@@ -143,6 +143,8 @@ Once that command outputs the following, the flash has completed successfully. I
 
 ## Raspberry Pi
 
+> **Note:** This method is under construction, and has not been tested with the X60; the images below are of an Acer C720 Chromebook.
+
 The Raspberry Pi (a multipurpose $25 Linux computer) can be used as a BIOS flashing tool, thanks to it's GPIO pins and SPI support.
 
 ### What you need
@@ -165,8 +167,6 @@ SOIC Pinouts:
 ![](http://i.imgur.com/2Z9tveR.png)
 
 ### Plugging in the SOIC Clip
-
-> **Note:** This method is under construction, and has not been tested with the X60; the images below are of an Acer C720 Chromebook.
 
 We have to connect the Raspberry Pi to the SOIC Clip as shown in the below diagram (using the f-f wires usually included with the Pomona clip).
 
