@@ -143,8 +143,6 @@ Once that command outputs the following, the flash has completed successfully. I
 
 ## Raspberry Pi
 
-![](http://i.stack.imgur.com/omO7R.jpg)
-
 The Raspberry Pi (a multipurpose $25 Linux computer) can be used as a BIOS flashing tool, thanks to it's GPIO pins and SPI support.
 
 ### What you need
