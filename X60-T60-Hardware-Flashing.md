@@ -132,13 +132,14 @@ Once that command outputs the following, the flash has completed successfully. I
 
 The $25 Raspberry Pi, a multipurpose Linux computer, would be the perfect BIOS flashing tool, thanks to it's GPIO pins and SPI support.
 
-(However, it's not a plug and play affair; you have to build some sort of DIP system with a breadboard... Is there a way you could just use an Pomona SOIC clip instead?)
-
 ### Flashrom
 
 [Once it's all set up, flashrom works out of the box.](http://www.flashrom.org/RaspberryPi)
 
 ### Sources
 
-* [Viktak - How to recover laptop after failed BIOS flash](http://diy.viktak.com/2014/07/how-to-recover-laptop-after-failed-bios.html)
-* [Win-Raid - Recover from Failed BIOS Flashing using Raspberry Pi](http://www.win-raid.com/t58f16-Guide-Recover-from-failed-BIOS-flash-using-Raspberry-PI.html)
+* **Pomona SOIC Clip flashing**
+  * [Tnhh - Unbricking Chromebook with Beaglebone](http://www.tnhh.net/2014/08/25/unbricking-chromebook-with-beaglebone.html) 
+* **Use a DIY DIP System to flash an desoldered BIOS chip**
+  * [Viktak - How to recover laptop after failed BIOS flash](http://diy.viktak.com/2014/07/how-to-recover-laptop-after-failed-bios.html)
+  * [Win-Raid - Recover from Failed BIOS Flashing using Raspberry Pi](http://www.win-raid.com/t58f16-Guide-Recover-from-failed-BIOS-flash-using-Raspberry-PI.html)
