@@ -178,7 +178,7 @@ We have to connect the Raspberry Pi to the SOIC Clip as shown in the below diagr
 
 Plug in the wires to the clip as shown below:
 
-![Pomona Clip connections](http://i.imgur.com/zQjqQCk)
+![Pomona Clip connections](http://i.imgur.com/zQjqQCk.jpg)
 
 Plug in the other end of the wires to the Raspberry Pi as shown below:
 
