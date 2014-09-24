@@ -96,6 +96,15 @@ You'll probably want to upgrade the Bus Pirate firmware to [a special beta versi
 
 * Source: [Flashrom - Bus Pirate](http://flashrom.org/Bus_Pirate)
 
+## Disassembling the ThinkPad
+
+Follow the [http://download.lenovo.com/ibmdl/pub/pc/pccbbs/mobiles_pdf/42x3550_04.pdf X60 Hardware Maintenance Manual] or [http://download.lenovo.com/ibmdl/pub/pc/pccbbs/mobiles_pdf/42t7844_04.pdf T60 Hardware Maintenance Manual] to disassemble the laptop, until you can access the BIOS chip.
+
+(photos needed)
+
+* On the X60, the BIOS chip is on the bottom of the motherboard, under a layer of protective black tape.
+* On the T60, the BIOS chip is just under the palmrest, but blocked by a magnesium frame (which you will have to remove).
+
 ## Reading the Flashchip with Bus Pirate
 
 First, visually inspect (with a magnifying glass) the type of flashchip on the motherboard. 
