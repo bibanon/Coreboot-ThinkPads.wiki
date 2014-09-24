@@ -1,6 +1,8 @@
-We have two methods; one using official Coreboot source code, and the other using Libreboot source code. Libreboot code is explicitly designed for the platform and has useful extra patches; however, all proprietary code is removed, which might be required to get the ATI GPU running.
+This method embeds a proprietary VGABIOS into Coreboot. Coreboot can also be built with SeaBIOS or a GRUB2 payload (used in Libreboot). 
 
-## Method 1: Using Coreboot Source Code
+We recommend using the GRUB2 Payload; unfortunately, we don't have instructions for that yet.
+
+## Build Coreboot with SeaBIOS and VGABIOS
 
 In this method, SeaBIOS will be used. SeaBIOS will display perfectly unlike on Libreboot, since it is able to use the proprietary VGABIOS.
 
