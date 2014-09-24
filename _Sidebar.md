@@ -2,7 +2,7 @@
 
 [**Bibliotheca Anonoma**](https://github.com/bibanon/bibanon/wiki)
 
-Libreboot Laptops
+[[Libreboot Laptops|Home]]
 ----------------
 
 Libreboot laptops are certified by the FSF to protect your freedom. 
