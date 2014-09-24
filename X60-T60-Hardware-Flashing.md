@@ -19,7 +19,7 @@ The Bus Pirate is the all purpose EEPROM flashing utility.
 
 ### Bus Pirate Configuration
 
-Below is a diagram, with colors based on [the Seeed Studio pinout.](dangerousprototypes.com/docs/Common_Bus_Pirate_cable_pinouts) Your cable colors may differ (such as the Sparkfun layout).
+Below is a diagram, with colors based on [the Seeed Studio pinout.](http://dangerousprototypes.com/docs/Common_Bus_Pirate_cable_pinouts) Your cable colors may differ (such as the Sparkfun layout).
 
     8765
     ----
