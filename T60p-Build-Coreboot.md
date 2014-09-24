@@ -16,6 +16,8 @@ In this method, SeaBIOS will be used. SeaBIOS will display perfectly unlike on L
         cd coreboot
         git submodule update --init --checkout
 
+> **Note:** We will borrow Libreboot's T60 config file, since it is already set up.
+
 3. Download and extract the [Libreboot source code.](http://libreboot.org/docs/release.html)
 
 4. Obtain the T60 Coreboot `config` file, found under the `resources/libreboot/config/t60` folder.
@@ -23,8 +25,6 @@ In this method, SeaBIOS will be used. SeaBIOS will display perfectly unlike on L
 5. Copy that `config` file to the `coreboot` source code folder (cloned from Git).
 
 6. Rename the `config` file to `.config` . `.config` will become a hidden file.
-
-> **Note:** Libreboot's T60 config file for Coreboot has most options preset, reducing our workload.
 
 7. From the `coreboot` folder, use this command to visually configure the `.config` file.
 
