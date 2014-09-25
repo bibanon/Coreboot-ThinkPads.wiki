@@ -59,3 +59,4 @@ Build Notes
 
 * [[Compiling Libreboot with SeaBIOS]]
 * [[Compiling GRUB2 for Coreboot]]
+* [[Future Website Design]]
