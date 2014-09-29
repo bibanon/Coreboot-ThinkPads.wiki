@@ -17,6 +17,11 @@ Follow the [http://download.lenovo.com/ibmdl/pub/pc/pccbbs/mobiles_pdf/42x3550_0
 
 ### Pomona Clip Pinout
 
+Diagram of the 26 GPIO Pins of the Raspberry Pi Model B (for the Model B+ with 40 pins, start counting from the right and leave 14 pins):
+
+![](http://i.imgur.com/GjuQaJN.png)
+![](http://i.imgur.com/WkNvOUy.png)
+
 Diagram of the Pomona Clip/Chip pin numbers:
 
     8765
@@ -24,16 +29,6 @@ Diagram of the Pomona Clip/Chip pin numbers:
     |  |
     ----
     1234
-
-Diagram of the 26 GPIO Pins of the Raspberry Pi Model B:
-
-![](http://i.imgur.com/GjuQaJN.png)
-![](http://i.imgur.com/WkNvOUy.png)
-
-Diagram of the 40 GPIO Pins of the Raspberry Pi Model B+
-
-![](https://pbs.twimg.com/media/Bs1arpoIYAAl8Pj.jpg:large)
-
 ### Connecting to the Flash Chip
 
 Connect the Pomona clip to the Raspberry Pi, following this table and the previous diagrams:
