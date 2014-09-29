@@ -30,14 +30,18 @@ Below is a diagram, with colors based on [the Seeed Studio pinout.](http://dange
     ----
     1234
 
-1. CS (white)
-2. MISO (black)
-3. *not used*
-4. GND (brown)
-5. MOSI (gray)
-6. CLK (purple)
-7. *not used*
-8. 3.3V (red) - Depends on chip
+Pin # | SPI Pin Name | Pi GPIO Pin #
+:----:|:------------:|:------------:
+1     | `CS`         |
+2     | `MISO`       |
+3     | *not used*   |
+4     | `GND`        |
+5     | `MOSI`       |
+6     | `CLK`        |
+7     | *not used*   |
+8     | `3.3V`       |
+
+Depends on chip
 
 Make sure the pinouts are correct; otherwise, Bus Pirate will fail to detect a chip, or it will "detect" an `0x0` chip. Finally, make sure that the Pomona clip makes contact with the metal wires of the chip. It can be a challenge, but keep trying.
 
