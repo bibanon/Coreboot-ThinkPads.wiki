@@ -38,16 +38,6 @@ Pin # | SPI Pin Name | Seeed Studio Color
 7     | *not used*   | *not used*
 8     |   3.3V       | *red*
 
-
-1. CS (white)
-2. MISO (black)
-3. *not used*
-4. GND (brown)
-5. MOSI (gray)
-6. CLK (purple)
-7. *not used*
-8. 3.3V (red) - Depends on chip
-
 Make sure the pinouts are correct; otherwise, Bus Pirate will fail to detect a chip, or it will "detect" an `0x0` chip. Finally, make sure that the Pomona clip makes contact with the metal wires of the chip. It can be a challenge, but keep trying.
 
 ### How to supply power to the flashchip
