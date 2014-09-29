@@ -31,6 +31,8 @@ Diagram of the Pomona Clip/Chip pin numbers:
     1234
 ### Connecting to the Flash Chip
 
+(photos coming soon)
+
 Connect the Pomona clip to the Raspberry Pi, following this table and the previous diagrams:
 
 Clip Pin # | SPI Pin Name |  Pi Pin #  | Pi GPIO Pin #
