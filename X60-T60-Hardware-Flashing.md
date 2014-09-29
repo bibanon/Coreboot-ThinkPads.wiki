@@ -156,7 +156,10 @@ Once that command outputs the following, the flash has completed successfully. I
 
 The Raspberry Pi (a multipurpose $25 Linux computer) can be used as a BIOS flashing tool, thanks to it's GPIO pins and SPI support.
 
-### Pinouts
+### Raspberry Pi Pinout
+
+![](http://i.imgur.com/GjuQaJN.png)
+![](http://i.imgur.com/WkNvOUy.png)
 
 MCP |   3008 Pin    |    Pi GPIO Pin #  |   Pi Pin Name
 ----|---------------|-------------------|-----------------
@@ -169,6 +172,28 @@ MCP |   3008 Pin    |    Pi GPIO Pin #  |   Pi Pin Name
  10 | `CS`          |      24           |  `GPIO08 CE0`
   9 | `DGND`        |       6           |  `GND`
 
+### Pomona Clip Pinout
+
+Below is a diagram, with colors based on [the Seeed Studio pinout.](http://dangerousprototypes.com/docs/Common_Bus_Pirate_cable_pinouts) Your cable colors may differ (such as the Sparkfun layout).
+
+    8765
+    ----
+    |  |
+    ----
+    1234
+
+1. CS (white)
+2. MISO (black)
+3. *not used*
+4. GND (brown)
+5. MOSI (gray)
+6. CLK (purple)
+7. *not used*
+8. 3.3V (red) - Depends on chip
+
+Make sure the pinouts are correct; otherwise, Bus Pirate will fail to detect a chip, or it will "detect" an `0x0` chip. Finally, make sure that the Pomona clip makes contact with the metal wires of the chip. It can be a challenge, but keep trying.
+
+### Sources
 * [Scruss - Simple ADC with the Raspberry Pi](http://scruss.com/blog/2013/02/02/simple-adc-with-the-raspberry-pi/)
 
 ## Raspberry Pi (C720 Chromebook)
