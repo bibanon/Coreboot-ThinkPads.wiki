@@ -27,6 +27,18 @@ Below is a diagram, with colors based on [the Seeed Studio pinout.](http://dange
     ----
     1234
 
+Pin # | SPI Pin Name | Seeed Studio Color 
+:----:|:------------:|:------------------:
+1     | `CS`         | White
+2     | `MISO`       | Black
+3     | *not used*   | *not used*
+4     | `GND`        | Brown
+5     | `MOSI`       | Gray
+6     | `CLK`        | Purple
+7     | *not used*   | *not used*
+8     | `3.3V`       | *red*
+
+
 1. CS (white)
 2. MISO (black)
 3. *not used*
