@@ -56,7 +56,7 @@ I have found that the SST chips work best with the 8th pin, while the Macronix c
 
 Your results may vary.
 
-## Reading the Flashchip with Bus Pirate
+## Reading the Flashchip
 
 First, visually inspect (with a magnifying glass) the type of flashchip on the motherboard. 
 
@@ -67,11 +67,11 @@ Next, download and extract the Libreboot binaries, and enter the `libreboot_bin/
 
 If it is an SST, run this command:
 
-    sudo ./flashrom_lenovobios_sst -p buspirate_spi:dev=/dev/ttyUSB0 -r test.rom
+    sudo ./flashrom_lenovobios_sst -p linux_spi:dev=/dev/spidev0.0 -r test.rom
 
 If it is a Macronix, run this command:
 
-    sudo ./flashrom_lenovobios_macronix -c "MX25L1605" -p buspirate_spi:dev=/dev/ttyUSB0 -r test.rom
+    sudo ./flashrom_lenovobios_macronix -c "MX25L1605" -p linux_spi:dev=/dev/spidev0.0 -r test.rom
 
 Next, check the md5sum of the dump:
 
@@ -83,17 +83,17 @@ Run the `flashrom` command again to make a second dump. Then, check the md5sum o
 
 If the md5sums match after three tries, `flashrom` has managed to read the flashchip precisely (but not always accurately). You may try and flash Libreboot now.
 
-## Flashing Libreboot with Bus Pirate
+## Flashing Libreboot
 
 > **Note:** replace `/path/to/libreboot.rom` with the location of your chosen ROM, such as `../bin/x60/libreboot_usqwerty.rom`):
 
 If your chip is SST, run this command: 
 
-    sudo ./flashrom_lenovobios_sst -p buspirate_spi:dev=/dev/ttyUSB0 -w /path/to/libreboot.rom
+    sudo ./flashrom_lenovobios_sst -p linux_spi:dev=/dev/spidev0.0 -w /path/to/libreboot.rom
 
 If your chip is Macronix, run this command:
 
-    sudo ./flashrom_lenovobios_macronix -c "MX25L1605" -p buspirate_spi:dev=/dev/ttyUSB0 -w /path/to/libreboot.rom
+    sudo ./flashrom_lenovobios_macronix -c "MX25L1605" -p linux_spi:dev=/dev/spidev0.0 -w /path/to/libreboot.rom
     
 Once that command outputs the following, the flash has completed successfully. If not, just flash again.
 
