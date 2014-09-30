@@ -44,7 +44,7 @@ Clip Pin # | SPI Pin Name |  Pi Pin #  | Pi GPIO Pin #
 2          | `MISO`       | 21         | GPIO 21
 3          | *not used*   | *not used* | *not used*
 4          | `GND`        | 6          | GND
-5          | `MOSI`       | 19         | GPIO 10
+5          | `MOSI`       | 19         | GPIO 19
 6          | `CLK`        | 16         | GPIO 23
 7          | *not used*   | *not used* | *not used*
 8          | `3.3V`       | 17         | 3.3V
