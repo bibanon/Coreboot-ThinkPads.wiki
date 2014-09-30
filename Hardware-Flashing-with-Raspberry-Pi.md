@@ -6,6 +6,9 @@ The Raspberry Pi (a multipurpose $25 Linux computer) can be used as a BIOS flash
 
 > **Note:** The Raspberry Pi Model A is not supported, since it has no GPIO pins.
 
+modprobe spi_bcm2708
+modprobe spidev
+
 ### Disassembling the ThinkPad
 
 Follow the [http://download.lenovo.com/ibmdl/pub/pc/pccbbs/mobiles_pdf/42x3550_04.pdf X60 Hardware Maintenance Manual] or [http://download.lenovo.com/ibmdl/pub/pc/pccbbs/mobiles_pdf/42t7844_04.pdf T60 Hardware Maintenance Manual] to disassemble the laptop, until you can access the BIOS chip.
