@@ -1,6 +1,6 @@
-## Raspberry Pi (ThinkPad X60/T60 and Macbook 2,1)
+> **Note:** This method is under construction, and has not actually been tested to work yet.
 
-> **Note:** This method is under construction, and is in progress of testing with the T60.
+## Raspberry Pi (ThinkPad X60/T60 and Macbook 2,1)
 
 The Raspberry Pi (a multipurpose $25 Linux computer) can be used as a BIOS flashing tool, thanks to it's GPIO pins and SPI support.
 
