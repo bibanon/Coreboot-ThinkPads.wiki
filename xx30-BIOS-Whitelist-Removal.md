@@ -18,6 +18,7 @@ The T430 BIOS chip is under the motherboard, requiring you to completely disasse
 * [Sovem's Whitelist Removed Official BIOS](https://www.bios-mods.com/forum/Thread-REQUEST-Whitelist-wifi-removal-for-T430-got-hardware-flash-programmer?pid=58711#pid58711)
   * [ucupsz's Dropbox Backup of Whitelist Removal BIOS](https://www.dropbox.com/s/4hulqokv8opvg3z/T430_G1ET41WW_NWL_ucupsz.rar)
   * [Bibliotheca Anonoma Google Drive Backup of Whitelist Removal BIOS](https://drive.google.com/file/d/0B7WYx7u6HJh_T2k1aDBhU0xZOWc/edit?usp=sharing)
+* [BIOS Backup of ucupsz's machine](https://drive.google.com/file/d/0B7WYx7u6HJh_YWxacl9YNkZWbzQ/edit?usp=sharing)
 
 ## ThinkPad X230/X230 Tablet
 
