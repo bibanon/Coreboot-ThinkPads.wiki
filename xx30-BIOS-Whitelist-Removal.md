@@ -4,10 +4,13 @@
 
 The T430 BIOS chip is under the motherboard, requiring you to completely disassemble the machine to access the BIOS chip. This is not easy.
 
-1. back-up the bios from the T430 system board using tools provided in this forum. (need to find it, probably BD-Master's posts) It will also list the chip for bios. In my process, I use flash programmer backup rather than back-up from this step.
+1. back-up the bios from the T430 system board using software tools provided in this forum. (need to find them) It will also list the chip for bios. 
+
 2. Disassemble T430 as per HMM, bios chip is located in area under the touchpad. See below pic:
 
 ![](http://farm8.staticflickr.com/7450/9365368255_86206dc0b1.jpg)
+
+3. To test the flash programmer, use it to make a second backup.
 
 * Source: [ucupsz's Guide to T430 Flashing](https://drive.google.com/file/d/0B7WYx7u6HJh_a25SdENtenZKdWc/edit?usp=sharing)
   * [BIOS-Mods.com - Comprehensive whitelist removal guide by BDMaster](https://www.bios-mods.com/forum/Thread-REQUEST-Whitelist-wifi-removal-for-T430-got-hardware-flash-programmer?pid=68678#pid68678)
