@@ -36,44 +36,70 @@ In this method, SeaBIOS will be used. SeaBIOS will display perfectly unlike on L
 
 If you want to use SeaBIOS as the primary payload (which Coreboot does by default), follow this method.
 
-7. From the `coreboot` folder, use this command to visually configure the `.config` file.
+1. Edit the `.config` file with a text editor. (you may need to use the command line and `nano` to do so, since it is a hidden file)
+
+2. Find the `Payload` section (use Ctrl-F), and replace the entire section with the following:
+
+```
+#
+# Payload
+#
+CONFIG_PAYLOAD_SEABIOS=y
+CONFIG_SEABIOS_STABLE=y
+CONFIG_PAYLOAD_FILE="payloads/external/SeaBIOS/seabios/out/bios.bin.elf"
+CONFIG_COMPRESSED_PAYLOAD_LZMA=y
+```
+
+3. From the `coreboot` folder, use this command to visually configure the `.config` file.
 
         make menuconfig
 
-8. Enter the **Payload** menu. Go to the **Add a Payload** submenu and choose SeaBIOS instead of GRUB2.
-
-        Add a payload -->
-         [ ] GRUB2
-         [*] SeaBIOS
-
-9. Enter the **VGABIOS** menu, and enable the following settings. Use the VGA PCI IDs given when you dumped the `vgabios.bin`:
-
-        VGA BIOS  --->
-         [*] Add a VGA BIOS image
-         (vgabios.bin) VGA BIOS path and filename
-         (1002,7145) VGA device PCI IDs
-
-10. [SeaBIOS automatically detects and runs VGABIOS binaries on it's own](http://www.coreboot.org/pipermail/coreboot/2011-November/067405.html). Please make sure **Device/Run VGA Option ROMs** is disabled; or else Coreboot will run the VGABIOS, which causes SeaBIOS to display nothing.
+4. [SeaBIOS automatically detects and runs VGABIOS binaries on it's own](http://www.coreboot.org/pipermail/coreboot/2011-November/067405.html). Please make sure **Devices -> Run VGA Option ROMs** is disabled.
 
 ### Method 2: Use Libreboot's GRUB2 as the Payload
 
 If you would rather use Libreboot's GRUB2 Payload instead, follow these steps.
 
-1. From the `coreboot` folder, use this command to visually configure the `.config` file.
+1. Enter the Libreboot source code folder `libreboot_src`, which was previously downloaded.
+
+2. Install the dependencies needed to build GRUB2 and Libreboot with this script (for Debian-based systems):
+
+        ./deps-trisquel
+
+3. Download and patch the latest Libreboot source code from git:
+
+        ./getall 
+
+4. Finally, build everything using this Libreboot script:
+
+        ./buildall
+
+5. Find the GRUB2 Payload `grub.elf` under the `libreboot_src/coreboot` folder.
+
+6. Copy `grub.elf` to the `coreboot/` source code folder (the one downloaded through Git).
+
+7. From the `coreboot/` folder, use this command to visually configure the `.config` file.
 
         make menuconfig
 
-2. Enter the Libreboot source code folder `libreboot_src`, which was previously downloaded.
+8. GRUB2 relies on Coreboot to run the VGABIOS. Make sure **Device -> Run VGA Option ROMs** is enabled.
 
-3. Build a GRUB2 Payload.
+* Source: [Libreboot Documentation - Building Libreboot](http://libreboot.org/docs/index.html#build_dependencies)
 
-        ./builddeps-grub
+### Embedding the VGABIOS in Coreboot
 
-4. Find the GRUB2 Payload `grub.elf`. (It's probably under the `libreboot_src/grub` folder)
+1. Copy over the `vgabios.bin` file (from wherever it was saved) to the `coreboot/` folder.
 
-5. Copy `grub.elf` to the `coreboot/` source code folder.
+1. From the `coreboot/` folder, use this command to visually configure the `.config` file.
 
-6. GRUB2 relies on Coreboot to run the VGABIOS. Make sure **Device/Run VGA Option ROMs** is enabled.
+        make menuconfig
+
+2. Enter the **VGABIOS** menu, and enable the following settings. Use the VGA PCI IDs given when you dumped the `vgabios.bin`:
+
+        VGA BIOS  --->
+         [*] Add a VGA BIOS image
+         (vgabios.bin) VGA BIOS path and filename
+         (1002,7145) VGA device PCI IDs
 
 ### Build Coreboot
 
