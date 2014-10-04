@@ -11,14 +11,6 @@ The ThinkPad X60 is the first Libreboot laptop, and the only laptop series where
   * You will need to disassemble the ThinkPad in order to access the miniPCI card.
   * Don't install the Atheros card until Libreboot is installed. In the meantime, use an ethernet cable or something. 
 
-## Replace the WiFi Card
-
-> **Note:** If you're squeamish about cracking open your ThinkPad, you can just buy a [Atheros WiFi USB Dongle from ThinkPenguin.](https://www.thinkpenguin.com/gnu-linux/penguin-wireless-n-usb-adapter-gnu-linux-tpe-n150usb) Of course, that dongle will take up one of your precious USB ports...
-
-If you are planning on using Trisquel or some other FSF-approved GNU/Linux distro, you must replace the Intel mPCI wifi card with an **Atheros Wireless-N mPCI card** ($10-15). 
-
-The Intel card requires proprietary blobs, makes the palmrest extremely hot, and only supports the slower Wireless-G anyway; so it's well worth the upgrade.
-
 ## Download Libreboot
 
 > **Note:** For best results, install a **Debian-based Linux distro.** The Libreboot team recommends **Trisquel 6** (32-bit), but plain-old Ubuntu or Debian would work.  
@@ -185,6 +177,20 @@ Now that Libreboot has been installed and is up and running, it must be flashed 
 ---
 
 * Source: [Libreboot Documentation - Installing Libreboot a Second Time on ThinkPad X60/T60 systems](http://www.libreboot.org/docs/#flashrom)
+
+## Replace the WiFi Card
+
+> **Note:** If you're squeamish about cracking open your ThinkPad, you can just buy a [Atheros WiFi USB Dongle from ThinkPenguin.](https://www.thinkpenguin.com/gnu-linux/penguin-wireless-n-usb-adapter-gnu-linux-tpe-n150usb) Of course, that dongle will take up one of your precious USB ports...
+
+If you are planning on using Trisquel or some other FSF-approved GNU/Linux distro, you must replace the Intel mPCI wifi card with an **Atheros Wireless-N mPCI card** ($10-15). 
+
+The Intel card requires proprietary blobs, makes the palmrest extremely hot, and only supports the slower Wireless-G anyway; so it's well worth the upgrade.
+
+1. Follow [this guide for the X60/X60s](https://libreplanet.org/wiki/IBM_Thinkpad_X60) or the HMM for [the X60 tablet](http://support.lenovo.com/us/en/docs/MIGR-66749) to remove the palmrest.
+2. Remove the Intel 3945bgn WiFi Card.
+3. Replace it with an Atheros Wireless-N MiniPCI card.
+
+(needs more info and photos)
 
 ## Updating Libreboot or Installing Custom ROMs
 
