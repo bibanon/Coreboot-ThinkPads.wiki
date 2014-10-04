@@ -76,7 +76,7 @@ If you would rather use Libreboot's GRUB2 Payload instead, follow these steps.
 
 5. Find the GRUB2 Payload `grub.elf` under the `libreboot_src/coreboot` folder.
 
-6. Copy `grub.elf` to the `coreboot/` source code folder (the one downloaded through Git).
+6. Copy `grub.elf` to the `coreboot/` source code folder _(the one downloaded through Git)_.
 
 7. From the `coreboot/` folder, use this command to visually configure the `.config` file.
 
