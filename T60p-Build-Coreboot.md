@@ -1,6 +1,6 @@
 This method embeds a proprietary VGABIOS into Coreboot. Coreboot can also be built with SeaBIOS or a GRUB2 payload (used in Libreboot). 
 
-We recommend using the GRUB2 Payload; unfortunately, we don't have instructions for that yet.
+We recommend using the GRUB2 Payload; Libreboot has already integrated SeaBIOS into it.
 
 ## Build Coreboot with SeaBIOS and VGABIOS
 
@@ -20,15 +20,21 @@ In this method, SeaBIOS will be used. SeaBIOS will display perfectly unlike on L
 
 ### Configuration
 
-> **Note:** We will borrow Libreboot's T60 config file, since it is already set up.
+> **Note:** We will borrow Libreboot's T60 config file, which has all the options set up for us.
 
 3. Download and extract the [Libreboot source code.](http://libreboot.org/docs/release.html)
 
-4. Obtain the T60 Coreboot `config` file, found under the `resources/libreboot/config/t60` folder.
+4. Obtain the T60 Coreboot `config` file, found under the `libreboot_src/resources/libreboot/config/t60` folder.
 
-5. Copy that `config` file to the `coreboot` source code folder (cloned from Git).
+5. Copy that `config` file to the `coreboot/` source code folder.
 
-6. Rename the `config` file to `.config` . `.config` will become a hidden file.
+6. Rename `config` to `.config` , with a dot at the beginning. `.config` will become a hidden file.
+
+7. Choose between the two payloads below: Coreboot's default SeaBIOS, or Libreboot's GRUB2.
+
+### Method 1: Use SeaBIOS as the Payload
+
+If you want to use SeaBIOS as the primary payload (which Coreboot does by default), follow this method.
 
 7. From the `coreboot` folder, use this command to visually configure the `.config` file.
 
@@ -40,14 +46,34 @@ In this method, SeaBIOS will be used. SeaBIOS will display perfectly unlike on L
          [ ] GRUB2
          [*] SeaBIOS
 
-> **Note:** [SeaBIOS automatically detects and runs VGABIOS binaries on it's own.](http://www.coreboot.org/pipermail/coreboot/2011-November/067405.html) If you are not using SeaBIOS as the payload (e.g. GRUB2), enable **Device/Run VGA Option ROMs**, so that Coreboot will run the VGABIOS itself.
-
 9. Enter the **VGABIOS** menu, and enable the following settings. Use the VGA PCI IDs given when you dumped the `vgabios.bin`:
 
         VGA BIOS  --->
          [*] Add a VGA BIOS image
          (vgabios.bin) VGA BIOS path and filename
          (1002,7145) VGA device PCI IDs
+
+10. [SeaBIOS automatically detects and runs VGABIOS binaries on it's own](http://www.coreboot.org/pipermail/coreboot/2011-November/067405.html). Please make sure **Device/Run VGA Option ROMs** is disabled; or else Coreboot will run the VGABIOS, which causes SeaBIOS to display nothing.
+
+### Method 2: Use Libreboot's GRUB2 as the Payload
+
+If you would rather use Libreboot's GRUB2 Payload instead, follow these steps.
+
+1. From the `coreboot` folder, use this command to visually configure the `.config` file.
+
+        make menuconfig
+
+2. Enter the Libreboot source code folder `libreboot_src`, which was previously downloaded.
+
+3. Build a GRUB2 Payload.
+
+        ./builddeps-grub
+
+4. Find the GRUB2 Payload `grub.elf`. (It's probably under the `libreboot_src/grub` folder)
+
+5. Copy `grub.elf` to the `coreboot/` source code folder.
+
+6. GRUB2 relies on Coreboot to run the VGABIOS. Make sure **Device/Run VGA Option ROMs** is enabled.
 
 ### Build Coreboot
 
