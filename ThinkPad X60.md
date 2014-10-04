@@ -1,13 +1,28 @@
 [<img src="http://i.imgur.com/UbRnhIA.jpg" height="350" width="600">](http://i.imgur.com/UbRnhIA.jpg)
 
-The ThinkPad X60 is the first Libreboot laptop, and the only laptop series where every model is guaranteed to work with Libreboot (no ATI GPUs, all LCDs work out of the box, etc.).
+The ThinkPad X60 is the first Libreboot laptop, and the only laptop series where every motherboard is guaranteed to work with Libreboot (no ATI GPUs, all LCDs work out of the box, etc.).
 
-## Preperation
+## Briefing
 
-* For best results, install a **Debian-based Linux distro.** The Libreboot team recommends **Trisquel 6** (32-bit), but plain-old Ubuntu or Debian would work.
-* Replace the Intel mPCI wifi card with an **Atheros Wireless-N mPCI card** ($10-15). The Intel card requires proprietary blobs, and only supports Wireless G; so you might as well upgrade anyway.
+* All ThinkPad X60/X60s/X60 Tablet motherboards support Libreboot, since none of them have an ATI GPU.
+* The ThinkPad X60 series supports software BIOS flashing.
+  * No hardware flashing is necessary, unless you accidentally brick the BIOS.
+* If you are using Trisquel (or some other FSF-approved GNU/Linux distro), you must remove the Intel 3945abg Wifi Card; since it uses proprietary drivers. We recommend an Atheros Wireless-N miniPCI card as a replacement.
+  * You will need to disassemble the ThinkPad in order to access the miniPCI card.
+  * Don't install the Atheros card until Libreboot is installed. In the meantime, use an ethernet cable or something. 
+
+## Replace the WiFi Card
+
+> **Note:** If you're squeamish about cracking open your ThinkPad, you can just buy a [Atheros WiFi USB Dongle from ThinkPenguin.](https://www.thinkpenguin.com/gnu-linux/penguin-wireless-n-usb-adapter-gnu-linux-tpe-n150usb) Of course, that dongle will take up one of your precious USB ports...
+
+If you are planning on using Trisquel or some other FSF-approved GNU/Linux distro, you must replace the Intel mPCI wifi card with an **Atheros Wireless-N mPCI card** ($10-15). 
+
+The Intel card requires proprietary blobs, makes the palmrest extremely hot, and only supports the slower Wireless-G anyway; so it's well worth the upgrade.
 
 ## Download Libreboot
+
+> **Note:** For best results, install a **Debian-based Linux distro.** The Libreboot team recommends **Trisquel 6** (32-bit), but plain-old Ubuntu or Debian would work.  
+> **Note:** If you are using Trisquel, you must use an ethernet cable to connect to the internet.
 
 1. [Download the Libreboot Binaries](http://libreboot.org/#releases).
 2. Open a Terminal and navigate to the Downloads folder (or wherever else)
