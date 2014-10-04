@@ -11,7 +11,7 @@ You have three options:
 ## Patching/Installing Coreboot
 
 * [[T60p Extract VGABIOS]] - Using Linux, dump the VGABIOS straight from memory.
-* [[T60p Backup Factory BIOS|ThinkPad T60#Back up Official Lenovo BIOS]] - Back up your current Lenovo BIOS just in case.
+* [[T60p Backup Factory BIOS|ThinkPad T60#back up official lenovo bios]] - Back up your current Lenovo BIOS just in case.
   * [[T60p Extract VGABIOS From Backup]] (optional) - Alternatively, extract the VGABIOS from a BIOS backup.
 * [[T60p Build Coreboot]] - Inject the VGABIOS into Libreboot source code and create your custom ROM.
 * [[T60p Flash Coreboot|ThinkPad T60#libreboot first flash]] - Finally, install Coreboot.
