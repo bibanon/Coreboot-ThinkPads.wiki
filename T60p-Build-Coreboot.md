@@ -18,6 +18,8 @@ In this method, SeaBIOS will be used. SeaBIOS will display perfectly unlike on L
         cd coreboot
         git submodule update --init --checkout
 
+### Configuration
+
 > **Note:** We will borrow Libreboot's T60 config file, since it is already set up.
 
 3. Download and extract the [Libreboot source code.](http://libreboot.org/docs/release.html)
@@ -47,19 +49,21 @@ In this method, SeaBIOS will be used. SeaBIOS will display perfectly unlike on L
          (vgabios.bin) VGA BIOS path and filename
          (1002,7145) VGA device PCI IDs
 
-10. Now exit configuration, and run `make crossgcc` to build the Coreboot toolchain. (The Coreboot toolchain is used since many distro toolchains have been modified and are incompatible with Coreboot)
+### Build Coreboot
+
+1. Now exit configuration, and run `make crossgcc` to build the Coreboot toolchain. (The Coreboot toolchain is used since many distro toolchains have been modified and are incompatible with Coreboot)
 
         make crossgcc
 
-11. Run `make` to build coreboot.
+2. Run `make` to build coreboot.
 
         make
 
-12. Finally, we need to patch the compiled `coreboot.rom` so that it does not overwrite the Lenovo BIOS (protected by `bucts 1`). This step is very important! It provides a safety net in case Coreboot does not run the first time.
+3. Finally, we need to patch the compiled `coreboot.rom` so that it does not overwrite the Lenovo BIOS (protected by `bucts 1`). This step is very important! It provides a safety net in case Coreboot does not run the first time.
 
         cd build; dd if=coreboot.rom of=top64k.bin bs=1 skip=$[$(stat -c %s coreboot.rom) - 0x10000] count=64k; dd if=coreboot.rom bs=1 skip=$[$(stat -c %s coreboot.rom) - 0x20000] count=64k | hexdump; dd if=top64k.bin of=coreboot.rom bs=1 seek=$[$(stat -c %s coreboot.rom) - 0x20000] count=64k conv=notrunc
 
 
-12. Flash that Coreboot ROM [[by following these instructions.|ThinkPad T60#libreboot first flash]]
+4. Flash that Coreboot ROM [[by following these instructions.|ThinkPad T60#libreboot first flash]]
 
 * Source: [Coreboot Wiki - VGA Support](http://www.coreboot.org/VGA_support)
