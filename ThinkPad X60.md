@@ -4,8 +4,8 @@ The ThinkPad X60 is the first Libreboot laptop, and the only laptop series where
 
 ## Briefing
 
-* All ThinkPad X60/X60s/X60 Tablet motherboards support Libreboot, since none of them have an ATI GPU.
-* The ThinkPad X60 series supports software BIOS flashing.
+* **All ThinkPad X60/X60s/X60 Tablet motherboards support Libreboot**, since none of them have an ATI GPU.
+* The ThinkPad X60 series supports **software BIOS flashing.**
   * No hardware flashing is necessary, unless you accidentally brick the BIOS.
 * If you are using Trisquel (or some other FSF-approved GNU/Linux distro), you must **replace the Intel 3945abg Wifi Card**; since it uses proprietary drivers. We recommend an Atheros Wireless-N miniPCI card instead.
   * You will need to disassemble the ThinkPad in order to access the miniPCI card.
