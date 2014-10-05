@@ -82,7 +82,7 @@ If you would rather use Libreboot's GRUB2 Payload instead, follow these steps.
 
         make menuconfig
 
-8. GRUB2 relies on Coreboot to run the VGABIOS. Make sure **Device -> Run VGA Option ROMs** is enabled.
+8. GRUB2 relies on Coreboot to run the VGABIOS. Make sure **Device -> Run VGA Option ROMs** is enabled. Also, disable **Device -> Re-run VGA Option ROMs on S3 resume**.
 
 * Source: [Libreboot Documentation - Building Libreboot](http://libreboot.org/docs/index.html#build_dependencies)
 
