@@ -15,7 +15,7 @@ In this method, we will grab the VGABIOS from the computer's working memory. Thi
 
 ### Finding the VGABIOS with `romheaders`
 
-Now that the VGABIOS has been extracted, we must figure out the PCI IDs. We will use the `romheaders` tool from the [FCode Suite](http://www.openfirmware.info/FCODE_suite). 
+Now that the VGABIOS has been extracted, we must figure out the PCI IDs. _These are usually unique to every device._ We will use the `romheaders` tool from the [FCode Suite](http://www.openfirmware.info/FCODE_suite). 
 
 1. Install the FCode Suite.
 
