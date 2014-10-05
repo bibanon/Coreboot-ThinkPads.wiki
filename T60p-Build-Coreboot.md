@@ -94,12 +94,14 @@ If you would rather use Libreboot's GRUB2 Payload instead, follow these steps.
 
         make menuconfig
 
-2. Enter the **VGABIOS** menu, and enable the following settings. Use the VGA PCI IDs given when you dumped the `vgabios.bin`:
+2. Enter the **VGABIOS** menu, and enable the following settings, as shown in the following example.
 
         VGA BIOS  --->
          [*] Add a VGA BIOS image
          (vgabios.bin) VGA BIOS path and filename
          (1002,7145) VGA device PCI IDs
+
+> **Warning:**  Make sure to use the VGA PCI IDs found from [[extracting the `vgabios.bin`|T60p Extract VGABIOS]]), each one is unique.
 
 ### Build Coreboot
 
