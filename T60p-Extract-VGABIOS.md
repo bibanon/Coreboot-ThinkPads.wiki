@@ -1,4 +1,4 @@
-In this method, we will grab the VGABIOS from the computer's working memory. This is the simplest, and probably most reliable method, since [the VGABIOS will patch itself with the necessary graphics card IDs at every boot.](http://www.coreboot.org/pipermail/coreboot/2014-May/077889.html)
+In this method, we will grab the VGABIOS from the computer's working memory. This is the simplest, and probably most reliable method, since [the VGABIOS will patch itself with the necessary graphics card IDs at every boot.](http://www.coreboot.org/pipermail/coreboot/2014-May/077889.html) As a result, _the VGABIOS is unique to every device._
 
 ### Extracting the VGABIOS
 
@@ -15,7 +15,7 @@ In this method, we will grab the VGABIOS from the computer's working memory. Thi
 
 ### Finding the VGABIOS with `romheaders`
 
-Now that the VGABIOS has been extracted, we must figure out the PCI IDs. _These are usually unique to every device._ We will use the `romheaders` tool from the [FCode Suite](http://www.openfirmware.info/FCODE_suite). 
+Now that the VGABIOS has been extracted, we must figure out the PCI IDs. We will use the `romheaders` tool from the [FCode Suite](http://www.openfirmware.info/FCODE_suite). 
 
 1. Install the FCode Suite.
 
