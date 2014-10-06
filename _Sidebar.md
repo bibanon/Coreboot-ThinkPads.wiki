@@ -32,6 +32,17 @@ Coreboot Laptops
 
 Coreboot is an open source, user configurable BIOS. However, it does use a few proprietary blobs here and there.
 
+### ThinkPads
+
+These require hardware flashing. Due to Intel Management Firmware, proprietary blobs are required for newer Intel motherboards to even power up.
+
+* [[ThinkPad T430/X230|ThinkPad X230]]
+  * [[xx30 BIOS Whitelist Removal]]
+  * [[xx30 BIOS Mod with Old Keyboard]] - Since Libreboot's ROMs each can use a different keyboard layout, would it be possible to modify Coreboot to work with the old xx20 keyboard? Or just mod the official BIOS to do so?
+* [[ThinkPad X201|ThinkPad X200]]
+* [[ThinkPad X200]]
+* [[ThinkPad T60p (ATI GPU)|ThinkPad T60p]]
+
 ### Chromebooks
 
 Most Intel Chromebooks come with Coreboot preinstalled. SeaBIOS can optionally be installed to add Windows support. A full list of supported motherboards [can be found here.](https://johnlewis.ie/custom-chromebook-firmware/rom-download/)
@@ -43,17 +54,6 @@ Most Intel Chromebooks come with Coreboot preinstalled. SeaBIOS can optionally b
 * [ThinkPad X131e Chromebook](http://allhailtothepenguin.blogspot.com/2014/02/installing-bodhi-on-lenovo-thinkpad.html)
   * [Install Typical BIOS](http://support.lenovo.com/us/en/products/laptops-and-netbooks/thinkpad-x-series-laptops/thinkpad-x131e/downloads/DS029771)
 * [[Chromebook Pixel]]
-
-### ThinkPads
-
-These require hardware flashing. Due to Intel Management Firmware, proprietary blobs are required for newer Intel motherboards to even power up.
-
-* [[ThinkPad T430/X230|ThinkPad X230]]
-  * [[xx30 BIOS Whitelist Removal]]
-  * [[xx30 BIOS Mod with Old Keyboard]] - Since Libreboot's ROMs each can use a different keyboard layout, would it be possible to modify Coreboot to work with the old xx20 keyboard? Or just mod the official BIOS to do so?
-* [[ThinkPad X201|ThinkPad X200]]
-* [[ThinkPad X200]]
-* [[ThinkPad T60p (ATI GPU)|ThinkPad T60p]]
 
 Build Notes
 ------------------
