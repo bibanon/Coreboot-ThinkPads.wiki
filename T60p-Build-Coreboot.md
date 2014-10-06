@@ -60,7 +60,7 @@ CONFIG_COMPRESSED_PAYLOAD_LZMA=y
 
 > **Warning:** The GRUB2 method is still under construction. We recommend that you use SeaBIOS until this section is ready.
 
-If you would rather use Libreboot's GRUB2 Payload instead, follow these steps.
+If you would rather use Libreboot's GRUB2 Payload instead, follow these steps. ([[This section|Compiling GRUB2 for Coreboot]] might also be helpful.)
 
 1. Enter the Libreboot source code folder `libreboot_src`, which was previously downloaded.
 
