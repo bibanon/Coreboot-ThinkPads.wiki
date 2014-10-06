@@ -26,6 +26,7 @@ They contain no proprietary blobs of any kind, and have the best support for FSF
 * [[X200 X201 Hardware Flashing]]
 * [Installing Trisquel with Full Disk Encryption](http://dev.libreboot.org/docs/howtos/encrypted_trisquel.html)
 * [[BIOS Flashchip Identification Method]]
+* [[Phoenix BIOS Crisis Recovery]] - (under research) Software method for recovering the factory BIOS,  even if you lost the original dump.
 
 Coreboot Laptops
 ----------------
