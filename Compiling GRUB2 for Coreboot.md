@@ -8,7 +8,12 @@ Make sure Libreboot's `X60_source/` archive is extracted and ready to use.
 
 The first thing to do before making any modifications is to build the GRUB2 binary for Coreboot, from scratch.
 
-From Libreboot's `X60_source/` folder, enter the `X60_source/grub/` folder, and run the following commands (as a normal user):
+Download the latest GRUB2 source code from GNU Savannah. Then enter the `grub/` folder.
+
+    git clone git://git.savannah.gnu.org/grub.git
+    cd grub
+
+Build GRUB2 with the following commands (as a normal user):
 
     make clean
     ./autogen.sh
