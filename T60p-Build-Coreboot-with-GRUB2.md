@@ -1,33 +1,61 @@
-This method hacks up Libreboot's build scripts to create Coreboot images for the ATI T60 instead.
+> **Warning:** The GRUB2 method is still under construction. We recommend that you use SeaBIOS on the ATI T60p until this section is ready.
 
-### Method 2: Use Libreboot's GRUB2 as the Payload
+If want to use a GRUB2 Payload instead of SeaBIOS, follow these steps. ([[This section|Compiling GRUB2 for Coreboot]] might also be helpful.)
 
-> **Warning:** The GRUB2 method is still under construction. We recommend that you use SeaBIOS until this section is ready.
+### VGABIOS Extraction
 
-If you would rather use Libreboot's GRUB2 Payload instead, follow these steps. ([[This section|Compiling GRUB2 for Coreboot]] might also be helpful.)
+Make sure that you've [[extracted the proprietary VGABIOS|T60p Extract VGABIOS]] from your own computer. Each one is unique to the machine.
 
-1. Enter the Libreboot source code folder `libreboot_src`, which was previously downloaded.
+Don't forget to write down the VGABIOS Vendor and Device ID, you will need to enter it later.
+
+### Download Build Scripts
+
+Grab our latest build scripts for the ATI T60 with git:
+
+    git clone git://github.com/baslqc/t60p_coreboot_src.git
+    cd t60p_coreboot_src
+
+### Build GRUB2 and Coreboot
+
+1. Place the `vgabios.bin` file into the `resources/t60p/` directory.
 
 2. Install the dependencies needed to build GRUB2 and Libreboot with this script (for Debian-based systems):
 
-        ./deps-trisquel
+        ./builddeb
 
-3. Download and patch the latest Libreboot source code from git:
+3. Build and clean all dependencies:
 
-        ./getall 
+        ./cleandeps
+        ./builddeps
 
-4. Finally, build everything using this Libreboot script:
+4. Finally, build coreboot with this script:
 
-        ./buildall
+        ./build
 
-5. Find the GRUB2 Payload `grub.elf` under the `libreboot_src/coreboot` folder.
+5. The script will prompt for the VGABIOS Vendor and Device ID. For example, with an ID of (1002,7234):
 
-6. Copy `grub.elf` to the `coreboot/` source code folder _(the one downloaded through Git)_.
+        Type the VGABIOS Vendor ID (e.g. 1002) and press [ENTER]: 1002
+            The Vendor ID entered is '1002'. Press Ctrl-C if this is incorrect.
+        Type the VGABIOS Device ID (e.g. 714c) and press [ENTER]: 7234
+            The Device ID entered is '7234'.
+        The full VGABIOS ID will be (1002,714c). Press Ctrl-C if this is incorrect.
 
-7. From the `coreboot/` folder, use this command to visually configure the `.config` file.
+> **Warning:** Please ensure that you use the correct VGABIOS IDs, or else Coreboot will be unable to use the display.
 
-        make menuconfig
+Wait for the build scripts to finish, it can take a few minutes.
 
-8. GRUB2 relies on Coreboot to run the VGABIOS. Make sure **Device -> Run VGA Option ROMs** is enabled. Also, disable **Device -> Re-run VGA Option ROMs on S3 resume**.
+### Flashing the ROMs
 
-* Source: [Libreboot Documentation - Building Libreboot](http://libreboot.org/docs/index.html#build_dependencies)
+1. There should be a new directory above `libreboot_src`, called `t60p_coreboot_bin` .
+
+        cd ../t60p_coreboot_bin
+
+2. After you've entered the directory `t60p_coreboot_bin`, [[follow the instructions here|ThinkPad T60#libreboot first flash]] to flash your chosen `coreboot.rom`.
+
+> **Warning:** These Coreboot images are only to for the machine where the VGABIOS came from. You must build a set of images for other ATI T60p machines.
+
+## Sources
+
+GRUB2 relies on Coreboot to run the VGABIOS. Make sure **Device -> Run VGA Option ROMs** is enabled. Also, disable **Device -> Re-run VGA Option ROMs on S3 resume**.
+
+* [Libreboot Documentation - Building Libreboot](http://libreboot.org/docs/index.html#build_dependencies)
