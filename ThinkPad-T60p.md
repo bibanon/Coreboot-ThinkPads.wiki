@@ -14,7 +14,7 @@ You have three options:
 * [[T60p Backup Factory BIOS|ThinkPad T60#back up official lenovo bios]] - Back up your current Lenovo BIOS just in case.
   * [[T60p Extract VGABIOS From Backup]] (optional) - Alternatively, extract the VGABIOS from a BIOS backup.
 * [[T60p Build Coreboot]] (With SeaBIOS) - Inject the VGABIOS into Coreboot source code and create your custom ROM, with SeaBIOS.
-  * [[T60p Build Coreboot with GRUB2]] (Optional, With GRUB2) - If you prefer to use GRUB2 instead of SeaBIOS, follow this method. 
+  * [[T60p Build Coreboot with GRUB2]] (Optional) - If you prefer to use GRUB2 from Libreboot instead of SeaBIOS, follow this method. 
 * [[T60p Flash Coreboot|ThinkPad T60#libreboot first flash]] - Finally, install Coreboot.
 
 ## Replace ATI Motherboard with Intel Motherboard
