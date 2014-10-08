@@ -34,7 +34,7 @@ In this method, SeaBIOS will be used. SeaBIOS will display perfectly unlike on L
 
 ### SeaBIOS Payload
 
-This section will use SeaBIOS as the payload, which can run MBR bootloaders. (If you want to use GRUB2 as the payload instead, check [this section]())
+This section will use SeaBIOS as the payload, which can run MBR bootloaders. (If you want to use GRUB2 as the payload instead, check [[this section|T60p Build Coreboot with GRUB2]])
 
 1. Edit the `.config` file with a text editor. (you may need to use the command line and `nano` to do so, since it is a hidden file)
 
