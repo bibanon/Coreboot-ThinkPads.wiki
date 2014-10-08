@@ -32,9 +32,9 @@ In this method, SeaBIOS will be used. SeaBIOS will display perfectly unlike on L
 
 7. Choose between the two payloads below: Coreboot's default SeaBIOS, or Libreboot's GRUB2.
 
-### Method 1: Use SeaBIOS as the Payload
+### SeaBIOS Payload
 
-If you want to use SeaBIOS as the primary payload (which Coreboot does by default), follow this method.
+This section will use SeaBIOS as the payload, which can run MBR bootloaders. (If you want to use GRUB2 as the payload instead, check [this section]())
 
 1. Edit the `.config` file with a text editor. (you may need to use the command line and `nano` to do so, since it is a hidden file)
 
