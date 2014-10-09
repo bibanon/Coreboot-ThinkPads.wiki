@@ -19,9 +19,9 @@ Grab our latest build scripts for the ATI T60 with git:
 
 1. Place the `vgabios.bin` file into the `resources/t60p/` directory.
 
-2. Install the dependencies needed to build GRUB2 and Libreboot with this script (for Debian-based systems):
+2. Install the dependencies needed to build GRUB2 and Libreboot with this script (for Debian/Ubuntu-based systems):
 
-        ./builddeb
+        ./deps-trisquel
 
 3. Build and clean all dependencies:
 
