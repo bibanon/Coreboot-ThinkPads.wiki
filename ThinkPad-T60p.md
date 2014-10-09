@@ -16,6 +16,7 @@ You have three options:
 * [[T60p Build Coreboot]] (With SeaBIOS) - Inject the VGABIOS into Coreboot source code and create your custom ROM, with SeaBIOS.
   * [[T60p Build Coreboot with GRUB2]] (Optional) - If you prefer to use GRUB2 from Libreboot instead of SeaBIOS, follow this method. 
 * [[T60p Flash Coreboot|ThinkPad T60#libreboot first flash]] - Finally, install Coreboot.
+* [[Phoenix BIOS Crisis Recovery]] - If your ATI board was bricked and you have no VGABIOS dump, or you accidentally deleted the Lenovo BIOS; use this software recovery method to reconstruct the Lenovo BIOS from scratch.
 
 ## Replace ATI Motherboard with Intel Motherboard
 
