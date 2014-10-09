@@ -1,8 +1,6 @@
 > **Note:** This guide is outdated and needs to be updated for the newest Libreboot build scripts.
 
-Libreboot's default configuration has GRUB2 installed onto the BIOS chip, which requires recompilation and reflashing of the BIOS to configure; this can be a new experience for most people.
-
-Make sure Libreboot's `X60_source/` archive is extracted and ready to use.
+Libreboot uses a GRUB2 Payload by default. Configuring it can be a new experience for most people.
 
 ### Building GRUB2 From Scratch
 
