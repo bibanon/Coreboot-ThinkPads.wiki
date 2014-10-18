@@ -38,6 +38,8 @@ Pin # | SPI Pin Name | Seeed Studio Color
 7     | *not used*   | *not used*
 8     |   3.3V       | *red*
 
+> **Warning** - If you are using a Macronix chip, DO NOT CONNECT PIN #8. You will fry the pin; or worse, the Bus Pirate. Use an AC Adapter to supply power to the board instead.
+
 Make sure the pinouts are correct; otherwise, Bus Pirate will fail to detect a chip, or it will "detect" an `0x0` chip. Finally, make sure that the Pomona clip makes contact with the metal wires of the chip. It can be a challenge, but keep trying.
 
 ### How to supply power to the flashchip
@@ -45,6 +47,8 @@ Make sure the pinouts are correct; otherwise, Bus Pirate will fail to detect a c
 There are two ways to supply power to the chip: plugging in an AC adapter (without turning it on), and using the 8th 3.3v pin.
 
 I have found that the SST chips work best with the 8th pin, while the Macronix chips require an AC Adapter to power up. 
+
+> **Warning** - NEVER connect both the 8th pin and the AC adapter at the same time. You will fry the Bus Pirate.
 
 Your results may vary.
 
