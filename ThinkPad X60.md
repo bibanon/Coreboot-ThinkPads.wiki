@@ -31,9 +31,9 @@ The ThinkPad X60 is the first Libreboot laptop, and the only laptop series where
 The `flashrom` and `bucts` programs require a few dependencies. Install them automatically with the Libreboot `builddeb` scripts.
 
 * For DEB-based distros (Trisquel, Ubuntu, Debian, etc):
-  * `sudo ./dep-trisquel`
+  * `sudo ./deps-trisquel`
 * For Arch-based distros (Parabola, Arch Linux, etc):
-  * `sudo ./dep-parabola`
+  * `sudo ./deps-parabola`
 * Other Linux distros will need to find the corresponding dependencies on their own.
 
 Next, we actually have to build `flashrom` and `bucts` from source code. The Libreboot developers have made a nice build script that does this automatically:
