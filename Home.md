@@ -14,7 +14,7 @@ Check the Sidebar for per-device guides.
 
 ## Disclaimer
 
-* This guide has tutorials on how to install Coreboot, with proprietary blobs intact (sometimes it's just a necessary evil).
+* This guide has tutorials on how to install Coreboot, with proprietary blobs intact.
 * This guide may mention, and may even show users how to install nonfree software (such as Windows, Mac OS X, Ubuntu, or Debian, *oh noes*).
 * It will recommend that users back up their proprietary Lenovo BIOS.
 * This guide prefers ready-made binaries from the Libreboot website, rather than fresh source code builds, for safety reasons.
