@@ -19,7 +19,7 @@ Check the Sidebar for per-device guides.
 * It will recommend that users back up their proprietary Lenovo BIOS.
 * This guide prefers ready-made binaries from the Libreboot website, rather than fresh source code builds, for safety reasons.
 
-If you take moral issue with this practice, just stick to [the official Libreboot Documentation](http://libreboot.org/docs/). Please respect the fact that we take a pragmatic, rather than partisan viewpoint on Free Software. We do prefer FLOSS software, but we will use nonfree software when there is no other choice.
+If you take moral issue with this practice, just stick to [the official Libreboot Documentation](http://libreboot.org/docs/). Please respect the fact that we take a pragmatic, rather than partisan viewpoint on Free Software. We absolutely prefer FLOSS alternatives, but some users resort to nonfree software when there is no other choice.
 
 If users choose to run proprietary blobs on their system to utilize certain features, let them be free to do what works for them.
 
