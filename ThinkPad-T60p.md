@@ -1,5 +1,3 @@
-> **Warning:** This guide is still in the process of experimentation, and has resulted in at least one brick. Do not proceed until we guidemakers fully understand the process.
-
 Some ThinkPads were equipped with an ATI GPU for higher graphics performance, especially the SXGA Flexview models and all T60p models. Unfortunately, ThinkPad T60/T60p laptops with an ATI GPU require proprietary VGA blobs (extracted from the stock Lenovo BIOS) for the display to work with Coreboot.
 
 You have three options:
