@@ -12,6 +12,8 @@ This guide is designed to cut through the technical documentation, and create tu
 
 Check the Sidebar for per-device guides.
 
+<!--
+
 ## Disclaimer
 
 * This guide has tutorials on how to install Coreboot, with proprietary blobs intact.
@@ -21,7 +23,7 @@ Check the Sidebar for per-device guides.
 
 If you take moral issue with this practice, just stick to [the official Libreboot Documentation](http://libreboot.org/docs/). Please respect the fact that we take a pragmatic, rather than partisan viewpoint on Free Software. We absolutely prefer FLOSS alternatives, but some users resort to nonfree software when there is no other choice.
 
-If users choose to run proprietary blobs on their system to utilize certain features, let them be free to do what works for them.
+If users choose to run proprietary blobs on their system to utilize certain features, let them be free to do what works for them. -->
 
 ## Purchasing Preflashed Libreboot Laptops
 
