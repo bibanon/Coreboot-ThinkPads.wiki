@@ -29,14 +29,8 @@ If users choose to run proprietary blobs on their system to utilize certain feat
 
 Because of the significant danger involved in flashing Libreboot laptops, many users might prefer to purchase a preflashed one.
 
-There's only one seller selling one model at a high price at the moment.
-
 * Gluglug UK
   * [ThinkPad X60](http://shop.gluglug.org.uk/product/ibm-lenovo-thinkpad-x60-coreboot/) ($350-400, 198 Pounds) - Pretty expensive for this sort of laptop, but currently it's the only choice around.
-* Proposed Libreboot Laptop Sale Business - The creators of this guide plan to refurbish and sell a few Libreboot laptops, since in America, computer parts can be obtained at a fraction of the price in the UK.
-  * ThinkPad X60
-  * ThinkPad X60 Tablet
-  * ThinkPad T60 Widescreen
   * ThinkPad T60 (Intel) Flexview 4:3 SXGA+
   * Macbook 2,1
 
