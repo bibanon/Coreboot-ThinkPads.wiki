@@ -44,6 +44,7 @@ These require hardware flashing. Due to Intel Management Firmware, proprietary b
 * [[ThinkPad X201|ThinkPad X200]]
 * [[ThinkPad X200]]
 * [[ThinkPad T60p (ATI GPU)|ThinkPad T60p]]
+* [ThinkPad T22](http://www.coreboot.org/data/misc/t22/index.html) - Back when Coreboot was known as "LinuxBIOS", they installed it on a ThinkPad T22 for Richard Stallman.
 
 ### Chromebooks
 
