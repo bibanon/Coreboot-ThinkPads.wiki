@@ -253,7 +253,9 @@ As long as the CPU has been kept cool throughout it's lifetime, it should be ok
 
 ### Compatible CPUs
 
-CPU prices can vary significantly, due to differences in rarity, and the supply vs. demand function.
+CPU prices can vary significantly, due to differences in rarity, and the supply vs. demand function. Sometimes, counterintuitively, more powerful CPUs might be cheaper due to common use in laptops (such as the T7300 and T5500)
+
+Also, the odd numbered CPUs (T5500, T7300) are preferable, since they are an improved version of the even-numbered CPUs (T5600, T7200). Strange numbering scheme.
 
 * Core 2 Duo **T7300** - Costs $3-6 on average. The best deal for a 4MB CPU around. It's pretty common due to it's use on Dell D630 computers.
 * Core 2 Duo **T5500/5600** with 2MB L2 cache
