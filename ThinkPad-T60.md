@@ -253,6 +253,9 @@ As long as the CPU has been kept cool throughout it's lifetime, it should be ok
 
 ### Compatible CPUs
 
+CPU prices can vary significantly, due to differences in rarity, and the supply vs. demand function.
+
+* Core 2 Duo **T7300** - Costs $3-6 on average. The best deal for a 4MB CPU around. It's pretty common due to it's use on Dell D630 computers.
 * Core 2 Duo **T5500/5600** with 2MB L2 cache
   * T5500 costs only $3 on average, with performance only marginally lower than the T5600.
   * T5600 costs $6 on average, and is the best low cost option. However, the T7200 adds 2MB of L2 cache, which seriously helps with performance. It's not worth penny pinching on.
@@ -262,6 +265,7 @@ As long as the CPU has been kept cool throughout it's lifetime, it should be ok
 
 ---
 
+* []()
 * [Lenovo Forums - T60 Processor Upgrade](http://forums.lenovo.com/t5/T61-and-prior-T-series-ThinkPad/T60-Processor-Upgrade/td-p/552303)
 * [ThinkPad Forums - T60 Upgrade to C2D](http://forum.thinkpads.com/viewtopic.php?t=61953)
 
