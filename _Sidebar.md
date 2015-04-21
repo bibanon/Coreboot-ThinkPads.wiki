@@ -52,7 +52,7 @@ Most Intel Chromebooks come with Coreboot preinstalled. SeaBIOS can optionally b
 
 Just use [John Lewis's Installation Script for All Models](https://johnlewis.ie/custom-chromebook-firmware/rom-download/) to autoinstall.
 
-* [[Coreboot Installation]] - Install Coreboot + SeaBIOS for 2nd gen laptops. Not necessary for 3rd gen.
+* [[Chromebook Coreboot Installation]] - Install Coreboot + SeaBIOS for 2nd gen laptops. Not necessary for 3rd gen.
   * Acer C7 Chromebook
   * [[Toshiba Chromebook 2]] - The only 13-inch model around with an FHD 1920x1080 IPS screen.
   * [Samsung Series 5 550](https://johnlewis.ie/compiling-your-own-coreboot-firmware-for-the-samsung-series-5-550-chromebook/)
