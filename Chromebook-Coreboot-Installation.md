@@ -34,5 +34,6 @@ Warning: This script will flash a new BIOS to your laptop. Make sure your batter
   * This will wipe all your files! Make sure your data is backed up to the Cloud or Google Drive.
 2. Set up your Chromebook again. Then press Ctrl-Alt-T, and type in `shell` to start the Crosh Shell.
 3. Get a blank USB drive or SDCard, and insert it into the Chromebook.
-4. Run the following command to download and start John Lewis' Installation Script. 
+4. Run the following command to download and start John Lewis' Installation Script.
+
         cd; rm -f getnflash_johnlewis_rom.sh; curl -k -L -O https://johnlewis.ie/getnflash_johnlewis_rom.sh; sudo bash getnflash_johnlewis_rom.sh
