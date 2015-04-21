@@ -1,0 +1,38 @@
+> This guide utilizes [John Lewis's Installation Script for All Models](https://johnlewis.ie/custom-chromebook-firmware/rom-download/). Buy him a cup of coffee via PayPal if you enjoy his script.
+
+Note that installing these ROMs completely converts your Chromebook into an ordinary PC laptop, which runs any form of Linux (or even Windows if your laptop supports it). 
+
+You will not be able to use typical Chrome OS, with all it's security features (though you can install Chromium OS and hack in Chrome OS features). However, this operation is reversible, especially in case you need to send the Chromebook in for warranty service.
+
+## John Lewis's Installation Script
+
+### Supported Models
+
+Most of these are the 2nd-gen Chromebooks. The newer ones already have a SeaBIOS option built in.
+
+* Samsung Series 5 550 Chromebook AKA Lumpy
+* HP Pavilion Chromebook AKA Butterfly
+* Samsung Series 3 Chromebox (both Celeron and i3) AKA Stumpy
+* Acer C710 Chromebook (both Celeron 847 and 1007u) AKA Parrot
+* Lenovo X131e Chromebook AKA Stout
+* Google Pixel Chromebook AKA Link
+* Acer C720 Chromebook (both Celeron and i3) AKA Peppy
+* HP Chromebook 14 AKA Falco
+* ASUS Chromebox (both Celeron and i3) AKA Panther
+* HP Chromebox (both Celeron and i3) AKA Zako
+* Dell Chromebook 11 AKA Wolf
+* Toshiba Chromebook AKA Leon
+* LG ChromeBase 22CV241-W AKA Monroe
+
+### Installation Script
+
+John Lewis has a handy Installation Script which grabs his latest Coreboot ROMs, detects which Chromebook laptop you are using, and installs the BIOS.
+
+Warning: This script will flash a new BIOS to your laptop. Make sure your battery is fully charged and the AC Adapter is plugged in. Although the scripts have been well tested, you use it at your own risk.
+
+1. [Put your Chromebook into Developer Mode.](https://www.chromium.org/chromium-os/poking-around-your-chrome-os-device)
+  * This will wipe all your files! Make sure your data is backed up to the Cloud or Google Drive.
+2. Set up your Chromebook again. Then press Ctrl-Alt-T, and type in `shell` to start the Crosh Shell.
+3. Get a blank USB drive or SDCard, and insert it into the Chromebook.
+4. Run the following command to download and start John Lewis' Installation Script. 
+        cd; rm -f getnflash_johnlewis_rom.sh; curl -k -L -O https://johnlewis.ie/getnflash_johnlewis_rom.sh; sudo bash getnflash_johnlewis_rom.sh
