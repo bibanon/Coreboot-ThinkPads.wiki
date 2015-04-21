@@ -1,3 +1,5 @@
+Notice that there are three different generations of Chromebooks. Most of the newer ones support Coreboot, but not all of them support SeaBIOS. Also, the earliest Chromebooks don't use Coreboot, so watch out.
+
 ## Second Generation
 
 > This guide utilizes [John Lewis's Installation Script for All Models](https://johnlewis.ie/custom-chromebook-firmware/rom-download/). Buy him a cup of coffee via PayPal if you enjoy his script.
@@ -44,4 +46,8 @@ Warning: This script will flash a new BIOS to your laptop. Make sure your batter
 
 The first generation of Chromebooks do not use Coreboot, they use a different UEFI BIOS. Special BIOS installation instructions are required...
 
+* Samsung Series 5 500 - [Chrubuntu](https://github.com/iantrich/ChrUbuntu-Guides/blob/master/Guides/Installing%20ChrUbuntu.md)
+  * Chrubuntu installs Ubuntu in a Chroot with Chrome OS. It's not full blown Coreboot, but it's decent.
 * CR-48 - [Install Innotech Stock BIOS](https://cr-48.wikispaces.com)
+
+It might be possible to install the Samsung Series 5 550 (lumpy) Coreboot BIOS on the Series 5 500 (Alex), but nobody has dared to test this.
