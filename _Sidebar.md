@@ -48,7 +48,9 @@ These require hardware flashing. Due to Intel Management Firmware, proprietary b
 
 ### Chromebooks
 
-Most Intel Chromebooks come with Coreboot preinstalled. SeaBIOS can optionally be installed to add Windows support. A full list of supported motherboards [can be found here.](https://johnlewis.ie/custom-chromebook-firmware/rom-download/)
+Most Intel Chromebooks come with Coreboot preinstalled. SeaBIOS can optionally be installed to add Windows support. 
+
+Just use [John Lewis's Installation Script for All Models](https://johnlewis.ie/custom-chromebook-firmware/rom-download/) to autoinstall.
 
 * Acer C7 Chromebook
 * [[Toshiba Chromebook 2]] - The only 13-inch model around with an FHD 1920x1080 IPS screen.
