@@ -2,7 +2,9 @@ Notice that there are three different generations of Chromebooks. Most of the ne
 
 ## Crouton
 
-All Chromebooks support a direct cooperative chroot between Chrome OS and Linux: **Crouton**. This script creates and installs a Linux chroot within Chrome OS, with a full X Server that you can use and view. So, if you still want Chrome OS at hand, you don't need a typical BIOS with Coreboot's SeaBIOS, are OK with Debian and Ubuntu, just install Crouton. (Not to mention that not every laptop supports SeaBIOS).
+All Chromebooks support a direct cooperative chroot between Chrome OS and Linux: **Crouton**. This script creates and installs a Linux chroot within Chrome OS, with a full X Server that you can use and view. It is also easy to delete the chroot when things go wrong, or you don't want it anymore, which beats repartitioning the system again. 
+
+So, if you still want Chrome OS at hand, you don't need a typical BIOS with Coreboot's SeaBIOS, are OK with Debian and Ubuntu, just install Crouton. (Not to mention that not every laptop supports SeaBIOS).
 
 * [Installing Crouton](https://github.com/dnschneid/crouton/blob/master/README.md)
 
