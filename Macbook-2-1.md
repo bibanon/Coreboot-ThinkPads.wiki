@@ -204,7 +204,7 @@ Under the `bin/` folder in `libreboot_bin/`, there are a multitude of Libreboot 
 
 Choose the ROM with your laptop's keyboard layout (US or UK, QWERTY or DVORAK).
 
-Once you know which ROM to use, remember it's directory path for the next step (ex. `bin/macbook21/libreboot_usqwerty.rom` )
+Once you know which ROM to use, remember it's directory path for the next step (ex. `bin/macbook21/macbook21_usqwerty_vesafb.rom` )
 
 Check [the ROMs section](http://www.libreboot.org/docs/#rom) from the official Libreboot Documentation for the latest list.
 
@@ -266,13 +266,13 @@ Unlike the ThinkPads, flashrom works out of the box with the Macbook without pat
 
 > *requires further research*
 
-Libreboot can be compiled with a SeaBIOS payload, but it would be better if we could use GRUB2 itself instead.
-
 GRUB2 is probably capable of dual-booting Linux and Mac OS X, but more research is necessary. It seems to require [Chameleon,](http://solitudo.net/blah/posts/Triple_booting_Ubuntu_Mac_OS_X_and_Windows_7_installed_on_a_single_shared_disk/#index8h1) with [many guides](http://www.tonymacx86.com/mountain-lion-desktop-guides/69725-boot-mac-os-x-mountain-lion-grub-2-chimera-mbr-hdd.html) on the topic.
 
 Chameleon, a legacy non-EFI bootloader for Hackintoshes, is used on Hackintoshes for Mac OS X to boot from SeaBIOS. However, unlike Hackintoshes, no additional boot flags are needed to boot Mac OS X on a Macbook, so it might not be necessary.
 
 [Chromebook Hackintosh systems](http://www.insanelymac.com/forum/topic/295531-acer-c720-chromebook-seabios/), which use Coreboot and SeaBIOS, might be a good place to investigate.
+
+If we ever figure it out, it would work by repartitioning the hard drive to put Trisquel as the first partition, and then the Mac OS X partitions following it up.
 
 ### Libreboot Second Flash (optional)
 
