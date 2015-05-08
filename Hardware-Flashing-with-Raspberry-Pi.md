@@ -1,4 +1,4 @@
-> **Note:** This method is under construction, and has not actually been tested to work yet.
+> **Note:** This method is under construction, and still needs to be tested.
 
 ## Raspberry Pi (ThinkPad X60/T60 and Macbook 2,1)
 
