@@ -6,9 +6,7 @@ The few laptops that support Libreboot are the only computers [endorsed by the F
 
 ---
 
-Coreboot and Libreboot can be notoriously difficult to install. It doesn't help that the official Coreboot guide lacks detailed information about how to patch flashrom to work on the X60/T60, and the official Libreboot documentation can be mindboggling to read. 
-
-This guide is designed to cut through the technical documentation, and create tutorials that teach hobbyists to install Libreboot on their own laptops.
+This wiki contains information on Libreboot laptops, Coreboot laptops (using proprietary VGABIOS), and Chromebooks as well.
 
 Check the Sidebar for per-device guides.
 
