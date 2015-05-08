@@ -38,16 +38,16 @@ Diagram of the Pomona Clip/Chip pin numbers:
 
 Connect the Pomona clip to the Raspberry Pi, following this table and the previous diagrams:
 
-Clip Pin # | SPI Pin Name |  Pi Pin #  | Pi GPIO Pin #
-:---------:|:------------:|:----------:|:------------:
-1          | `CS`         | 18         | GPIO 24
-2          | `MISO`       | 21         | GPIO 21
-3          | *not used*   | *not used* | *not used*
-4          | `GND`        | 6          | GND
-5          | `MOSI`       | 19         | GPIO 19
-6          | `CLK`        | 16         | GPIO 23
-7          | *not used*   | *not used* | *not used*
-8          | `3.3V`       | 17         | 3.3V
+Clip Pin # | SPI Pin Name | Pi GPIO Pin #
+:---------:|:------------:|------------:
+1          | `CS`         | GPIO 24
+2          | `MISO`       | GPIO 21
+3          | *not used*   | *not used*
+4          | `GND`        | GND 25
+5          | `MOSI`       | GPIO 19
+6          | `CLK`        | GPIO 23
+7          | *not used*   | *not used*
+8          | `3.3V`       | SST: GPIO 17, Macronix: Don't Connect
 
 Make sure the pinouts are correct; otherwise, Bus Pirate will fail to detect a chip, or it will "detect" an `0x0` chip. Finally, make sure that the Pomona clip makes contact with the metal wires of the chip. It can be a challenge, but keep trying.
 
