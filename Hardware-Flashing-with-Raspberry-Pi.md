@@ -39,7 +39,7 @@ Diagram of the Pomona Clip/Chip pin numbers:
 Connect the Pomona clip to the Raspberry Pi, following this table and the previous diagrams:
 
 Clip Pin # | SPI Pin Name | Pi GPIO Pin #
-:---------:|:------------:|------------:
+:---------:|:------------:|:------------:
 1          | `CS`         | GPIO 24
 2          | `MISO`       | GPIO 21
 3          | *not used*   | *not used*
