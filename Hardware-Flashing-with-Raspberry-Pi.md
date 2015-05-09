@@ -69,8 +69,8 @@ Next, download and compile the latest Flashrom source code on the Raspberry Pi.
     svn co svn://flashrom.org/flashrom/trunk flashrom
     cd flashrom
     make
-    modprobe spi_bcm2708
-    modprobe spidev
+    sudo modprobe spi_bcm2708
+    sudo modprobe spidev
 
 If your chip is an SST, run this command:
 
