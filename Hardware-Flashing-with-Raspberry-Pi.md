@@ -1,19 +1,16 @@
-> **Note:** This method is under construction, and still needs to be tested.
+> **Note:** This method is under construction, and still needs to be tested on other hardware than the T60.
 
 ## Raspberry Pi (ThinkPad X60/T60 and Macbook 2,1)
 
-The Raspberry Pi (a multipurpose $25 Linux computer) can be used as a BIOS flashing tool, thanks to it's GPIO pins and SPI support.
+The Raspberry Pi (a multipurpose $25 Linux computer) can be used as a BIOS flashing tool, thanks to its GPIO pins and SPI support.
 
 > **Note:** The Raspberry Pi Model A is not supported, since it has no GPIO pins.
 
-modprobe spi_bcm2708
-modprobe spidev
-
 ### Disassembling the ThinkPad
 
-Follow the [http://download.lenovo.com/ibmdl/pub/pc/pccbbs/mobiles_pdf/42x3550_04.pdf X60 Hardware Maintenance Manual] or [http://download.lenovo.com/ibmdl/pub/pc/pccbbs/mobiles_pdf/42t7844_04.pdf T60 Hardware Maintenance Manual] to disassemble the laptop, until you can access the BIOS chip.
+Follow the [X60 Hardware Maintenance Manual](http://download.lenovo.com/ibmdl/pub/pc/pccbbs/mobiles_pdf/42x3550_04.pdf) or [T60 Hardware Maintenance Manual](http://download.lenovo.com/ibmdl/pub/pc/pccbbs/mobiles_pdf/42t7844_04.pdf) to disassemble the laptop, until you can access the BIOS chip.
 
-(photos needed)
+For photos, follow the [Libreboot T60 Recovery Guide](http://libreboot.org/docs/install/t60_unbrick.html).
 
 * On the X60, the BIOS chip is on the bottom of the motherboard, under a layer of protective black tape.
 * On the T60, the BIOS chip is just under the palmrest, but blocked by a magnesium frame (which you will have to remove).
@@ -32,30 +29,33 @@ Diagram of the Pomona Clip/Chip pin numbers:
     |  |
     ----
     1234
+
 ### Connecting to the Flash Chip
 
-(photos coming soon)
+![](https://cloud.githubusercontent.com/assets/9902302/7549735/94ac35ec-f642-11e4-8ee7-b0d3ba94a88c.jpg)
 
 Connect the Pomona clip to the Raspberry Pi, following this table and the previous diagrams:
 
-Clip Pin # | SPI Pin Name | Pi GPIO Pin #
-:---------:|:------------:|:------------:
-1          | `CS`         | GPIO 24
-2          | `MISO`       | GPIO 21
-3          | *not used*   | *not used*
-4          | `GND`        | GND 25
-5          | `MOSI`       | GPIO 19
-6          | `CLK`        | GPIO 23
-7          | *not used*   | *not used*
-8          | `3.3V`       | SST: GPIO 17, Macronix: Don't Connect
+Clip Pin # | SPI Pin Name | Pi Pin # | GPIO Pin #
+------------ | ------------- | ------------ | -------------
+1 | `CS` | 24 | `GPIO 8`
+2 | `MISO` | 21 | `GPIO 9`
+3 | - | - | -
+4 | `GND` | 25 | `Ground`
+5 | `MOSI` | 19 | `GPIO 10`
+6 | `CLK` | 23 | `GPIO 11`
+7 | - | - | -
+8 | `3.3V` | 17 `(SST only)` | `3V3`
 
-Make sure the pinouts are correct; otherwise, Bus Pirate will fail to detect a chip, or it will "detect" an `0x0` chip. Finally, make sure that the Pomona clip makes contact with the metal wires of the chip. It can be a challenge, but keep trying.
+Make sure the pinouts are correct; otherwise, Flashrom will fail to detect a chip, or it will "detect" a `0x0` chip. Finally, make sure that the Pomona clip makes contact with the metal wires of the chip. It can be a challenge, but keep trying.
 
 ### How to supply power to the flashchip
 
-There are two ways to supply power to the chip: plugging in an AC adapter (without turning it on), and using the 8th 3.3v pin.
+There are two ways to supply power to the chip: plugging in an AC adapter (without turning the laptop on), and using the 8th 3.3v pin.
 
-I have found that the SST chips work best with the 8th pin, while the Macronix chips require an AC Adapter to power up. 
+I have found that the SST chips work best with the 8th pin, while the Macronix chips require an AC Adapter to power up.
+
+**Never connect both the 8th pin and the AC adapter at the same time.**
 
 Your results may vary.
 
@@ -63,18 +63,22 @@ Your results may vary.
 
 First, visually inspect (with a magnifying glass) the type of flashchip on the motherboard. 
 
-Next, download and extract the Libreboot binaries, and enter the `libreboot_bin/flashrom` folder.
+Next, download and compile the latest Flashrom source code on the Raspberry Pi.
 
-    cd libreboot_bin
+    sudo apt-get install build-essential pciutils usbutils libpci-dev libusb-dev libftdi-dev zlib1g-dev subversion
+    svn co svn://flashrom.org/flashrom/trunk flashrom
     cd flashrom
+    make
+    modprobe spi_bcm2708
+    modprobe spidev
 
-If it is an SST, run this command:
+If your chip is an SST, run this command:
 
-    sudo ./flashrom_lenovobios_sst -p linux_spi:dev=/dev/spidev0.0 -r test.rom
+    sudo ./flashrom -p linux_spi:dev=/dev/spidev0.0 -r test.rom
 
-If it is a Macronix, run this command:
+If your chip is a Macronix, run this command:
 
-    sudo ./flashrom_lenovobios_macronix -c "MX25L1605" -p linux_spi:dev=/dev/spidev0.0 -r test.rom
+    sudo ./flashrom -c "MX25L1605" -p linux_spi:dev=/dev/spidev0.0 -r test.rom
 
 Next, check the md5sum of the dump:
 
@@ -92,11 +96,11 @@ If the md5sums match after three tries, `flashrom` has managed to read the flash
 
 If your chip is SST, run this command: 
 
-    sudo ./flashrom_lenovobios_sst -p linux_spi:dev=/dev/spidev0.0 -w /path/to/libreboot.rom
+    sudo ./flashrom -p linux_spi:dev=/dev/spidev0.0 -w /path/to/libreboot.rom
 
 If your chip is Macronix, run this command:
 
-    sudo ./flashrom_lenovobios_macronix -c "MX25L1605" -p linux_spi:dev=/dev/spidev0.0 -w /path/to/libreboot.rom
+    sudo ./flashrom -c "MX25L1605" -p linux_spi:dev=/dev/spidev0.0 -w /path/to/libreboot.rom
     
 Once that command outputs the following, the flash has completed successfully. If not, just flash again.
 
@@ -107,6 +111,7 @@ Once that command outputs the following, the flash has completed successfully. I
 ### Sources
 
 * [Scruss - Simple ADC with the Raspberry Pi](http://scruss.com/blog/2013/02/02/simple-adc-with-the-raspberry-pi/)
+* [Flashing coreboot on a T60 with a Raspberry Pi - the_unconventional's blog](https://blogs.fsfe.org/the_unconventional/2015/05/08/flashing-coreboot-on-a-t60-with-a-raspberry-pi/)
 * **Pomona SOIC Clip flashing**
   * [Arch Linux Wiki - Installing Arch Linux on Chromebook](https://wiki.archlinux.org/index.php/Chromebook)
   * [Google Drive - Raspberry Pi SOIC Clip connection](https://drive.google.com/folderview?id=0B9f62MH0umbmRTA2Xzd5WHhjWEU&usp=sharing)
