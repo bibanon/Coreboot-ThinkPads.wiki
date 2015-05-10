@@ -94,11 +94,11 @@ If the md5sums match after three tries, `flashrom` has managed to read the flash
 
 > **Note:** replace `/path/to/libreboot.rom` with the location of your chosen ROM, such as `../bin/x60/libreboot_usqwerty.rom`):
 
-If your chip is SST, run this command: 
+If your chip is an SST, run this command: 
 
     sudo ./flashrom -p linux_spi:dev=/dev/spidev0.0 -w /path/to/libreboot.rom
 
-If your chip is Macronix, run this command:
+If your chip is a Macronix, run this command:
 
     sudo ./flashrom -c "MX25L1605" -p linux_spi:dev=/dev/spidev0.0 -w /path/to/libreboot.rom
     
@@ -119,9 +119,6 @@ Once that command outputs the following, the flash has completed successfully. I
 
 ### Raspberry Pi Pinout Diagrams
 
-![](http://i.imgur.com/GjuQaJN.png)
-![](http://i.imgur.com/WkNvOUy.png)
-
 MCP |   3008 Pin    |    Pi GPIO Pin #  |   Pi Pin Name
 ----|---------------|-------------------|-----------------
  16 | `VDD`         |       1           |  `3.3 V`
@@ -137,7 +134,7 @@ MCP |   3008 Pin    |    Pi GPIO Pin #  |   Pi Pin Name
 
 ## Raspberry Pi (C720 Chromebook)
 
-The Raspberry Pi (a multipurpose $25 Linux computer) can be used as a BIOS flashing tool, thanks to it's GPIO pins and SPI support.
+The Raspberry Pi (a multipurpose $25 Linux computer) can be used as a BIOS flashing tool, thanks to its GPIO pins and SPI support.
 
 ### What you need
 
