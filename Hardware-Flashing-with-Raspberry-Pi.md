@@ -223,7 +223,7 @@ On your x86 box change the libereboot.rom mac address
 
     x86# cd ~/work/libreboot_bin/
 
-Move your rom of choice to the folder ~/work/libreboot_bin/
+Change the mac address on the libreboot images to match yours.
 
     x86# ./ich9macchange XX:XX:XX:XX:XX:XX
 
