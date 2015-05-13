@@ -221,7 +221,7 @@ Shutdown your pi, write down your rom chip model, and wire up the clip
   pi# sudo shutdown now -hP
 Chip model name
 ![](http://i.imgur.com/GMbcbqS.jpg)
-Pinout
+Pinout. You may want to download the image so you can zoom in on the text.
 ![](http://i.imgur.com/QkoInwr.jpg)
 Spec sheet so you can adjust your pinout for 8 pin 4Mb chips as necessary
 ![](http://i.imgur.com/IQI0Shj.gif)
