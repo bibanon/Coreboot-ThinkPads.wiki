@@ -25,11 +25,11 @@ Diagram of the 26 GPIO Pins of the Raspberry Pi Model B (for the Model B+ with 4
      8-pin for X200:
     
     ~~~~ LCD (Front) ~~~~
-            4321
+            8765
             ----
             |  |
             ----
-            5678
+            1234
     ~~~ Palmrest (back) ~~
 
 Pin # | SPI Pin Name | Bus Pirate (Seeed Color) | [Beagleboard Black][1] | [Raspberry Pi][2]
