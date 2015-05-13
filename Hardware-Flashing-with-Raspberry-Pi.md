@@ -157,15 +157,11 @@ Follow the [ThinkPad X200: Initial installation guide](http://libreboot.org/docs
 
 Make folder to work in
 
-
     x86# mkdir ~/work
-
 
 Download Noobs from https://www.raspberrypi.org/downloads/ You should torrent it, and remember to seed.  :)
 
-
 Download libreboot and verify signature
-
 
     x86# curl -# http://mirrors.mit.edu/libreboot/20150208/libreboot_bin.tar.xz -o ~/Downloads/libreboot_bin.tar.xz
 
@@ -174,7 +170,6 @@ Download libreboot and verify signature
     x86# gpg --keyserver prefered.keyserver.org --recv-keys 0x656F212E
 
     x86# for signature in $(ls *.sig); do gpg --verify $signature; done
-
 
 Unpackage noobs and libreboot
 
@@ -214,6 +209,8 @@ pciutils, zlib, libusb, build-essential
 
 If they are missing then install them.
 
+Download and build flashrom.
+
     pi# svn co svn://flashrom.org/flashrom/trunk ~/flashrom
 
     pi# cd ~/flashrom
@@ -222,19 +219,17 @@ If they are missing then install them.
 
     pi# sudo make install
 
-On x86 box change the libereboot.rom mac address
+On your x86 box change the libereboot.rom mac address
 
     x86# cd ~/work/libreboot_bin/
 
-Move your rom of choice to the folder ~/work/libreboot_bin/ E.G I use the 8mb usqwerty rom
+Move your rom of choice to the folder ~/work/libreboot_bin/
 
     x86# ./ich9macchange XX:XX:XX:XX:XX:XX
 
-    x86# cp bin/x200_8mb/x200_8mb_usqwerty_vesafb.rom ~/work/libreboot_bin/libreboot.rom
-
 Move the libreboot.rom image over to your pi
 
-    x86# scp /home/john/work/libreboot_bin/libreboot.rom pi@your.pi.address:flashrom/
+    x86# scp bin/x200_8mb/path/to/your/rom pi@your.pi.address:flashrom/libreboot.rom
 
 Shutdown your pi, write down your rom chip model, and wire up the clip
 
