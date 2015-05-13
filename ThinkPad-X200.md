@@ -17,6 +17,65 @@ For now, the ThinkPad X200 works with Coreboot, and requires these proprietary b
 
 Unfortunately, a hardware flasher is required to install Coreboot on the X200 series.
 
+### X200 Hardware Flashing
+
+There are two different flashchips used on the X200: An 8 pin 4MB, and a 16 pin 8MB, located just under the palmrest. Make sure to find out your type before deciding to buy a 8-pin or 16-pin SOIC clip.
+
+You can use either a Bus Pirate or Beagleboard Black (or even Raspberry Pi) to flash. 
+
+#### 16-pin BIOS Chip
+
+    ===  front (display) on your X200 ====
+     NC              -       - 21
+     1               -       - 17
+     NC              -       - NC
+     NC              -       - NC
+     NC              -       - NC
+     NC              -       - NC
+     18              -       - 3.3V PSU RED
+     22              -       - NC - this is pin 1 on the flash chip
+    ===  back (palmrest) on your X200 ===
+
+Pin # | SPI Pin Name | Bus Pirate (Seeed Color) | Beagleboard Black
+:----:|:------------:|:------------------------:|:-----------------:
+1     |   CS         | White                    | Pin 17
+2     |   MISO       | Black                    | Pin 21
+3     | *not used*   | *not used*               | *not used*
+4     |   GND        | Brown                    | Pin 1
+5     |   MOSI       | Gray                     | Pin 18
+6     |   CLK        | Purple                   | Pin 22
+7     | *not used*   | *not used*               | *not used*
+8     |   3.3V       | *red*                    | 3.3V PSU RED
+
+#### 8-pin BIOS Chip
+
+> **Fun Fact:** _This chip pinout is exactly the same as the X60 and T60._
+
+     8-pin POMONA 5250:
+    
+    ~~~~ VGA (left) ~~~~
+            8765
+            ----
+            |  |
+            ----
+            1234
+    ~~Hard Drive (right)~
+
+Pin # | SPI Pin Name | Bus Pirate (Seeed Color) | [Beagleboard Black][1] | [Raspberry Pi][2]
+:----:|:------------:|:------------------------:|:-----------------:|:------:
+1     |   CS         | White                    | Pin 17            | 24
+2     |   MISO       | Black                    | Pin 21            | 21
+3     | *not used*   | *not used*               | *not used*        | *not used*
+4     |   GND        | Brown                    | Pin 1             | 25
+5     |   MOSI       | Gray                     | Pin 18            | 19
+6     |   CLK        | Purple                   | Pin 22            | 23
+7     | *not used*   | *not used*               | *not used*        | *not used*
+8     |   3.3V       | *red*                    | [3.3V PSU RED][3] | 17
+
+[1]: http://beagleboard.org/Support/bone101#headers
+[2]: https://cloud.githubusercontent.com/assets/9902302/7549735/94ac35ec-f642-11e4-8ee7-b0d3ba94a88c.jpg
+[3]: http://libreboot.org/docs/install/bbb_setup.html
+
 * [Coreboot Wiki - ThinkPad X200](http://www.coreboot.org/Board:lenovo/x200)
 * [Phoronix - The Lenovo X200 Now Works With Coreboot](http://www.phoronix.com/scan.php?page=news_item&px=MTc2MjE)
 * [Anzwix - New Coreboot Mainboard - Lenovo X200](http://anzwix.com/a/Coreboot/Lenovox200NewMainboard)
