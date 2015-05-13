@@ -25,33 +25,27 @@ You can use either a Bus Pirate or Beagleboard Black (or even Raspberry Pi) to f
 
 #### 16-pin BIOS Chip
 
-For Beagleboard Black, other pinouts coming soon...
+Only the numbers with an asterisk are plugged in to a wire.
 
     ===  front (display) on your X200 ====
-     NC              -       - 21
-     1               -       - 17
-     NC              -       - NC
-     NC              -       - NC
-     NC              -       - NC
-     NC              -       - NC
-     18              -       - 3.3V PSU RED
-     22              -       - NC - this is pin 1 on the flash chip
+            9     -       -     8*
+           10*    -       -     7*
+           11     -       -     6
+           12     -       -     5
+           13     -       -     4
+           14     -       -     3
+           15*    -       -     2*
+           16*    -       -     1 - this is pin 1 on the flash chip
     ===  back (palmrest) on your X200 ===
 
-<!--
-
-Pin # | SPI Pin Name | Bus Pirate (Seeed Color) | Beagleboard Black
-:----:|:------------:|:------------------------:|:-----------------:
-1     |   CS         | White                    | Pin 17
-2     |   MISO       | Black                    | Pin 21
-3     | *not used*   | *not used*               | *not used*
-4     |   GND        | Brown                    | Pin 1
-5     |   MOSI       | Gray                     | Pin 18
-6     |   CLK        | Purple                   | Pin 22
-7     | *not used*   | *not used*               | *not used*
-8     |   3.3V       | *red*                    | 3.3V PSU RED
-
--->
+Pin # | SPI Pin Name | Bus Pirate (Seeed Color) | [Beagleboard Black][1] | [Raspberry Pi][2]
+:----:|:------------:|:------------------------:|:-----------------:|:------:
+2     |   3.3V       | *red*                    | [3.3V PSU RED][3] | 17
+7     |   CS         | White                    | Pin 17            | 24
+8     |   MISO       | Black                    | Pin 21            | 21
+10    |   GND        | Brown                    | Pin 1             | 25
+15    |   MOSI       | Gray                     | Pin 18            | 19
+16    |   CLK        | Purple                   | Pin 22            | 23
 
 #### 8-pin BIOS Chip
 
