@@ -152,7 +152,7 @@ Screw drivers
 
 Follow the [ThinkPad X200: Initial installation guide](http://libreboot.org/docs/install/x200_external.html) to disassemble the laptop, and access the BIOS rom chip.
 
-\#x86 refers to commands to be run on the x86 computer, and pi# refers to commands to be run on the pi.
+###x86# refers to commands to be run on the x86 computer, and pi# refers to commands to be run on the pi.
 
 Make folder to work in
 
