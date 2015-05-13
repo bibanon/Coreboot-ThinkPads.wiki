@@ -22,30 +22,30 @@ Diagram of the 26 GPIO Pins of the Raspberry Pi Model B (for the Model B+ with 4
 ![](http://i.imgur.com/GjuQaJN.png)
 ![](http://i.imgur.com/WkNvOUy.png)
 
-Diagram of the Pomona Clip/Chip pin numbers:
+     8-pin POMONA 5250:
+    
+    ~~~~ VGA (left) ~~~~
+            8765
+            ----
+            |  |
+            ----
+            1234
+    ~~Hard Drive (right)~
 
-    8765
-    ----
-    |  |
-    ----
-    1234
+Pin # | SPI Pin Name | Bus Pirate (Seeed Color) | [Beagleboard Black][1] | [Raspberry Pi][2]
+:----:|:------------:|:------------------------:|:-----------------:|:------:
+1     |   CS         | White                    | Pin 17            | 24
+2     |   MISO       | Black                    | Pin 21            | 21
+3     | *not used*   | *not used*               | *not used*        | *not used*
+4     |   GND        | Brown                    | Pin 1             | 25
+5     |   MOSI       | Gray                     | Pin 18            | 19
+6     |   CLK        | Purple                   | Pin 22            | 23
+7     | *not used*   | *not used*               | *not used*        | *not used*
+8     |   3.3V       | *red*                    | [3.3V PSU RED][3] | 17
 
-### Connecting to the Flash Chip
-
-![](https://cloud.githubusercontent.com/assets/9902302/7549735/94ac35ec-f642-11e4-8ee7-b0d3ba94a88c.jpg)
-
-Connect the Pomona clip to the Raspberry Pi, following this table and the previous diagrams:
-
-Clip Pin # | SPI Pin Name | Pi Pin # | GPIO Pin #
------------- | ------------- | ------------ | -------------
-1 | `CS` | 24 | `GPIO 8`
-2 | `MISO` | 21 | `GPIO 9`
-3 | - | - | -
-4 | `GND` | 25 | `Ground`
-5 | `MOSI` | 19 | `GPIO 10`
-6 | `CLK` | 23 | `GPIO 11`
-7 | - | - | -
-8 | `3.3V` | 17 `(SST only)` | `3V3`
+[1]: http://beagleboard.org/Support/bone101#headers
+[2]: https://cloud.githubusercontent.com/assets/9902302/7549735/94ac35ec-f642-11e4-8ee7-b0d3ba94a88c.jpg
+[3]: http://libreboot.org/docs/install/bbb_setup.html
 
 Make sure the pinouts are correct; otherwise, Flashrom will fail to detect a chip, or it will "detect" a `0x0` chip. Finally, make sure that the Pomona clip makes contact with the metal wires of the chip. It can be a challenge, but keep trying.
 
