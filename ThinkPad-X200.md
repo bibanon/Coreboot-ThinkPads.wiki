@@ -51,14 +51,14 @@ Pin # | SPI Pin Name | Bus Pirate (Seeed Color) | [Beagleboard Black][1] | [Rasp
 
 > **Fun Fact:** _This chip pinout is exactly the same as the X60 and T60._
 
-     8-pin POMONA 5250:
+   8-pin X200 POMONA 5250:
     
     ~~~~ VGA (left) ~~~~
-            8765
+            4321
             ----
             |  |
             ----
-            1234
+            5678
     ~~Hard Drive (right)~
 
 Pin # | SPI Pin Name | Bus Pirate (Seeed Color) | [Beagleboard Black][1] | [Raspberry Pi][2]
