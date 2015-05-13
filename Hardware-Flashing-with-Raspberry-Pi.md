@@ -22,15 +22,15 @@ Diagram of the 26 GPIO Pins of the Raspberry Pi Model B (for the Model B+ with 4
 ![](http://i.imgur.com/GjuQaJN.png)
 ![](http://i.imgur.com/WkNvOUy.png)
 
-     8-pin POMONA 5250:
+     8-pin for X200:
     
-    ~~~~ VGA (left) ~~~~
-            8765
+    ~~~~ LCD (Front) ~~~~
+            4321
             ----
             |  |
             ----
-            1234
-    ~~Hard Drive (right)~
+            5678
+    ~~~ Palmrest (back) ~~
 
 Pin # | SPI Pin Name | Bus Pirate (Seeed Color) | [Beagleboard Black][1] | [Raspberry Pi][2]
 :----:|:------------:|:------------------------:|:-----------------:|:------:
