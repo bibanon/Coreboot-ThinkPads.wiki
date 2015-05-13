@@ -22,7 +22,7 @@ Diagram of the 26 GPIO Pins of the Raspberry Pi Model B (for the Model B+ with 4
 ![](http://i.imgur.com/GjuQaJN.png)
 ![](http://i.imgur.com/WkNvOUy.png)
 
-     8-pin for X200:
+     8-pin for X60:
     
     ~~~~ LCD (Front) ~~~~
             8765
@@ -32,16 +32,16 @@ Diagram of the 26 GPIO Pins of the Raspberry Pi Model B (for the Model B+ with 4
             1234
     ~~~ Palmrest (back) ~~
 
-Pin # | SPI Pin Name | Bus Pirate (Seeed Color) | [Beagleboard Black][1] | [Raspberry Pi][2]
-:----:|:------------:|:------------------------:|:-----------------:|:------:
-1     |   CS         | White                    | Pin 17            | 24
-2     |   MISO       | Black                    | Pin 21            | 21
-3     | *not used*   | *not used*               | *not used*        | *not used*
-4     |   GND        | Brown                    | Pin 1             | 25
-5     |   MOSI       | Gray                     | Pin 18            | 19
-6     |   CLK        | Purple                   | Pin 22            | 23
-7     | *not used*   | *not used*               | *not used*        | *not used*
-8     |   3.3V       | *red*                    | [3.3V PSU RED][3] | 17
+Pin # | SPI Pin Name | BP (Seeed) | BP (Spkfun) | [Beagleboard Black][1] | [Raspberry Pi][2]
+:----:|:------------:|:----------:|:-----------:|:-----------------:|:------:
+1     |   CS         | White      | Red         | Pin 17            | 24
+2     |   MISO       | Black      | Brown       | Pin 21            | 21
+3     | *not used*   | *not used* | *not used*  | *not used*        | *not used*
+4     |   GND        | Brown      | Black       | Pin 1             | 25
+5     |   MOSI       | Gray       | Orange      | Pin 18            | 19
+6     |   CLK        | Purple     | Yellow      | Pin 22            | 23
+7     | *not used*   | *not used* | *not used*  | *not used*        | *not used*
+8     |   3.3V       | *red*      | White       | [3.3V PSU RED][3] | 17
 
 [1]: http://beagleboard.org/Support/bone101#headers
 [2]: https://cloud.githubusercontent.com/assets/9902302/7549735/94ac35ec-f642-11e4-8ee7-b0d3ba94a88c.jpg
