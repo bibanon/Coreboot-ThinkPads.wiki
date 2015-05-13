@@ -25,6 +25,8 @@ You can use either a Bus Pirate or Beagleboard Black (or even Raspberry Pi) to f
 
 #### 16-pin BIOS Chip
 
+For Beagleboard Black, other pinouts coming soon...
+
     ===  front (display) on your X200 ====
      NC              -       - 21
      1               -       - 17
@@ -36,6 +38,8 @@ You can use either a Bus Pirate or Beagleboard Black (or even Raspberry Pi) to f
      22              -       - NC - this is pin 1 on the flash chip
     ===  back (palmrest) on your X200 ===
 
+<!--
+
 Pin # | SPI Pin Name | Bus Pirate (Seeed Color) | Beagleboard Black
 :----:|:------------:|:------------------------:|:-----------------:
 1     |   CS         | White                    | Pin 17
@@ -46,6 +50,8 @@ Pin # | SPI Pin Name | Bus Pirate (Seeed Color) | Beagleboard Black
 6     |   CLK        | Purple                   | Pin 22
 7     | *not used*   | *not used*               | *not used*
 8     |   3.3V       | *red*                    | 3.3V PSU RED
+
+-->
 
 #### 8-pin BIOS Chip
 
