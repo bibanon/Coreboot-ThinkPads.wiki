@@ -136,12 +136,18 @@ MCP |   3008 Pin    |    Pi GPIO Pin #  |   Pi Pin Name
 ## Raspberry Pi (ThinkPad X200)
 
 Requirements:
- An x86, x86_64, or arm7l (for changing the libreboot.rom image mac address)
- Raspberry Pi and peripherals
- Relevant SOIC clip
- 6 female - female jumpers
- Internet connection
- Screw drivers
+
+An x86, x86_64, or arm7l (for changing the libreboot.rom image mac address)
+
+Raspberry Pi and peripherals
+
+Relevant SOIC clip
+
+6 female - female jumpers
+
+Internet connection
+
+Screw drivers
 
 
 Follow the [ThinkPad X200: Initial installation guide](http://libreboot.org/docs/install/x200_external.html) to disassemble the laptop, and access the BIOS rom chip.
@@ -160,87 +166,114 @@ Download Noobs from https://www.raspberrypi.org/downloads/ You should torrent it
 Download libreboot and verify signature
 
  x86# curl -# http://mirrors.mit.edu/libreboot/20150208/libreboot_bin.tar.xz -o ~/Downloads/libreboot_bin.tar.xz
- x86# curl -# http://mirrors.mit.edu/libreboot/20150208/libreboot_bin.tar.xz.sig -o ~/Downloads/libreboot_bin.tar.xz.sig
- x86# gpg --keyserver prefered.keyserver.org --recv-keys 0x656F212E
- x86# for signature in $(ls *.sig); do gpg --verify $signature; done
+
+x86# curl -# http://mirrors.mit.edu/libreboot/20150208/libreboot_bin.tar.xz.sig -o ~/Downloads/libreboot_bin.tar.xz.sig
+
+x86# gpg --keyserver prefered.keyserver.org --recv-keys 0x656F212E
+
+x86# for signature in $(ls *.sig); do gpg --verify $signature; done
 
 
 Unpackage noobs and libreboot
 
- x86# mkdir ~/work/noobs
- x86# unzip ~/Downloads/NOOBS_v1_4_1.zip -d ~/work/noobs/
- x86# cd ~/work && tar -xvf ~/Downloads/tar -xvf ~/Downloads/libreboot_bin.tar.xz
+x86# mkdir ~/work/noobs
+
+x86# unzip ~/Downloads/NOOBS_v1_4_1.zip -d ~/work/noobs/
+
+x86# cd ~/work && tar -xvf ~/Downloads/tar -xvf ~/Downloads/libreboot_bin.tar.xz
 
 
 Install Noobs to your fat32 formatted SD card
 
- x86# cp -R ~/work/noobs/* /path/to/mounted/SDcard/
+x86# cp -R ~/work/noobs/* /path/to/mounted/SDcard/
 
 
 Set up Noobs
- Use Raspbian unless you're a wizard, in which case why do you need a guide?
- Enable the following under 'Advanced Options':
-  SSH server
-  SPI
-  I2C
 
- On first boot
+Use Raspbian unless you're a wizard, in which case why do you need a guide?
 
-  pi# sudo apt-get update && sudo apt-get dist-upgrade && reboot
+Enable the following under 'Advanced Options':
 
- On second boot
+SSH server
 
-  pi# sudo apt-get update && sudo apt-get install libftdi1 libftdi-dev libusb-dev libpci-dev subversion
+SPI
 
-   Other dependencies that should already be installed with the noobs base install include:
-    pciutils, zlib, libusb, build-essential
-   If they are missing then install them.
+I2C
 
-  pi# svn co svn://flashrom.org/flashrom/trunk ~/flashrom
-  pi# cd ~/flashrom
-  pi# make
-  pi# sudo make install
+On first boot
+
+pi# sudo apt-get update && sudo apt-get dist-upgrade && reboot
+
+On second boot
+
+pi# sudo apt-get update && sudo apt-get install libftdi1 libftdi-dev libusb-dev libpci-dev subversion
+
+Other dependencies that should already be installed with the noobs base install include:
+
+pciutils, zlib, libusb, build-essential
+
+If they are missing then install them.
+
+pi# svn co svn://flashrom.org/flashrom/trunk ~/flashrom
+
+pi# cd ~/flashrom
+
+pi# make
+
+pi# sudo make install
 
 
 On x86 box change the libereboot.rom mac address
 
- x86# cd ~/work/libreboot_bin/
+x86# cd ~/work/libreboot_bin/
 
 Move your rom of choice to the folder ~/work/libreboot_bin/ E.G I use the 8mb usqwerty rom
 
- x86# ./ich9macchange XX:XX:XX:XX:XX:XX
- x86# cp bin/x200_8mb/x200_8mb_usqwerty_vesafb.rom ~/work/libreboot_bin/libreboot.rom
+x86# ./ich9macchange XX:XX:XX:XX:XX:XX
+
+x86# cp bin/x200_8mb/x200_8mb_usqwerty_vesafb.rom ~/work/libreboot_bin/libreboot.rom
 
 Move the libreboot.rom image over to your pi
 
- x86# scp /home/john/work/libreboot_bin/libreboot.rom pi@your.pi.address:flashrom/
+x86# scp /home/john/work/libreboot_bin/libreboot.rom pi@your.pi.address:flashrom/
 
 
 Shutdown your pi, write down your rom chip model, and wire up the clip
 
-  pi# sudo shutdown now -hP
+pi# sudo shutdown now -hP
+
 Chip model name
+
 ![](http://i.imgur.com/GMbcbqS.jpg)
+
 Pinout. You may want to download the image so you can zoom in on the text.
+
 ![](http://i.imgur.com/QkoInwr.jpg)
+
 Spec sheet so you can adjust your pinout for 8 pin 4Mb chips as necessary
+
 ![](http://i.imgur.com/IQI0Shj.gif)
 
 
 Restart your pi, check for errors, and flash the rom
-  Check that it can be read successfully
 
-   pi# cd flashrom
-   pi# ./flashrom -p linux_spi:dev=/dev/spidev0.0,spispeed=512 --chip <your_chip_name> -r romread1.rom
-   pi# ./flashrom -p linux_spi:dev=/dev/spidev0.0,spispeed=512 --chip <your_chip_name> -r romread2.rom
-   pi# ./flashrom -p linux_spi:dev=/dev/spidev0.0,spispeed=512 --chip <your_chip_name> -r romread3.rom
-   pi# sha512sum romread*.rom
+Check that it can be read successfully
 
-  If they are identical sha512 hashes then you can generally assume that it's safe to flash your rom.
+pi# cd flashrom
 
-   pi# ./flashrom -p linux_spi:dev=/dev/spidev0.0,spispeed=512 --chip <your_chip_name> -w libreboot.rom
+pi# ./flashrom -p linux_spi:dev=/dev/spidev0.0,spispeed=512 --chip <your_chip_name> -r romread1.rom
 
-  It may fail a couple times, but keep at it and when you get the message "Verifying flash... Verified" or "Warning: Chip content is identical to the requested image" then you're done. Shut down your pi, put your box back together, and install a libre OS for great good!
+pi# ./flashrom -p linux_spi:dev=/dev/spidev0.0,spispeed=512 --chip <your_chip_name> -r romread2.rom
+
+pi# ./flashrom -p linux_spi:dev=/dev/spidev0.0,spispeed=512 --chip <your_chip_name> -r romread3.rom
+
+pi# sha512sum romread*.rom
+
+If they are identical sha512 hashes then you can generally assume that it's safe to flash your rom.
+
+pi# ./flashrom -p linux_spi:dev=/dev/spidev0.0,spispeed=512 --chip <your_chip_name> -w libreboot.rom
+
+It may fail a couple times, but keep at it and when you get the message "Verifying flash... Verified" or "Warning: Chip content is identical to the requested image" then you're done. Shut down your pi, put your box back together, and install a libre OS for great good!
 
 
 ## Raspberry Pi (C720 Chromebook)
