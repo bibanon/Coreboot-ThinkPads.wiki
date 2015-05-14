@@ -256,23 +256,21 @@ Macronix Spec sheet so you can adjust your pinout for 8 pin 4Mb chips as necessa
 
 At this point connect your SOIC clip to the rom chip before powering on your PI.
 
-Check that it can be read successfully. If you cannot read the chip and recieve an error similar to "no EEPROM Detected" or "0x0 Chip detected" then you may want to try powering off your PI, and switching the two pins which are connected to the IO ports. I.E. Connect pins (clip)8 to (pi)19 and pins (clip)15 to (pi)21
-
-Power on your Pi, and run the following. Ensure you swap out "your_chip_name" with the proper name/model of your chip.
+Power on your Pi, and run the following. Ensure you swap out "your_chip_name" with the proper name/model of your chip. Check that it can be read successfully. If you cannot read the chip and receive an error similar to "no EEPROM Detected" or "0x0 Chip detected" then you may want to try powering off your PI, and switching the two pins which are connected to the IO ports. I.E. Connect pins (clip)8 to (pi)19 and pins (clip)15 to (pi)21
 
     pi# cd flashrom
 
-    pi# ./flashrom -p linux_spi:dev=/dev/spidev0.0,spispeed=512 --chip your_chip_name -r romread1.rom
+    pi# ./flashrom -p linux_spi:dev=/dev/spidev0.0,spispeed=512 --chip <your_chip_name> -r romread1.rom
 
-    pi# ./flashrom -p linux_spi:dev=/dev/spidev0.0,spispeed=512 --chip your_chip_name -r romread2.rom
+    pi# ./flashrom -p linux_spi:dev=/dev/spidev0.0,spispeed=512 --chip <your_chip_name> -r romread2.rom
 
-    pi# ./flashrom -p linux_spi:dev=/dev/spidev0.0,spispeed=512 --chip your_chip_name -r romread3.rom
+    pi# ./flashrom -p linux_spi:dev=/dev/spidev0.0,spispeed=512 --chip <your_chip_name> -r romread3.rom
 
     pi# sha512sum romread*.rom
 
 If they are identical sha512 hashes then you can generally assume that it's safe to flash your rom.
 
-    pi# ./flashrom -p linux_spi:dev=/dev/spidev0.0,spispeed=512 --chip your_chip_name -w libreboot.rom
+    pi# ./flashrom -p linux_spi:dev=/dev/spidev0.0,spispeed=512 --chip <your_chip_name> -w libreboot.rom
 
 It may fail a couple times, but keep at it and when you get the message `Verifying flash... Verified` or `Warning: Chip content is identical to the requested image` then you're done. 
 
