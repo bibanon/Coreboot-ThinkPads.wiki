@@ -229,13 +229,34 @@ Pinout. You may want to download the image so you can zoom in on the text.
 
 ![](http://i.imgur.com/QkoInwr.jpg)
 
+Pin # | SPI Pin Name | Raspberry Pi Pin #
+:----:|:------------:|:------------------:
+1     | *not used*   | *not used*
+2     |   3.3V       | 1
+3     | *not used*   | *not used*
+4     | *not used*   | *not used*
+5     | *not used*   | *not used*
+6     | *not used*   | *not used*
+7     |   CS#        | 24
+8     |   S0/SIO1    | 21
+9     | *not used*   | *not used*
+10    |   GND        | 25
+11    | *not used*   | *not used*
+12    | *not used*   | *not used*
+13    | *not used*   | *not used*
+14    | *not used*   | *not used*
+15    |   S1/SIO0    | 19
+16    |   SCLK       | 23
+
+> **Note:** The raspberry pi 3.3V rail should be sufficient to power the chip durring flashing, so no externam power supply should be required; however, at the time of writing that has only been tested and confirmed for one chip, the MX25L6405D.
+
 Macronix Spec sheet so you can adjust your pinout for 8 pin 4Mb chips as necessary
 
 ![](http://i.imgur.com/IQI0Shj.gif)
 
-Restart your pi, check for errors, and flash the rom
+At this point connect your SOIC clip to the rom chip before powering on your PI.
 
-Check that it can be read successfully
+Check that it can be read successfully. If you cannot read the chip and recieve an error similar to "no EEPROM Detected" or "0x0 Chip detected" then you may want to try powering off your PI, and switching the two pins which are connected to the IO ports. I.E. Connect pins (clip)8 to (pi)19 and pins (clip)15 to (pi)21
 
     pi# cd flashrom
 
