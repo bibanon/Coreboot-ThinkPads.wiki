@@ -248,7 +248,7 @@ Pin # | SPI Pin Name | Raspberry Pi Pin #
 15    |   S1/SIO0    | 19
 16    |   SCLK       | 23
 
-> **Note:** The raspberry pi 3.3V rail should be sufficient to power the chip durring flashing, so no externam power supply should be required; however, at the time of writing that has only been tested and confirmed for one chip, the MX25L6405D.
+> **Note:** The raspberry pi 3.3V rail should be sufficient to power the chip during flashing, so no external power supply should be required; however, at the time of writing that has only been tested and confirmed for one chip, the MX25L6405D.
 
 Macronix Spec sheet so you can adjust your pinout for 8 pin 4Mb chips as necessary
 
@@ -257,6 +257,8 @@ Macronix Spec sheet so you can adjust your pinout for 8 pin 4Mb chips as necessa
 At this point connect your SOIC clip to the rom chip before powering on your PI.
 
 Check that it can be read successfully. If you cannot read the chip and recieve an error similar to "no EEPROM Detected" or "0x0 Chip detected" then you may want to try powering off your PI, and switching the two pins which are connected to the IO ports. I.E. Connect pins (clip)8 to (pi)19 and pins (clip)15 to (pi)21
+
+Power on your Pi, and run the following. Ensure you swap out "your_chip_name" with the proper name/model of your chip.
 
     pi# cd flashrom
 
