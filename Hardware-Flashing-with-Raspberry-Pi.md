@@ -135,42 +135,31 @@ MCP |   3008 Pin    |    Pi GPIO Pin #  |   Pi Pin Name
 
 ## Raspberry Pi (ThinkPad X200)
 
-Requirements:
+### Requirements:
 
-An x86, x86_64, or arm7l (for changing the libreboot.rom image mac address)
-
-Raspberry Pi and peripherals
-
-Relevant SOIC clip
-
-6 female - female jumpers
-
-Internet connection
-
-Screw drivers
-
+* An x86, x86_64, or arm7l (for changing the libreboot.rom image mac address)
+* Raspberry Pi and peripherals
+* Relevant SOIC clip
+* 6 female - female jumpers
+* Internet connection
+* Screw drivers
 
 Follow the [ThinkPad X200: Initial installation guide](http://libreboot.org/docs/install/x200_external.html) to disassemble the laptop, and access the BIOS rom chip.
 
-###x86# refers to commands to be run on the x86 computer, and pi# refers to commands to be run on the pi.
-
-Make folder to work in
+> **Note:** `x86#` refers to commands to be run on the x86 computer, and `pi#` refers to commands to be run on the pi.
+A good practice is to make a work directory to keep your libreboot stuff inside.
 
     x86# mkdir ~/work
 
-Download Noobs from https://www.raspberrypi.org/downloads/ You should torrent it, and remember to seed.  :)
+Download NOOBS from [The Raspberry Pi Foundation.](https://www.raspberrypi.org/downloads/) Torrent download recommended, and remember to seed.  :)
 
-Download libreboot and verify signature
-
-    x86# curl -# http://mirrors.mit.edu/libreboot/20150208/libreboot_bin.tar.xz -o ~/Downloads/libreboot_bin.tar.xz
-
-    x86# curl -# http://mirrors.mit.edu/libreboot/20150208/libreboot_bin.tar.xz.sig -o ~/Downloads/libreboot_bin.tar.xz.sig
+[Download Libreboot from their releases page](http://www.libreboot.org/download/). For your safety, verify the GPG signature as well. 
 
     x86# gpg --keyserver prefered.keyserver.org --recv-keys 0x656F212E
 
     x86# for signature in $(ls *.sig); do gpg --verify $signature; done
 
-Unpackage noobs and libreboot
+Extract NOOBS and libreboot.
 
     x86# mkdir ~/work/noobs
 
@@ -182,11 +171,9 @@ Install Noobs to your fat32 formatted SD card
 
     x86# cp -R ~/work/noobs/* /path/to/mounted/SDcard/
 
-Set up Noobs
+### Set up NOOBS on Raspberry Pi
 
-Use Raspbian unless you're a wizard, in which case why do you need a guide?
-
-Enable the following under 'Advanced Options':
+Plug in the NOOBs SDCard to your Raspberry Pi, and enable the following under 'Advanced Options':
 
 SSH server
 
@@ -218,7 +205,7 @@ Download and build flashrom.
 
     pi# sudo make install
 
-On your x86 box change the libereboot.rom mac address
+On your x86 box change the libreboot.rom mac address
 
     x86# cd ~/work/libreboot_bin/
 
@@ -242,10 +229,9 @@ Pinout. You may want to download the image so you can zoom in on the text.
 
 ![](http://i.imgur.com/QkoInwr.jpg)
 
-Spec sheet so you can adjust your pinout for 8 pin 4Mb chips as necessary
+Macronix Spec sheet so you can adjust your pinout for 8 pin 4Mb chips as necessary
 
 ![](http://i.imgur.com/IQI0Shj.gif)
-
 
 Restart your pi, check for errors, and flash the rom
 
@@ -265,7 +251,9 @@ If they are identical sha512 hashes then you can generally assume that it's safe
 
     pi# ./flashrom -p linux_spi:dev=/dev/spidev0.0,spispeed=512 --chip your_chip_name -w libreboot.rom
 
-It may fail a couple times, but keep at it and when you get the message "Verifying flash... Verified" or "Warning: Chip content is identical to the requested image" then you're done. Shut down your pi, put your box back together, and install a libre OS for great good!
+It may fail a couple times, but keep at it and when you get the message `Verifying flash... Verified` or `Warning: Chip content is identical to the requested image` then you're done. 
+
+Shut down your pi, put your box back together, and install a libre OS for great good!
 
 
 ## Raspberry Pi (C720 Chromebook)
