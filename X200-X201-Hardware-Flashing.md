@@ -1,5 +1,9 @@
 ## Raspberry Pi (ThinkPad X200)
 
+If you already have libreboot installed, and have not write protected the rom then you can use the flashrom utility included with libreboot_bin.tar.xz It can be invoked as follows.
+    ./flashrom --programmer internal
+Otherwise you may flash the rom with a raspberry pi using the instructions below.
+
 ### Requirements:
 
 * An x86, x86_64, or arm7l (for changing the libreboot.rom image mac address)
