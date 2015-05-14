@@ -215,7 +215,7 @@ Change the mac address on the libreboot images to match yours.
 
 Move the libreboot.rom image over to your pi
 
-    x86# scp /path/to/bin/x200_8mb pi@your.pi.address:/path/to/flashrom/libreboot.rom
+    x86# scp ~/work/libreboot_bin/<path_to_your_bin> pi@your.pi.address:~/flashrom/libreboot.rom
 
 Shutdown your pi, write down your rom chip model, and wire up the clip
 
@@ -258,7 +258,7 @@ At this point connect your SOIC clip to the rom chip before powering on your PI.
 
 Power on your Pi, and run the following. Ensure you swap out "your_chip_name" with the proper name/model of your chip. Check that it can be read successfully. If you cannot read the chip and receive an error similar to "no EEPROM Detected" or "0x0 Chip detected" then you may want to try powering off your PI, and switching the two pins which are connected to the IO ports. I.E. Connect pins (clip)8 to (pi)19 and pins (clip)15 to (pi)21
 
-    pi# cd flashrom
+    pi# cd ~/flashrom
 
     pi# ./flashrom -p linux_spi:dev=/dev/spidev0.0,spispeed=512 --chip <your_chip_name> -r romread1.rom
 
