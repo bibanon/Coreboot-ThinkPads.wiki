@@ -165,7 +165,7 @@ Extract NOOBS and libreboot.
 
     x86# unzip ~/Downloads/NOOBS_v1_4_1.zip -d ~/work/noobs/
 
-    x86# cd ~/work && tar -xvf ~/Downloads/tar -xvf ~/Downloads/libreboot_bin.tar.xz
+    x86# cd ~/work && tar -xvJf ~/Downloads/libreboot_bin.tar.xz
 
 Install Noobs to your fat32 formatted SD card
 
