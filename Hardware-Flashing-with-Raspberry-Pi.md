@@ -215,7 +215,7 @@ Change the mac address on the libreboot images to match yours.
 
 Move the libreboot.rom image over to your pi
 
-    x86# scp bin/x200_8mb/path/to/your/rom pi@your.pi.address:flashrom/libreboot.rom
+    x86# scp /path/to/bin/x200_8mb pi@your.pi.address:/path/to/flashrom/libreboot.rom
 
 Shutdown your pi, write down your rom chip model, and wire up the clip
 
