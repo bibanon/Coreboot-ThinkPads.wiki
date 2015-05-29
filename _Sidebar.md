@@ -14,6 +14,7 @@ They contain no proprietary blobs of any kind, and have the best support for FSF
 * [[ThinkPad X60, X60 Tablet|ThinkPad X60]]
 * [[ThinkPad T60 (Intel GPU)|ThinkPad T60]]
   * [[Flexview Screens]]
+  * [[CPU Buying Guide]]
 
 ### Macbooks
 
