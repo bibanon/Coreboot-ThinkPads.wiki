@@ -69,3 +69,4 @@ Build Notes
 * [[Compiling GRUB2 for Coreboot]]
 * [[Future Website Design]]
 * [[Other Custom BIOSes]]
+  * [[Dual IDA C2D]]
