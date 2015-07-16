@@ -1,4 +1,4 @@
-> **NOTICE: THIS GUIDE IS OUT OF DATE. PLEASE USE THE OFFICIAL COREBOOT/LIBREBOOT GUIDES.
+### **NOTICE: THIS GUIDE IS OUT OF DATE. PLEASE USE THE OFFICIAL COREBOOT/LIBREBOOT GUIDES.**
 
 [<img src="http://i.imgur.com/P6UxxVE.jpg" height="500" width="580" style="float:left">](http://i.imgur.com/P6UxxVE.jpg)
 
