@@ -1,4 +1,4 @@
-### **NOTICE: THIS GUIDE IS OUT OF DATE. PLEASE USE THE OFFICIAL COREBOOT/LIBREBOOT GUIDES.**
+**NOTE:** _This guide is currently being reconstructed for the latest Libreboot update. Please use the current Libreboot/Coreboot guides until we've finished cleaning up._
 
 [<img src="http://i.imgur.com/P6UxxVE.jpg" height="500" width="580" style="float:left">](http://i.imgur.com/P6UxxVE.jpg)
 
