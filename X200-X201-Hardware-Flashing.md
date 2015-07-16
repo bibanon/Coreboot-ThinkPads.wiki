@@ -146,3 +146,8 @@ If they are identical sha512 hashes then you can generally assume that it's safe
 It may fail a couple times, but keep at it and when you get the message `Verifying flash... Verified` or `Warning: Chip content is identical to the requested image` then you're done. 
 
 Shut down your pi, put your box back together, and install a libre OS for great good!
+
+This tutorial, with exceptions noted, is licensed under the Creative Commons 0 license.
+
+Exceptions:
+* The Macronix Specification Sheet copyright is not held by the author of this write up and does not fall under the Creative Commons 0 license.
