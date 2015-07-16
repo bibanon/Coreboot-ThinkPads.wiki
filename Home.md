@@ -12,6 +12,8 @@ This wiki contains information on Libreboot laptops, Coreboot laptops (using pro
 
 Check the Sidebar for per-device guides.
 
+All content on this wiki, and any future content is hereby released under the [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) license.
+
 <!--
 
 ## Disclaimer
