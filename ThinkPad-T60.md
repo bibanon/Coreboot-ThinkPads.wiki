@@ -8,7 +8,7 @@ However, due to major limitations of Libreboot, the T60 requires extensive hardw
   * 14 inch models usually do not come with SXGA+ screens. There is an SXGA+ screen that is compatible, but it is not IPS and costs $50.
   * When purchasing a T60, see if the seller has an image of the base of the computer where the model number is visible. Use [this](https://www.laptopscreen.com/English/series/IBM-Lenovo/THINKPAD/?letter=T) link to find the screen resolution and size of the display. 
   * Note that only one of the two UXGA (1600x1200) displays is confirmed to be compatible with Libreboot (the other model is unconfirmed but may work, see further down for details) and that only the 15/15.1" models with SXGA+ displays are IPS.
-* **You must replace the ATI GPU motherboard with an Intel motherboard** (difficult). The ATI GPU requires proprietary blobs to display an image; thus, Libreboot requires you to replace the entire motherboard with an Intel one. See [here](https://github.com/bibanon/Coreboot-ThinkPads/wiki/ThinkPad-T60p#replace-ati-motherboard-with-intel-motherboard) and [here.](http://libreboot.org/docs/hcl/index.html#t60_ati_intel)
+* **You must replace the ATI GPU motherboard with an Intel motherboard** (difficult). The ATI GPU requires proprietary blobs to display an image; thus, Libreboot requires you to replace the entire motherboard with an Intel one. See [[here|ThinkPad-T60p#replace-ati-motherboard-with-intel-motherboard]] and [here.](http://libreboot.org/docs/hcl/index.html#t60_ati_intel)
 
 ## Supported Laptops
 
