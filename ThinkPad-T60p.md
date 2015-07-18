@@ -22,9 +22,11 @@ If you do not want any proprietary blobs on your T60, the only option (at the mo
 
 It's not easy for beginners, but as long as you take caution and read the guide, it will be ok.
 
+> **Note:** If the Intel motherboard you're replacing your ATI motherboard with has an old version of the BIOS, it may not be compatible with certain components (e.g. a newer wireless card or Core 2 Duo processor), so you may need to flash a newer version of the BIOS to the motherboard while using older components before swapping it out. This older BIOS is likely if your screen does not power on.
+
 Follow the [Hardware Maintenence Manual](http://download.lenovo.com/ibmdl/pub/pc/pccbbs/mobiles_pdf/42t7844_03.pdf) to completely dissassemble your T60.
 
-Lenovo also offers [an online video tutorial](http://download.lenovo.com/ibmdl/pub/pc/pccbbs/mobiles_pdf/42t7844_03.pdf) showing exactly how to disassemble and reassemble the ThinkPad T60 safely and carefully.
+Lenovo may also offer an online video tutorial showing exactly how to disassemble and reassemble the ThinkPad T60 safely and carefully.
 
 ## Build Coreboot with the Blob
 
