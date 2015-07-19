@@ -33,8 +33,9 @@ Make sure you identify the exact model of the laptop you have!
 * Replace the Intel mPCI wifi card with an **Atheros Wireless-N mPCI card** ($10-15). The Intel card requires proprietary blobs, and only supports Wireless G; so you might as well upgrade anyway.
 
 ## Download Libreboot
+> **Note:** This guide is out of date! Use [the guide on the Libreboot website](http://libreboot.org/docs/install/index.html#flashrom_lenovobios) for now.
 
-1. [Download the Libreboot Binaries](http://libreboot.org/#releases).
+1. [Download the Libreboot Binaries](http://libreboot.org/download/).
 2. Open a Terminal and navigate to the Downloads folder (or wherever else)
 3. Extract the Libreboot folder:
 
