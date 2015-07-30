@@ -151,3 +151,5 @@ This tutorial, with exceptions noted, is licensed under the Creative Commons 0 l
 
 Exceptions:
 * The Macronix Specification Sheet copyright is not held by the author of this write up and does not fall under the Creative Commons 0 license.
+
+Written by: __snuffeluffegus__
