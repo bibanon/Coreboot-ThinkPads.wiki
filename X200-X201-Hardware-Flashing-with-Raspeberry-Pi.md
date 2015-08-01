@@ -84,6 +84,10 @@ Change the mac address on the libreboot images to match yours.
 
     x86# ./ich9macchange XX:XX:XX:XX:XX:XX
 
+Write the mac address change onto the correct libreboot image
+
+    x86# sudo dd if=ich9fdgbe_8m.bin of=/directory/of/libreboot.rom bs=1 count=12k conv=notrunc
+
 Move the libreboot.rom image over to your pi
 
     x86# scp ~/work/libreboot_bin/<path_to_your_bin> pi@your.pi.address:~/flashrom/libreboot.rom
