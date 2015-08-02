@@ -1,21 +1,21 @@
 The **ThinkPad X200/X201** Series is a particularly desirable candidate for Coreboot/Libreboot, since they have a 16:10 aspect ratio with an option to install a beautiful 1280x800 IPS screen; just like that of the Flexview T60 systems.
 
-## Possible Libreboot Support
+## Libreboot Support
 
-There are rumors that the Roka RK9 (which has the exact same chipset as the X200) can have Intel ME disabled. The Libreboot team is [currently investigating the tantalizing possibility](http://libreboot.org/docs/release.html#noncritical_tasks) of adding a powerful laptop to the Libreboot family.
+There are rumors that the Roka RK9 (which has the exact same chipset as the X200) can have Intel ME disabled. The Libreboot team has used this method to remove the ME firmware on the X200.
 
 If it works out, the ThinkPad R400, which uses the same chipset, could also be compatible.
 
-## Installing Coreboot on X200
+## Installing Libreboot/Coreboot on X200
 
-For now, the ThinkPad X200 works with Coreboot, and requires these proprietary blobs:
+The ThinkPad X200 works with Libreboot/Coreboot, and requires these proprietary blobs:
 
 * **CPU Microcode** - Intel's proprietary microcode patches for issues with CPUs. Sometimes necessary to prevent CPUs from malfunctioning.
 * **VGA Option ROM** (optional) - Only needed for SeaBIOS, after boot most payloads will work without VGABIOS.
 * **Intel ME** (Management Engine) - Enterprise laptop management chip. Leave as is.
 * **Intel EC** (Embedded Controller) - Leave as is.
 
-Unfortunately, a hardware flasher is required to install Coreboot on the X200 series.
+Unfortunately, a hardware flasher is required to install Libreboot/Coreboot on the X200 series. (see the [Libreboot website](http://libreboot.org))
 
 ### X200 Hardware Flashing
 
