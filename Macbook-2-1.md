@@ -176,7 +176,7 @@ However, there may be deeper issues with Libreboot itself, and the reverse-engin
 
 ### Download Libreboot
 
-1. [Download the Libreboot Binaries](http://libreboot.org/#releases).
+1. [Download the Libreboot Binaries](http://libreboot.org/download).
 2. Open a Terminal and navigate to the Downloads folder (or wherever else)
 3. Extract the Libreboot folder:
 
