@@ -1,4 +1,4 @@
-**NOTE:** _This guide is currently being reconstructed for the latest Libreboot update. Please use the current Libreboot/Coreboot guides until we've finished cleaning up._
+**NOTE:** _The Libreboot components of this wiki will be divested and merge upstream into the [Official Libreboot Documentation here.](http://libreboot.org) Please use that from now on._
 
 [<img src="http://i.imgur.com/P6UxxVE.jpg" height="500" width="580" style="float:left">](http://i.imgur.com/P6UxxVE.jpg)
 
