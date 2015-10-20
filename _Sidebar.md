@@ -5,6 +5,8 @@
 [[Libreboot Laptops|Home]]
 ----------------
 
+**NOTE:** _The Libreboot components of this wiki will be divested and merge upstream into the [Official Libreboot Documentation here.](http://libreboot.org) Please use that from now on. Coreboot components will remain here._
+
 Libreboot laptops are certified by the FSF to protect your freedom. 
 
 They contain no proprietary blobs of any kind, and have the best support for FSF certified GNU/LInux.
