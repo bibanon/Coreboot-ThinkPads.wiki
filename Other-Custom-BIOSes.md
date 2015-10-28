@@ -33,6 +33,15 @@ Due to link rot, there is only one known BIOS left. Thankfully, it is Serg008's 
   * [Sendspace - Last known original link to Serg008's SLIC+Whitelist BIOS](http://www.sendspace.com/file/xtrmcm)
   * [Google Drive - BASLQC Backup of Serg008's SLIC+Whitelist BIOS]()
 
+## T60 
+ A copy of the newest T60 bios, version 2.27 is linked on the German Thinkwiki.de site. The BIOS claims to be white list free and has SLIC 2.1 added. (SLIC 2.1 functionality was tested. Once Windows 7 was installed and registered the T60 was then upgraded Windows 10 with no issues). 
+
+http://thinkwiki.de/T60
+https://dl.dropboxusercontent.com/u/15415342/no2010/Lenovo%20T60_79uj34us_SLIC21_no_whitelist.iso
+
+
+
+
 ## Coreboot
 
 The ultimate modded BIOS.
