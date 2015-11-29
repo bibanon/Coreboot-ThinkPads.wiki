@@ -131,7 +131,6 @@ Search for these part numbers on eBay:
   * $75+15 (New) - [findusall](http://www.ebay.com/itm/LCD-SCREEN-FOR-12-1-Lenovo-ThinkPad-X200-X200T-X200S-HV121WX4-120-Display-A-/281194731702?pt=US_Laptop_Screens_LCD_Panels&hash=item41788318b6) - This is probably the best deal around, since it is completely new, and has no digitizer/glass touch panel.
   * $60 (New) - [BrandNewLCDs](http://www.ebay.com/itm/LAPTOP-LCD-SCREEN-FOR-BOEHYDIS-HV121WX4-120-12-1-WXGA-42T0568-42T0569-45N6091-/171278793504?pt=US_Laptop_Screens_LCD_Panels&hash=item27e102fb20) - Would be the best deal, but I'm not sure if this one has no digitizer/glass touch panel (asking the seller).
 * `HV121WX4-110` - BOE-Hydis: Glossy, AFFS, CCFL, 1280x800
-  * $60 (New) - [BrandNewLCDs](http://www.ebay.com/itm/LAPTOP-LCD-SCREEN-FOR-LENOVO-X200-W-O-TOUCHPAD-12-1-WXGA-ONLY-FOR-HV121WX4-110-/181264643247?pt=US_Laptop_Screens_LCD_Panels&hash=item2a3436f4af) - This is the second best deal; it's new, and has no digitizer/glass touch panel.
 * `HV121WX4-100` - BOE-Hydis: Glossy, AFFS, CCFL, 1280x800
 * `LTN121AP02-001` - Samsung: Matte, PVA, CCFL, 1280x800
   * PVA Screens have [far higher contrast than AFFS and same great colors](http://forum.thinkpads.com/viewtopic.php?p=596430), but the viewing angles are a little worse (still way better than the default TN panel). Also, this screen is cheaper and more common. It just depends on what you prefer.
