@@ -2,37 +2,6 @@
 
 [**Bibliotheca Anonoma**](https://github.com/bibanon/bibanon/wiki)
 
-[[Libreboot Laptops|Home]]
-----------------
-
-**NOTE:** _The Libreboot components of this wiki will be divested and merge upstream into the [Official Libreboot Documentation here.](http://libreboot.org) Please use that from now on. Coreboot components will remain here._
-
-Libreboot laptops are certified by the FSF to protect your freedom. 
-
-They contain no proprietary blobs of any kind, and have the best support for FSF certified GNU/LInux.
-
-### ThinkPads
-
-* [[ThinkPad X60, X60 Tablet|ThinkPad X60]]
-* [[ThinkPad T60 (Intel GPU)|ThinkPad T60]]
-  * [[Flexview Screens]]
-  * [[CPU Buying Guide]]
-
-### Macbooks
-
-* [[Macbook 2,1|Macbook 2 1]]
-
-### Other Tutorials
-
-* [[Customizing Libreboot]]
-* [[X60 T60 Hardware Flashing]]
-  * [[Hardware Flashing with Raspberry Pi]]
-* [[X200 X201 Hardware Flashing]]
-  * [[Hardware Flashing with Raspeberry Pi| X200 X201 Hardware Flashing with Raspeberry Pi ]]
-* [Installing Trisquel with Full Disk Encryption](http://dev.libreboot.org/docs/howtos/encrypted_trisquel.html)
-* [[BIOS Flashchip Identification Method]]
-* [[Phoenix BIOS Crisis Recovery]] - (under research) Software method for recovering the factory BIOS,  even if you lost the original dump.
-
 Coreboot Laptops
 ----------------
 
@@ -46,7 +15,6 @@ These require hardware flashing. Due to Intel Management Firmware, proprietary b
   * [[xx30 BIOS Whitelist Removal]]
   * [[xx30 BIOS Mod with Old Keyboard]] - Since Libreboot's ROMs each can use a different keyboard layout, would it be possible to modify Coreboot to work with the old xx20 keyboard? Or just mod the official BIOS to do so?
 * [[ThinkPad X201|ThinkPad X200]]
-* [[ThinkPad X200]]
 * [[ThinkPad T60p (ATI GPU)|ThinkPad T60p]]
 * [ThinkPad T22](http://www.coreboot.org/data/misc/t22/index.html) - Back when Coreboot was known as "LinuxBIOS", they installed it on a ThinkPad T22 for Richard Stallman.
 
@@ -68,8 +36,38 @@ Just use [John Lewis's Installation Script for All Models](https://johnlewis.ie/
 Build Notes
 ------------------
 
-* [[Compiling Libreboot with SeaBIOS]]
 * [[Compiling GRUB2 for Coreboot]]
 * [[Future Website Design]]
 * [[Other Custom BIOSes]]
   * [[Dual IDA C2D]]
+
+[[Libreboot Laptops|Home]]
+----------------
+
+**NOTE:** _The Libreboot components of this wiki was divested into the [Official Libreboot Documentation here.](http://libreboot.org) Please use that from now on._
+
+Libreboot laptops are certified by the FSF to protect your freedom. 
+
+They contain no proprietary blobs of any kind, and have the best support for FSF certified GNU/LInux.
+
+### ThinkPads
+
+* [ThinkPad X60, X60 Tablet](https://libreboot.org/docs/install/index.html#flashrom_lenovobios)
+* [ThinkPad T60 (Intel GPU)](https://libreboot.org/docs/install/index.html#flashrom_lenovobios)
+  * [[Flexview Screens]]
+  * [[CPU Buying Guide]]
+
+### Macbooks
+
+* [Macbook 2,1](https://libreboot.org/docs/install/index.html#flashrom_macbook21)
+
+### Other Tutorials
+
+* [Customizing Libreboot](https://libreboot.org/docs/misc/index.html)
+* [X60 T60 Hardware Flashing](https://libreboot.org/docs/install/bbb_setup.html)
+  * [[Hardware Flashing with Raspberry Pi]]
+* [X200 X201 Hardware Flashing](https://libreboot.org/docs/install/x200_external.html)
+  * [[Hardware Flashing with Raspeberry Pi| X200 X201 Hardware Flashing with Raspeberry Pi ]]
+* [Installing Trisquel with Full Disk Encryption](http://dev.libreboot.org/docs/howtos/encrypted_trisquel.html)
+* [[BIOS Flashchip Identification Method]]
+* [[Phoenix BIOS Crisis Recovery]] - (under research) Software method for recovering the factory BIOS,  even if you lost the original dump.
