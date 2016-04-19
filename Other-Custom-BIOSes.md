@@ -18,20 +18,19 @@ Due to link rot, there is only one known BIOS left. Thankfully, it is Serg008's 
 
 1. Update your BIOS to the official Lenovo version that Serg008's BIOS is based on.
 
-  * [32-bit](http://download.lenovo.com/ibmdl/pub/pc/pccbbs/mobiles/6euj41us.exe)
-  * [64-bit](http://download.lenovo.com/ibmdl/pub/pc/pccbbs/mobiles/6euj41u6.exe)
+  * [32-bit](http://download.lenovo.com/ibmdl/pub/pc/pccbbs/mobiles/6euj42us.exe)
+  * [64-bit](http://download.lenovo.com/ibmdl/pub/pc/pccbbs/mobiles/6euj42u6.exe)
 
 2. Use the BIOS flasher in that archive to install the Lenovo BIOS.
 
-3. Download [Serg008's SLIC 2.1 + Whitelist removal BIOS](http://www.sendspace.com/file/xtrmcm) (it is also backed up elsewhere, just in case sendspace gets deleted)
+3. Download [Serg008's SLIC 2.1 + Whitelist removal BIOS](http://www.sendspace.com/file/zauk6g) (it is also backed up elsewhere, just in case sendspace gets deleted)
 
 4. Use the BIOS flasher in that archive to install it just like any normal Lenovo BIOS.
 
 ---
 
-* Source: [MyDigitalLife Forums - Last Available X301 Modded BIOS](http://forums.mydigitallife.info/threads/5866-LENOVO-%28IBM%29-Bioses-especially-Thinkpad/page420?p=592684&viewfull=1#post592684)
-  * [Sendspace - Last known original link to Serg008's SLIC+Whitelist BIOS](http://www.sendspace.com/file/xtrmcm)
-  * [Google Drive - BASLQC Backup of Serg008's SLIC+Whitelist BIOS]()
+* Source: [MyDigitalLife Forums - Last Available X301 Modded BIOS](http://forums.mydigitallife.info/threads/5866-LENOVO-%28IBM%29-Bioses-especially-Thinkpad/page619?p=832427&viewfull=1#post832427)
+  * [Sendspace - Last known original link to Serg008's SLIC+Whitelist BIOS](http://www.sendspace.com/file/zauk6g)
 
 ## T60 
  A modified copy of the newest T60 bios, version 2.27 is linked on the German Thinkwiki.de site. The BIOS claims to be white list free and has SLIC 2.1 added. (SLIC 2.1 functionality was tested. Once Windows 7 was installed and registered the T60 was then upgraded Windows 10 with no issues). 
