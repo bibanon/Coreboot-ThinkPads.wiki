@@ -259,7 +259,7 @@ Unlike the ThinkPads, flashrom works out of the box with the Macbook without pat
 
 4. Wait a few seconds, then boot. Libreboot will start up.
 
-> **Note:** Remove any USB storage "--MORE--Unknown key 0xff detected" error upon boot
+> **Note:** Remove any USB storage to avoid a "--MORE--Unknown key 0xff detected" error upon boot
 
 > **Note:** The screen brightness will probably be extremely dim. Press F2 to turn it up.
 
