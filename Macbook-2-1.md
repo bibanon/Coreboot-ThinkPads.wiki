@@ -242,7 +242,7 @@ Unlike the ThinkPads, flashrom works out of the box with the Macbook without pat
 1. Flash Libreboot: (Replace `/path/to/libreboot.rom` with the path to the ROM you selected)
 
 
-        sudo ./macbook21_firstflash /path/to/libreboot.rom
+        sudo ./flash i945apple_fristflash /path/to/libreboot.rom
 
 2. Wait for flashrom to finish, which can take a while. A few `Transaction Errors` will occur as flashrom attempts to find the right erase function. Watch for the output to end with this message:
 
