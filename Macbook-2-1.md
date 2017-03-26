@@ -193,6 +193,10 @@ The Libreboot flash scripts require a few dependencies to function.
 Use the following commands for DEB-based distros (Trisquel, Ubuntu, Debian, etc):
 
         sudo ./builddeb-flashrom
+        
+        or
+
+        sudo apt-get install flashrom
 
 Other Linux distros will need to find the corresponding dependencies on their own.
 
