@@ -222,8 +222,7 @@ It is a good idea to back up the original firmware before proceeding, if you eve
 
 2. Use this command to backup the official EFI firmware:
 
-        sudo ./flashrom --verbose --programmer internal:laptop=force_I_want_a_brick --chip SST25VF016B \
-        --read rom.bin
+        sudo ./flashrom --verbose --programmer internal:laptop=force_I_want_a_brick --chip SST25VF016B --read rom.bin
 
 > **Note:** Flashrom doesn't officially support the Macbook yet, so the parameter `:laptop=force_I_want_a_brick` has to be added. The parameter is just a warning against those who force flashrom to run on untested chips.
 
