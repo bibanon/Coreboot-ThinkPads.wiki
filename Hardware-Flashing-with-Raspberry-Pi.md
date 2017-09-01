@@ -65,7 +65,7 @@ First, visually inspect (with a magnifying glass) the type of flashchip on the m
 
 Next, download and compile the latest Flashrom source code on the Raspberry Pi.
 
-    sudo apt-get install build-essential pciutils usbutils libpci-dev libusb-dev libftdi1 libftdi-dev zlib1g-dev subversion
+    sudo apt-get install build-essential pciutils usbutils libpci-dev libusb-dev libusb-1.0-0 libusb-1.0-0-dev libftdi1 libftdi-dev zlib1g-dev subversion
     svn co https://code.coreboot.org/svn/flashrom/trunk flashrom
     cd flashrom
     make
