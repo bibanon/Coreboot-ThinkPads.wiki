@@ -128,8 +128,8 @@ Finally, if the panel was heavily used in the past, the CCFL bulb has probably d
 Search for these part numbers on eBay:
 
 * `HV121WX4-120` - BOE-Hydis: Matte, AFFS, CCFL, 1280x800
-  * $75+15 (New) - [findusall](http://www.ebay.com/itm/LCD-SCREEN-FOR-12-1-Lenovo-ThinkPad-X200-X200T-X200S-HV121WX4-120-Display-A-/281194731702?pt=US_Laptop_Screens_LCD_Panels&hash=item41788318b6) - This is probably the best deal around, since it is completely new, and has no digitizer/glass touch panel.
-  * $60 (New) - [BrandNewLCDs](http://www.ebay.com/itm/LAPTOP-LCD-SCREEN-FOR-BOEHYDIS-HV121WX4-120-12-1-WXGA-42T0568-42T0569-45N6091-/171278793504?pt=US_Laptop_Screens_LCD_Panels&hash=item27e102fb20) - Would be the best deal, but I'm not sure if this one has no digitizer/glass touch panel (asking the seller).
+  * ~~$75+15 (New) - [findusall](http://www.ebay.com/itm/LCD-SCREEN-FOR-12-1-Lenovo-ThinkPad-X200-X200T-X200S-HV121WX4-120-Display-A-/281194731702?pt=US_Laptop_Screens_LCD_Panels&hash=item41788318b6) - This is probably the best deal around, since it is completely new, and has no digitizer/glass touch panel.~~ [no longer available]
+  * ~~$60 (New) - [BrandNewLCDs](http://www.ebay.com/itm/LAPTOP-LCD-SCREEN-FOR-BOEHYDIS-HV121WX4-120-12-1-WXGA-42T0568-42T0569-45N6091-/171278793504?pt=US_Laptop_Screens_LCD_Panels&hash=item27e102fb20) - Would be the best deal, but I'm not sure if this one has no digitizer/glass touch panel (asking the seller).~~ [no longer available]
 * `HV121WX4-110` - BOE-Hydis: Glossy, AFFS, CCFL, 1280x800
 * `HV121WX4-100` - BOE-Hydis: Glossy, AFFS, CCFL, 1280x800
 * `LTN121AP02-001` - Samsung: Matte, PVA, CCFL, 1280x800
