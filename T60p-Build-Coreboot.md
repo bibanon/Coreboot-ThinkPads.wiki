@@ -10,7 +10,7 @@ In this method, SeaBIOS will be used. SeaBIOS will display perfectly unlike on L
 
 1. Install all the packages required to build Coreboot:
 
-        sudo apt-get install libncurses-dev iasl libc6-dev bison flex git
+        sudo apt-get install libncurses-dev iasl libc6-dev bison flex git zlib1g-dev gnat
 
 2. Then, clone the Coreboot source code with Git:
 
