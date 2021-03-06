@@ -14,7 +14,7 @@ In this method, SeaBIOS will be used. SeaBIOS will display perfectly unlike on L
 
 2. Then, clone the Coreboot source code with Git:
 
-        git clone http://review.coreboot.org/p/coreboot
+        git clone https://review.coreboot.org/coreboot.git
         cd coreboot
         git submodule update --init --checkout
 
