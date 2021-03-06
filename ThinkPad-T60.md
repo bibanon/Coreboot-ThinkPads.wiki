@@ -27,7 +27,7 @@ Make sure you identify the exact model of the laptop you have!
   * These motherboards are NOT supported by Libreboot, since they (currently) require proprietary blobs to display graphics. If you don't want proprietary blobs, replace the motherboard with an Intel one (costs about $15-30).
   * On the other hand, [[Coreboot can be installed|ThinkPad T60p]] by patching in proprietary VGA code from the Lenovo BIOS. See [[T60 ATI GPU Coreboot Installation|ThinkPad T60p]] for more details.
 
-## Preperation
+## Preparation
 
 * For best results, install a **Debian-based Linux distro.** The Libreboot team recommends **Trisquel 6** (32-bit), but plain-old Ubuntu or Debian would work.
 * Replace the Intel mPCI wifi card with an **Atheros Wireless-N mPCI card** ($10-15). The Intel card requires proprietary blobs, and only supports Wireless G; so you might as well upgrade anyway.
