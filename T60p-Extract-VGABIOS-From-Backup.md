@@ -36,7 +36,7 @@ The factory image also comes in handy just in case the Lenovo BIOS needs to be r
 
 2. Download the source code for `bios_extract`.
 
-        git clone http://review.coreboot.org/p/bios_extract.git
+        git clone https://review.coreboot.org/bios_extract.git
 
 3. Enter the `bios_extract` folder.
 
