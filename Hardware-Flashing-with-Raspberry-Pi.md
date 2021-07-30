@@ -4,8 +4,6 @@
 
 The Raspberry Pi (a multipurpose $25 Linux computer) can be used as a BIOS flashing tool, thanks to its GPIO pins and SPI support.
 
-> **Note:** The Raspberry Pi Model A is not supported, since it has no GPIO pins.
-
 ### Disassembling the ThinkPad
 
 Follow the [X60 Hardware Maintenance Manual](http://download.lenovo.com/ibmdl/pub/pc/pccbbs/mobiles_pdf/42x3550_04.pdf) or [T60 Hardware Maintenance Manual](http://download.lenovo.com/ibmdl/pub/pc/pccbbs/mobiles_pdf/42t7844_04.pdf) to disassemble the laptop, until you can access the BIOS chip.
